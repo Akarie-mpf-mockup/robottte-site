@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT CASE WHEN s.subscribe_date >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,s.media_type,s.recruitment_flow_stage_id stage_id,c.content cost_input,COUNT(DISTINCT s.id) n FROM directtalk_seeker s JOIN directtalk_seeker_custom l ON l.seeker_id=s.id JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' AND c.column_id=1035 GROUP BY period,s.media_type,stage_id,c.content"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"period\",\n    \"media_type\",\n    \"stage_id\",\n    \"cost_input\",\n    \"n\"\n  ],\n  \"rows\": [\n    [\n      \"prior9m\",\n      null,\n      388,\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      389,\n      \"０\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"0\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"30000\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"50,000\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"年収の15%\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"０\",\n      1\n    ],\n    [\n      \"prior9m\",\n      null,\n      393,\n      \"０円\",\n      2\n    ],\n    [\n      \"prior9m\",\n      3,\n      391,\n      \"０\",\n      2\n    ],\n    [\n      \"prior9m\",\n      6,\n      388,\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      6,\n      391,\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      11,\n      388,\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      11,\n      392,\n      \"\",\n      1\n    ],\n    [\n      \"recent3m\",\n      null,\n      385,\n      \"0\",\n      1\n    ],\n    [\n      \"recent3m\",\n      null,\n      385,\n      \"なし\",\n      1\n    ],\n    [\n      \"recent3m\",\n      null,\n      387,\n      \"\",\n      1\n    ],\n    [\n      \"recent3m\",\n      6,\n      383,\n      \"\",\n      1\n    ]\n  ],\n  \"row_count\": 17,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

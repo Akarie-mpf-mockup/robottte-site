@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_seekeractionhistory"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"group\",\n      \"varchar(100)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"created_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"target\",\n      \"varchar(100)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"action_name\",\n      \"varchar(100)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"url\",\n      \"varchar(2000)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"element\",\n      \"varchar(300)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"is_omit\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 8,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

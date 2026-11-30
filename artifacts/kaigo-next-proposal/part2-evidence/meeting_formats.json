@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT c.column_id,CASE WHEN c.content REGEXP '^[0-9]{4}-[0-9]{2}-[0-9]{2}T' THEN 'iso' WHEN c.content REGEXP '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}' THEN 'slash' WHEN c.content REGEXP '^[0-9]{4}-[0-9]{2}-[0-9]{2}' THEN 'dash' ELSE 'other' END format_type,CHAR_LENGTH(c.content) len,COUNT(*) n FROM directtalk_seeker s JOIN directtalk_seeker_custom l ON l.seeker_id=s.id JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' AND c.column_id IN (6828,6161) GROUP BY c.column_id,format_type,len"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"column_id\",\n    \"format_type\",\n    \"len\",\n    \"n\"\n  ],\n  \"rows\": [\n    [\n      6161,\n      \"dash\",\n      10,\n      5\n    ],\n    [\n      6828,\n      \"dash\",\n      10,\n      502\n    ]\n  ],\n  \"row_count\": 2,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

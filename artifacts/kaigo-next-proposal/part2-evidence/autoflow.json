@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT timing,type,COUNT(*) n FROM directtalk_autoflow WHERE company_id=59 GROUP BY timing,type"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"timing\",\n    \"type\",\n    \"n\"\n  ],\n  \"rows\": [],\n  \"row_count\": 0,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

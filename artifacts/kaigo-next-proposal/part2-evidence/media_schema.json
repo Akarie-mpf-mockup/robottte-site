@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "recruitment_media_recruitmentmedia"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"media_id\",\n      \"int\",\n      \"NO\",\n      \"UNI\",\n      \"\"\n    ],\n    [\n      \"is_available\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"media_name\",\n      \"varchar(255)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"media_name_short\",\n      \"varchar(255)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"login_url\",\n      \"varchar(2000)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"default_recruit_url\",\n      \"varchar(2000)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"recruit_url_argument\",\n      \"varchar(255)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"birth_date_format\",\n      \"varchar(32)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"subscribe_date_format\",\n      \"varchar(32)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"interview_date_format\",\n      \"varchar(32)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"updated_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"created_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"go_back_week\",\n      \"int\",\n      \"YES\",\n      \"\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 14,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

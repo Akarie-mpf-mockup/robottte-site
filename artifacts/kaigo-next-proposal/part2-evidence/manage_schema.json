@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_seeker_manage"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"seeker_id\",\n      \"char(32)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"managemultiple_id\",\n      \"int\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 3,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

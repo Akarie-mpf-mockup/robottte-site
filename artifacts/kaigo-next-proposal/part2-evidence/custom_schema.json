@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_seekercustomcolumns"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"name\",\n      \"varchar(100)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"type\",\n      \"int\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"content\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"select_list\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"column_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"content_provisional\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 7,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT c.column_id,c.name,COUNT(*) rows_n,COUNT(DISTINCT s.id) seekers_n,SUM(c.content IS NOT NULL AND TRIM(c.content)<>'') nonempty FROM directtalk_seeker s JOIN directtalk_seeker_custom l ON l.seeker_id=s.id JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' AND c.column_id IN (1035,6828,6161) GROUP BY c.column_id,c.name"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"column_id\",\n    \"name\",\n    \"rows_n\",\n    \"seekers_n\",\n    \"nonempty\"\n  ],\n  \"rows\": [\n    [\n      1035,\n      \"採用費\",\n      19,\n      19,\n      \"12\"\n    ],\n    [\n      6161,\n      \"連絡日\",\n      5,\n      5,\n      \"5\"\n    ],\n    [\n      6828,\n      \"面接日時\",\n      502,\n      502,\n      \"502\"\n    ]\n  ],\n  \"row_count\": 3,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

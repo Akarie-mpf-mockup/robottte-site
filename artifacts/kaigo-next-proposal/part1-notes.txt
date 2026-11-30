@@ -1,0 +1,170 @@
+① 応募時間帯・初動分析：介護NEXT様
+作成日：2026-10-22／担当範囲：元PDF 2〜6ページ用
+成果物：part1-data.json（全数値・媒体別・時間別・曜日別・SQL・限界）、本ファイル。
+読み取り専用のhrm-db query / describe_tableを使用。現在のセッションのツール一覧にhrm-dbが露出していないため、既存のCodex接続設定のMCP URLと認証ヘルパーを使い、同じhrm-dbのtools/call経由で実行した。DB書き込みなし。元PDF・他担当ファイルの編集なし。個人名・電話・メール・メッセージ本文・応募者IDは成果物に含めない。
+
+提案書の編集担当へ：結論
+・「時間外71%」「平均23時間」「平日7〜16時のみ」「土日祝は対応なし」「取り込み最大45分」は介護NEXT様の実績として使用できない。
+・直近3カ月の外部媒体応募は181レコード。そのうち応募時刻を分析できる157件では、夜間18〜翌6時が47件（29.94%）、土日祝が44件（28.03%）。
+・平日9〜18時・土日祝休みを仮定した時間外は87/157件（55.41%）。これはシナリオであり、実際の営業時間外・無人時間・連絡不能時間の実績ではない。
+・時間帯分析対象157件の「応募日時→応募者レコード作成日時」は中央値13.97分、平均14.50分、95パーセンタイル35.42分、最大47.74分。45分超は1件。本文では「取り込みまで中央値約14分」と表記できるが、個々の自動取り込み処理開始/終了を突合した値ではない。
+・157件中58件には、応募後かつ期間末までのメール・媒体メッセージの送信ログがあり、最も早い送信ログまで中央値10.50時間、平均15.06時間。これはログ観測対象だけの値であり、電話や媒体側の未取込連絡より早いかは不明。「初回連絡は平均○時間」と一般化しない。
+・土日祝にも操作がある。「担当者が出勤するまで連絡が止まる」と断定せず、夜間・休日を含む返信速度の安定化を検証する提案が妥当。
+
+1. 集計期間・単位・時刻
+会社ID=59、company_hash=1dad12e572955a7fc7fbb820a0b30a79。
+3カ月：2026-07-21 00:00:00 JST以上、2026-10-22 00:00:00 JST未満。
+12カ月：2025-10-21 00:00:00 JST以上、同じ終了時刻未満。
+元PDFの「〜2026/10/21」を終了日終日包含と解釈。厳密な期間長は93日／366日であり、3・12による月換算は元資料の便宜的な表現。全担当で境界をそろえること。
+DB datetimeはUTCとして+9時間。ローカルソース back/ndr/settings.py のTIME_ZONE='Asia/Tokyo'、USE_TZ=Trueを確認。媒体フォーマットにも+09:00があり、日付型媒体がDB15:00→JST00:00となることと整合。SQLの範囲は3カ月開始2026-07-20 15:00、12カ月開始2025-10-20 15:00、終了2026-10-21 15:00（未満）。
+抽出時点のis_subscribe=1 AND is_delete_apply=0。アーカイブは含む。後日削除・変更されたレコードの過去時点の状態は復元していない。
+件数は応募レコード数。人物の重複統合は行っていない。「人数」「重複除外済み」と書かない。②の歩留まりの人数と分母が異なる可能性がある。
+
+2. 経路・分母
+                         3カ月    12カ月
+全経路レコード              298     1,499
+外部媒体IDあり              181     1,015
+自社HRモンスター求人(999)      0        17
+媒体IDなし                  117       467
+うち手動・その他候補          117       465
+うちフォーム等候補             0         2
+外部媒体の時刻分析対象        157       887
+外部媒体の時刻不明として除外   24       128
+
+媒体IDなしは、media_type NULL・recruit_route空を確認。url空を手動・その他候補、urlありをフォーム等候補とした。紹介会社/自社等の確定区分ではない。応募日時を人手で編集・入力できるため、これらを応募時間帯分析に混ぜない。
+外部媒体はmedia_type IN (3,6,10,11,12,16,21,33,58,63,68)。対応する媒体マスタmedia_idを照合。999（自社求人）を外部媒体から除外。
+media_typeやrecruit_routeだけでは自動連携取り込みの確定にならない。CSV新規登録でも媒体IDが付く実装がある。12カ月の外部媒体1,015件中、media_subscribe_idありは872件。送信や取り込みの完全な監査証跡と混同しない。
+
+外部媒体別件数（3カ月／12カ月）
+ジョブメドレー：106／479
+ウェルミージョブ：37／183
+Airwork2.0：3／169
+キャリオス ワーク（旧介護求人ナビ）：10／29
+engage：1／4
+バイトル/バイトルPRO：0／6
+求人ボックス：0／2
+ジョブノート：0／15
+ハローワーク：18／84（日時は日付のみ、時間帯・取り込み所要時間から除外）
+リジョブケア：2／40（日時は日付のみ、同上）
+ジョブコロ：4／4（マスタは時刻形式だが、実データ全4件がJST00:00。作成差21時間〜8.9日。時刻確定できず同上）
+ハローワーク・リジョブケアは媒体マスタのsubscribe_date_formatに時分秒なし。JST00:00は深夜の応募と数えない。
+
+3. 時間帯・曜日・休日（時刻分析対象のみ）
+                              3カ月157件       12カ月887件
+早朝06〜09時                 15件  9.55%     JSON参照
+日中09〜18時                 95件 60.51%     JSON参照
+夜18〜22時                   33件 21.02%     JSON参照
+深夜22〜翌06時               14件  8.92%     JSON参照
+夜間18〜翌06時               47件 29.94%     313件 35.29%
+土日                         36件 22.93%     JSON参照
+土日祝                       44件 28.03%     231件 26.04%
+平日9〜18時以外（仮定）       87件 55.41%     524件 59.08%
+平日8〜19時以外（仮定）       73件 46.50%     453件 51.07%
+時・曜日の境界はJST、始点以上・終点未満。土日祝は重複を1回に数える。年末年始・盆・会社独自休業日は不明で含めない。
+祝日は内閣府CSV https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv を2026-10-22に取得（振替休日・国民の休日を含む）。両期間で祝日の扱いを統一。主期間には8/11、9/21、9/22、9/23、10/12が含まれる。
+「季節差が小さい」「通年同じ」とまでは検定していない。媒体構成の違いもあり、両期間の参考比較とする。
+
+4. 取り込み所要時間
+created_at - subscribe_dateを分で集計。同一レコードのDB値差であり、+9時間の相殺により差の値は変わらない。
+3カ月157件：中央値13.967分／平均14.495分／p95 35.425分／最大47.737分。
+12カ月887件：中央値12.483分／平均503.098分／p95 31.896分／最大95,781.434分（約66.5日）。
+12カ月には後追い登録・バックフィル等が疑われる長い差が含まれる。外れ値を黙って除去していない。媒体別はJSONのperiods.*.media参照。
+取り込み差が短いことと、自動返信が実行されたことは別。
+アーカイブ除外の感度確認：時刻分析対象は3カ月153件、12カ月721件。平日9〜18時以外（仮定）はそれぞれ86/153=56.21%、416/721=57.70%。主表はアーカイブを含む。
+
+5. 操作記録による対応時間の検討
+users_usercontrollog会社ID59、主期間で17,149件、操作記録のある日87日。
+画面の非表示5,084件・再表示4,556件などを含むため、全操作件数を対応回数と見なさない。
+全記録では土日祝1,129件、25日。18時台722件、19時台155件、20時以降・深夜にも一部記録あり。
+能動操作の参考集合：caption IN ('応募者データ変更','応募者ステージ変更','応募者詳細画面 保存','新規応募者登録','応募者情報エクスポート')。
+合計4,750件、80日。土日祝381件、18日。18時台234件、19時台27件、0時台15件。平日9〜18時（土日祝除外）の占有は4,099/4,750=86.29%。
+よって「主に平日日中に操作が集中」は可能だが、固定勤務時間・シフト・不在時間の確定はできない。応募者への連絡、電話、媒体管理画面、店舗ごとの対応はこのログだけでは分からない。
+
+6. 観測された最も早い送信記録（実際の初回連絡とは区別）
+会社ID59、12カ月期間内のメールログ281件（主期間28件）、SMSログ0件、媒体メッセージ送信220件（主期間186件）・受信234件（主期間209件）。送受信の全レコードは応募コホート以外も含むため、そのまま応募件数で割らない。
+メールis_received=0、媒体メッセージis_received=0を送信側とした。今回のdelivery_statusはすべてNULL。送信記録はあるが、到達保証ではない。
+応募者を会社・応募期間・削除条件で絞り、応募日時以降かつ集計期間末未満の送信ログのMIN(created_at)を取得。媒体メッセージは媒体側created_atを格納する実装だが、取得できない場合現在時刻になる実装もある。本文や個別メッセージは取得していない。
+時刻が判定可能な外部媒体応募：
+3カ月：58/157件（36.94%）に送信記録あり。中央値10.504時間、平均15.064時間、p95 61.730時間、最大147.398時間。24時間超8件。内訳JM53件、ウェルミージョブ4件、Airwork1件。
+12カ月：178/887件（20.07%）に送信記録あり。中央値17.616時間、平均34.212時間、最大483.999時間。24時間超64件。
+ログがない99件/709件を「未対応」「連絡なし」「離脱」と分類しない。電話・媒体上で直接送った未取込連絡があり得る。全体の初回連絡時間・SLA達成率は確定できない。直近応募は期間末で打ち切られているため、遅い連絡が観測されない偏りもある。
+②担当へ：メール・媒体送信の利用記録は存在する。「メール未利用」「送信記録なし」は不可。自動返信か手動送信か、from_scenario等の確認は②の担当範囲。
+
+7. 理論待ち時間（仮定の参考値。主実績には使わない）
+平日9〜18時、土日祝休み、時間外到着は次の営業日9時に対応する仮定：
+3カ月の時間外87件：中央値16.952時間、平均30.557時間、最大132.819時間、24時間超35件。
+12カ月の時間外524件：中央値14.626時間、平均25.677時間、最大134.968時間、24時間超191件。
+平日8〜19時に広げた参考シナリオもJSONに保存。最大値は連休の影響を受ける。実際には休日の操作・送信があるので「この間、連絡を待った」と説明しない。「次の平日8時」は元顧客の仮定なので継承していない。
+また、起点は応募時刻であり取り込み時刻ではない。営業時間内でも取り込み完了前には対応できないため、厳密なサービス待ち時間モデルではない。
+
+8. 元PDF 2〜6ページの推奨差し替え
+p2：時間帯既知の媒体応募157件、夜間30%、土日祝28%、取り込み中央値約14分を中心に。選考関連は②の確定結果を待つ。55%は営業時間仮定を同じ面に明記。
+p3：157件の時間帯グラフ。時刻不明の媒体24件と手動・その他候補117件を除く。媒体別の分母も統一。
+p4：操作は平日日中中心だが休日にもあるという説明。操作記録＝連絡実績ではない。
+p5：最も早い送信ログの観測58件／157件を限定付きで示すか、初動を実測する検証計画に置き換える。仮定の待ち時間を初回連絡実績として見せない。
+p6：3カ月157件と12カ月887件で夜間・土日祝を同じ定義で比較。全媒体181件/1,015件との違いを脚注に。
+料金試算向け：全外部媒体181÷3=約60.3件/月。時刻分析対象157÷3=約52.3件/月。仮定の平日9〜18時以外87÷3=29件/月。時刻不明24件があるため「外部媒体の全時間外件数」は確定していない。営業時間も未確認。課金対象・重複・既存契約差分は別途確認が必要で、この集計だけで料金対象を確定しない。
+
+9. 検証・SQL・再現性
+列はdescribe_tableで確認してからSELECT。SELECT *なし。応募クエリEXPLAINはidx_seeker_optimize、推定23,570行。操作クエリはcompany_idインデックス、推定141,446行。全社/本文の全期間検索なし。
+MCP結果上限500行を検知。応募日時等のグループを500+500+499行で取得、独立した媒体別COUNTと全媒体一致を確認。日付×時の操作グループは500+235行、能動操作は361行。caption件数合計17,149件と照合。
+中央値は通常の中央値（偶数は中央2値の平均）、p95はnearest-rank ceil(0.95*n)。割合は丸め前の件数/分母から算出して小数2桁。全期間の媒体別・時刻別・曜日別・取り込み差・アーカイブ除外結果はJSON。
+元の手元メモの月別DB日付集計とJST集計は一致しない。例：2026年8月93件、10月1〜21日69件（いずれも全経路レコード）。DBの月境界をそのまま混ぜない。
+実行SQLは以下。EXPLAINもJSONに保存。元データは集計時点で変化し得るので、後日の再実行で差が出た場合は抽出時刻・削除状態も確認する。
+
+-- time_second
+SELECT media_type,subscribe_date,created_at,is_archive,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive ORDER BY subscribe_date LIMIT 500 OFFSET 500;
+
+-- time_third
+SELECT media_type,subscribe_date,created_at,is_archive,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive ORDER BY subscribe_date LIMIT 500 OFFSET 1000;
+
+-- source_flags
+SELECT media_type,COUNT(*) n,SUM(media_subscribe_id IS NOT NULL AND media_subscribe_id!='') media_app_id,SUM(media_account_id IS NOT NULL AND media_account_id!='') account_id,SUM(recruit_route IS NOT NULL AND recruit_route!='') route_present,SUM(url IS NOT NULL AND url!='') url_present,SUM(MICROSECOND(subscribe_date)>0) subsecond,SUM(TIME(DATE_ADD(subscribe_date,INTERVAL 9 HOUR))='00:00:00') midnight FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type;
+
+-- logs_second
+SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n,COUNT(DISTINCT user_id) users FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 500 OFFSET 500;
+
+-- active_logs
+SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' AND caption IN ('応募者データ変更','応募者ステージ変更','応募者詳細画面 保存','新規応募者登録','応募者情報エクスポート') GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 500;
+
+-- explain_directtalk_emaillog
+EXPLAIN SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_emaillog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status;
+
+-- directtalk_emaillog
+SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_emaillog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status;
+
+-- explain_directtalk_smslog
+EXPLAIN SELECT is_receive inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_smslog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_receive,delivery_status;
+
+-- directtalk_smslog
+SELECT is_receive inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_smslog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_receive,delivery_status;
+
+-- explain_directtalk_mediamessagelog
+EXPLAIN SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_mediamessagelog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status;
+
+-- directtalk_mediamessagelog
+SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_mediamessagelog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status;
+
+-- first_contact_explain
+EXPLAIN SELECT s.media_type,s.subscribe_date,MIN(c.created_at) first_outbound_log,COUNT(*) logs FROM directtalk_seeker s JOIN (SELECT seeker_id,created_at FROM directtalk_emaillog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' UNION ALL SELECT seeker_id,created_at FROM directtalk_mediamessagelog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00') c ON c.seeker_id=s.id AND c.created_at>=s.subscribe_date WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_subscribe=1 AND s.is_delete_apply=0 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.id,s.media_type,s.subscribe_date ORDER BY s.subscribe_date LIMIT 500;
+
+-- first_contact
+SELECT s.media_type,s.subscribe_date,MIN(c.created_at) first_outbound_log,COUNT(*) logs FROM directtalk_seeker s JOIN (SELECT seeker_id,created_at FROM directtalk_emaillog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' UNION ALL SELECT seeker_id,created_at FROM directtalk_mediamessagelog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00') c ON c.seeker_id=s.id AND c.created_at>=s.subscribe_date WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_subscribe=1 AND s.is_delete_apply=0 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.id,s.media_type,s.subscribe_date ORDER BY s.subscribe_date LIMIT 500;
+
+-- time_first
+SELECT media_type,subscribe_date,created_at,is_archive,(url IS NULL OR url='') url_blank,(recruit_url IS NULL OR recruit_url='') recruit_url_blank,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive,url_blank,recruit_url_blank ORDER BY subscribe_date LIMIT 2000;
+
+-- media_counts
+SELECT s.media_type,m.media_name,COUNT(*) n,SUM(s.subscribe_date>='2026-07-20 15:00:00') n3,SUM(s.created_at=s.subscribe_date) same_time,SUM(s.is_archive=1) archived FROM directtalk_seeker s LEFT JOIN recruitment_media_recruitmentmedia m ON m.media_id=s.media_type WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.media_type,m.media_name;
+
+-- logs_first
+SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n,COUNT(DISTINCT user_id) users FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 2000;
+
+-- captions
+SELECT caption,COUNT(*) n FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY caption ORDER BY n DESC LIMIT 50;
+
+-- media_formats
+SELECT media_id,media_name,subscribe_date_format FROM recruitment_media_recruitmentmedia WHERE media_id IN (3,6,10,11,12,16,21,33,58,63,68,999);
+
+-- manual_flags
+SELECT (subscribe_date>='2026-07-20 15:00:00') in3,COUNT(*) n,SUM(url IS NULL OR url='') manual_candidate,SUM(url IS NOT NULL AND url!='') web_candidate FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' AND media_type IS NULL GROUP BY in3;

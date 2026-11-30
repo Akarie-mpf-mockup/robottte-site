@@ -1,0 +1,25 @@
+{
+  "status": "integrated-and-reviewed",
+  "date": "2026-10-22",
+  "pages": 18,
+  "source_files": [
+    "part1-data.json",
+    "part1-notes.txt",
+    "part2-data.json",
+    "part2-notes.txt",
+    "part2-queries.sql"
+  ],
+  "source_consistency": "Both periods and all-route denominators match; time bands and stage counts sum correctly.",
+  "visual_review": "全18ページの一覧画像、3・7・16・18ページの原寸画像を確認。文字切れ・重なりなし。",
+  "text_review": "他社名・元顧客固有値・集計待ち・統合前の表記なし。文字領域は全てページ内。",
+  "price_check": "29/52/60件のスポット・エントリー・ライトの式を照合。参考試算であり正式見積ではない。",
+  "remaining_measurement_limits": [
+    "初回連絡時刻の全体推定不可",
+    "面接実施・入社数未確定",
+    "経路別代表採用単価・削減額算定不可",
+    "正式料金・課金範囲・既存契約差額は契約確認事項"
+  ],
+  "desktop_copy": "/mnt/c/Users/Kenichi Takahashi/Desktop/20261022介護NEXT様_ロボご提案.pdf",
+  "sha256": "2a2c67b74db9123c607f14406d3c8ca490b60579a02582c23160d733749851d1",
+  "missing_inputs": []
+}

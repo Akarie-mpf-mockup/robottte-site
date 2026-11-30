@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT COUNT(*) n FROM directtalk_seeker s WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_subscribe=1 AND s.is_delete_apply=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00'"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"n\"\n  ],\n  \"rows\": [\n    [\n      0\n    ]\n  ],\n  \"row_count\": 1,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

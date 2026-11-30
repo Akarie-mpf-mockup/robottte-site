@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_recruitmentflowactionhistory"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"is_finished\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"finished_status\",\n      \"int\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"created_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"ended_at\",\n      \"datetime(6)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"error_log\",\n      \"varchar(255)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"action_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"seeker_id\",\n      \"char(32)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"action_status\",\n      \"int\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"answer_data\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"interview_date\",\n      \"datetime(6)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"interview_date_delete_id\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"interview_date_tz\",\n      \"varchar(100)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"interview_time\",\n      \"double\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"recruit_status\",\n      \"int\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"calendarId\",\n      \"varchar(1000)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"target_calendar_user_hash\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"sended_sms\",\n      \"varchar(100)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"cancel_reason\",\n      \"varchar(32)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"sended_line\",\n      \"varchar(100)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 20,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

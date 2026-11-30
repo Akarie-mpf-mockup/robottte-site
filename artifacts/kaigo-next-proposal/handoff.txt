@@ -1,0 +1,72 @@
+株式会社介護NEXT様向け提案書への改訂：3エージェント用引き継ぎ
+
+目的
+エイプレイス様向けの18ページPDFを、介護NEXT様の実データに基づく応募データ分析・応募対応自動化の提案書に変更する。宛名だけの変更ではない。元PDFは上書きしない。公開・送信は依頼されていない。
+
+入力
+Windows原本：C:/Users/Kenichi Takahashi/Desktop/20261022エイプレイス様_ロボご提案.pdf
+Linux原本：/mnt/c/Users/Kenichi Takahashi/Desktop/20261022エイプレイス様_ロボご提案.pdf
+ローカルコピー：/root/robottte-site/artifacts/kaigo-next-proposal/source-aplace.pdf
+本文抽出：/root/robottte-site/artifacts/kaigo-next-proposal/source-text.txt
+共有作業先：/root/robottte-site/artifacts/kaigo-next-proposal/
+編集可能な元HTML・PPTXはまだ未発見。PDFは18ページで本文テキスト抽出可能。
+Windows上でPDFの解析が遅かったため、ローカルコピーで解析すること。
+
+確認済みの会社情報（hrm-db queryによる本番DB SELECT）
+users_company.id = 59
+company_name = 株式会社介護NEXT
+company_hash = 1dad12e572955a7fc7fbb820a0b30a79
+plan_name = ライトプラン
+is_cancel = 0
+is_auto = 0 / is_bot = 0（これだけで個々の機能の未利用を断定しない）
+住所：東京都台東区浅草橋5-5-5 浅草橋THビル6階
+
+応募データの確認済み概要
+directtalk_seeker の `group` は company_hash に対応。
+is_subscribe=1 AND is_delete_apply=0：11,370レコード、うちis_archive=1：1,732。
+応募日最小DB値：2014-05-31T15:00:00
+応募日最大DB値：2026-10-21T03:33:33.881000
+月別件数（DB値を直接DATE_FORMATした値。日本時間で再集計する場合は境界を再確認）：
+2026-10：68、09：102、08：94、07：97、06：151、05：123。
+上記は全経路・重複未統合のレコード数。媒体応募数や人数としてそのまま転載しない。
+
+DBアクセス方針
+ユーザーはhrm-dbのqueryを使った直接確認を指定。読み取り専用。書き込み不要。
+列をdescribe_tableで確認し、SELECT *を避ける。個人情報は資料に含めない。
+本番DBなので重いクエリはEXPLAIN。全社・全期間の本文検索を避ける。
+`group`のみのEXPLAINは推定1,102,304行。
+`group`＋is_delete_apply=0＋is_subscribe=1ではidx_seeker_optimizeで推定23,570行。
+基本の絞り込み例：
+SELECT COUNT(*) FROM directtalk_seeker
+WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79'
+AND is_delete_apply=0 AND is_subscribe=1;
+
+集計期間
+元PDF：主期間2026/7/21〜2026/10/21、補足2025/10/21〜2026/10/21、集計日2026/10/21。
+元資料と比較するなら同期間を使用。別期間にするなら全ページ統一し、終了日の包含方法、DB時刻とJSTの関係を明記。
+
+エージェント1への依頼文：応募時間帯・初動の再集計
+元PDFの2〜6ページに対応する介護NEXT様のデータを、hrm-db queryで再集計してください。
+媒体経由と手動登録の定義を確認し、直近3カ月と12カ月の応募件数、時間帯、曜日・祝日、時間外割合、取り込み所要時間を算出。会社の操作記録から対応時間を推定できるか確認してください。
+エイプレイス様の「平日7〜16時」「次の平日8時」は流用せず、実績で確認できない場合は仮定として明示。理論待ち時間と実際の初回連絡時刻を区別してください。
+成果物：part1-data.json と part1-notes.txt。数値、分母、期間、SQL、除外条件、時刻の扱い、確認できない項目を記録。共有先の他担当ファイルは編集しない。
+
+エージェント2への依頼文：選考・採用費・利用状況の再集計
+元PDFの7〜10、12、15ページに対応する介護NEXT様のデータを、hrm-db queryで再集計してください。
+媒体・紹介・自社の経路定義、選考ステージ/ステータス、重複・削除の扱いを確認。面接前離脱、連絡無、面接到達、入社、応募から面接までの日数、採用費の入力状況と経路別単価、メール/SMS・予約・自動アクションの利用実績を調べてください。
+候補テーブル：users_recruitmentflowstage(id,name,recruitment_flow_id)、users_recruitmentflowstatus(id,name,recruitment_flow_stage_id)、recruitment_media_recruitmentmedia(id,media_id,media_name)、directtalk_interviewhistory、directtalk_recruitmentflowactionhistory等。列・関連をdescribeしてから使用。
+media_typeと媒体マスタの対応は要確認。費用や採用実績が未入力なら、削減額を断定しない。面接設定率と面接実施・到達率は混同しない。
+成果物：part2-data.json と part2-notes.txt。数値、分母、期間、SQL、定義、限界を記録。共有先の他担当ファイルは編集しない。
+
+エージェント3への依頼文：提案書編集と最終統合
+元PDFの構成・デザインを確認し、介護NEXT様向けに編集できる文書の土台を作成してください。元データを探すか、必要に応じて再構成。エージェント1・2の結果を待つ箇所は未確定とし、元顧客の数値を残さないこと。
+担当：表紙、事例、提案フロー、課題と打ち手、料金比較、検証計画、付録、および全ページの最終統合。
+元の実績25%→47%、調整92%が1日以内等は出典がPDF内で特定できないため、根拠を確認するか参考情報として扱い、介護NEXT様の実績にしない。
+元料金はスポット0円＋1,800円/件、エントリー6,980円＋1,200円/件、ライト29,800円/月。価格・課金対象・既存契約との差分が正式に確認できるまでは、元資料記載に基づく参考試算と明示。会社の既存プラン名だけで追加料金を判断しない。
+時間帯の例、返信画面の社名、フッター、期間・日付・分母も全体で統一。元PDF内のエイプレイス様固有の採用費91万円/18.3万円や削減110万円等は流用しない。
+成果物：20261022介護NEXT様_ロボご提案.pdf と編集可能な元データ。各ページを画像化して文字切れ・重なり・整合性を確認。エイプレイスの残存文字、古い数値、未確定値を全文確認。Desktopへ別名保存。
+
+進捗
+実施済み：元PDF存在確認、18ページ本文確認、会社レコードと応募概要のDB確認。
+未実施：提案用の詳細再集計、提案本文改訂、PDF編集・出力。
+改訂版PDFはまだ作成していない。

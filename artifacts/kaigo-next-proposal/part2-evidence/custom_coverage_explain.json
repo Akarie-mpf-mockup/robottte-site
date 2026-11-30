@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "EXPLAIN SELECT c.column_id,c.name,COUNT(*) rows_n,COUNT(DISTINCT s.id) seekers_n,SUM(c.content IS NOT NULL AND TRIM(c.content)<>'') nonempty FROM directtalk_seeker s JOIN directtalk_seeker_custom l ON l.seeker_id=s.id JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' AND c.column_id IN (1035,6828,6161) GROUP BY c.column_id,c.name"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"id\",\n    \"select_type\",\n    \"table\",\n    \"partitions\",\n    \"type\",\n    \"possible_keys\",\n    \"key\",\n    \"key_len\",\n    \"ref\",\n    \"rows\",\n    \"filtered\",\n    \"Extra\"\n  ],\n  \"rows\": [\n    [\n      1,\n      \"SIMPLE\",\n      \"c\",\n      null,\n      \"range\",\n      \"PRIMARY,directtalk_seekercus_column_id_c4df8291_fk_users_com\",\n      \"directtalk_seekercus_column_id_c4df8291_fk_users_com\",\n      \"5\",\n      null,\n      2535,\n      100.0,\n      \"Using index condition; Using filesort\"\n    ],\n    [\n      1,\n      \"SIMPLE\",\n      \"l\",\n      null,\n      \"ref\",\n      \"directtalk_seeker_custom_seeker_id_seekercustomco_047b9ef8_uniq,directtalk_seeker_cu_seekercustomcolumns__41724a90_fk_directtal\",\n      \"directtalk_seeker_cu_seekercustomcolumns__41724a90_fk_directtal\",\n      \"4\",\n      \"ndr.c.id\",\n      1,\n      100.0,\n      null\n    ],\n    [\n      1,\n      \"SIMPLE\",\n      \"s\",\n      null,\n      \"eq_ref\",\n      \"PRIMARY,directtalk_seeker_group_50bde47c,directtalk_seeker_subscribe_date,directtalk_seeker_is_delete_apply_9905c262,idx_seeker_dashboard_metrics,idx_seeker_optimize,idx_subscribe_date_optimized,idx_seeker_mention_search,idx_seeker_stage_subdate,idx_seeker_group_color_subdate,idx_seeker_stage_scan_covering,idx_seeker_group_created\",\n      \"PRIMARY\",\n      \"128\",\n      \"ndr.l.seeker_id\",\n      1,\n      5.0,\n      \"Using where\"\n    ]\n  ],\n  \"row_count\": 3,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

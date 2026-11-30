@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "EXPLAIN SELECT CASE WHEN h.created_at >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,h.is_received,h.from_scenario,(h.company_id IS NULL) null_company,COUNT(*) n,COUNT(DISTINCT s.id) seekers FROM directtalk_seeker s JOIN directtalk_emaillog h ON h.seeker_id=s.id WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND h.created_at >= '2025-10-20 15:00:00' AND h.created_at < '2026-10-21 15:00:00' GROUP BY period,h.is_received,h.from_scenario,null_company"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"id\",\n    \"select_type\",\n    \"table\",\n    \"partitions\",\n    \"type\",\n    \"possible_keys\",\n    \"key\",\n    \"key_len\",\n    \"ref\",\n    \"rows\",\n    \"filtered\",\n    \"Extra\"\n  ],\n  \"rows\": [\n    [\n      1,\n      \"SIMPLE\",\n      \"s\",\n      null,\n      \"ref\",\n      \"PRIMARY,directtalk_seeker_group_50bde47c,directtalk_seeker_is_delete_apply_9905c262,idx_seeker_dashboard_metrics,idx_seeker_optimize,idx_seeker_mention_search,idx_seeker_stage_subdate,idx_seeker_group_color_subdate,idx_seeker_stage_scan_covering,idx_seeker_group_created\",\n      \"idx_seeker_optimize\",\n      \"405\",\n      \"const,const,const\",\n      23570,\n      100.0,\n      \"Using index; Using temporary; Using filesort\"\n    ],\n    [\n      1,\n      \"SIMPLE\",\n      \"h\",\n      null,\n      \"ref\",\n      \"directtalk_emaillog_seeker_id_496e7595_fk_directtalk_seeker_id\",\n      \"directtalk_emaillog_seeker_id_496e7595_fk_directtalk_seeker_id\",\n      \"129\",\n      \"ndr.s.id\",\n      3,\n      11.11,\n      \"Using where\"\n    ]\n  ],\n  \"row_count\": 2,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

@@ -1,0 +1,2751 @@
+{
+  "status": "completed_with_limitations",
+  "company": {
+    "id": 59,
+    "company_hash": "1dad12e572955a7fc7fbb820a0b30a79",
+    "name": "株式会社介護NEXT"
+  },
+  "time_basis": "DB datetime treated as UTC; JST=UTC+09:00. Django TIME_ZONE Asia/Tokyo / USE_TZ True confirmed in local source.",
+  "periods": {
+    "3m": {
+      "start_jst": "2026-07-21 00:00:00",
+      "end_exclusive_jst": "2026-10-22 00:00:00",
+      "all_routes_records": 298,
+      "external_media_records": 181,
+      "owned_999_records": 0,
+      "null_media_type_records": 117,
+      "time_unknown_external_records": 24,
+      "time_known_external": {
+        "records": 157,
+        "hour_bins": {
+          "0": 2,
+          "1": 0,
+          "2": 3,
+          "3": 2,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 6,
+          "8": 6,
+          "9": 9,
+          "10": 4,
+          "11": 11,
+          "12": 20,
+          "13": 10,
+          "14": 9,
+          "15": 9,
+          "16": 14,
+          "17": 9,
+          "18": 12,
+          "19": 4,
+          "20": 11,
+          "21": 6,
+          "22": 3,
+          "23": 3
+        },
+        "time_bands": {
+          "06-09": {
+            "count": 15,
+            "denominator": 157,
+            "percent": 9.55
+          },
+          "09-18": {
+            "count": 95,
+            "denominator": 157,
+            "percent": 60.51
+          },
+          "18-22": {
+            "count": 33,
+            "denominator": 157,
+            "percent": 21.02
+          },
+          "22-06": {
+            "count": 14,
+            "denominator": 157,
+            "percent": 8.92
+          }
+        },
+        "night_18_06": {
+          "count": 47,
+          "denominator": 157,
+          "percent": 29.94
+        },
+        "weekday_counts_mon_to_sun": [
+          25,
+          30,
+          22,
+          22,
+          22,
+          18,
+          18
+        ],
+        "weekend": {
+          "count": 36,
+          "denominator": 157,
+          "percent": 22.93
+        },
+        "holiday_including_weekend": {
+          "count": 8,
+          "denominator": 157,
+          "percent": 5.1
+        },
+        "holiday_weekday_only": {
+          "count": 8,
+          "denominator": 157,
+          "percent": 5.1
+        },
+        "weekend_or_holiday": {
+          "count": 44,
+          "denominator": 157,
+          "percent": 28.03
+        },
+        "outside_assumed_weekdays_09_18_excl_holidays": {
+          "count": 87,
+          "denominator": 157,
+          "percent": 55.41
+        },
+        "outside_assumed_weekdays_08_19_excl_holidays": {
+          "count": 73,
+          "denominator": 157,
+          "percent": 46.5
+        },
+        "ingestion_lag_minutes": {
+          "n": 157,
+          "min": 0.426,
+          "median": 13.967,
+          "mean": 14.495,
+          "p95_nearest_rank": 35.425,
+          "max": 47.737
+        },
+        "lag_over_45_min": {
+          "count": 1,
+          "denominator": 157,
+          "percent": 0.64
+        },
+        "lag_over_24h": {
+          "count": 0,
+          "denominator": 157,
+          "percent": 0.0
+        },
+        "archived_records": 4
+      },
+      "media": [
+        {
+          "media_type": 3,
+          "media_name": "ハローワーク",
+          "records": 18,
+          "time_usable": false,
+          "metrics": null
+        },
+        {
+          "media_type": 6,
+          "media_name": "ジョブメドレー",
+          "records": 106,
+          "time_usable": true,
+          "metrics": {
+            "records": 106,
+            "hour_bins": {
+              "0": 2,
+              "1": 0,
+              "2": 3,
+              "3": 2,
+              "4": 0,
+              "5": 0,
+              "6": 2,
+              "7": 3,
+              "8": 4,
+              "9": 5,
+              "10": 2,
+              "11": 4,
+              "12": 11,
+              "13": 6,
+              "14": 6,
+              "15": 8,
+              "16": 9,
+              "17": 6,
+              "18": 11,
+              "19": 4,
+              "20": 8,
+              "21": 4,
+              "22": 3,
+              "23": 3
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 9,
+                "denominator": 106,
+                "percent": 8.49
+              },
+              "09-18": {
+                "count": 57,
+                "denominator": 106,
+                "percent": 53.77
+              },
+              "18-22": {
+                "count": 27,
+                "denominator": 106,
+                "percent": 25.47
+              },
+              "22-06": {
+                "count": 13,
+                "denominator": 106,
+                "percent": 12.26
+              }
+            },
+            "night_18_06": {
+              "count": 40,
+              "denominator": 106,
+              "percent": 37.74
+            },
+            "weekday_counts_mon_to_sun": [
+              16,
+              17,
+              13,
+              18,
+              18,
+              12,
+              12
+            ],
+            "weekend": {
+              "count": 24,
+              "denominator": 106,
+              "percent": 22.64
+            },
+            "holiday_including_weekend": {
+              "count": 8,
+              "denominator": 106,
+              "percent": 7.55
+            },
+            "holiday_weekday_only": {
+              "count": 8,
+              "denominator": 106,
+              "percent": 7.55
+            },
+            "weekend_or_holiday": {
+              "count": 32,
+              "denominator": 106,
+              "percent": 30.19
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 65,
+              "denominator": 106,
+              "percent": 61.32
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 54,
+              "denominator": 106,
+              "percent": 50.94
+            },
+            "ingestion_lag_minutes": {
+              "n": 106,
+              "min": 0.426,
+              "median": 12.884,
+              "mean": 12.974,
+              "p95_nearest_rank": 27.282,
+              "max": 42.762
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 106,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 106,
+              "percent": 0.0
+            },
+            "archived_records": 1
+          }
+        },
+        {
+          "media_type": 10,
+          "media_name": "ウェルミージョブ(旧カイゴジョブ)",
+          "records": 37,
+          "time_usable": true,
+          "metrics": {
+            "records": 37,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 3,
+              "8": 2,
+              "9": 1,
+              "10": 2,
+              "11": 6,
+              "12": 6,
+              "13": 4,
+              "14": 3,
+              "15": 0,
+              "16": 3,
+              "17": 3,
+              "18": 1,
+              "19": 0,
+              "20": 2,
+              "21": 1,
+              "22": 0,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 5,
+                "denominator": 37,
+                "percent": 13.51
+              },
+              "09-18": {
+                "count": 28,
+                "denominator": 37,
+                "percent": 75.68
+              },
+              "18-22": {
+                "count": 4,
+                "denominator": 37,
+                "percent": 10.81
+              },
+              "22-06": {
+                "count": 0,
+                "denominator": 37,
+                "percent": 0.0
+              }
+            },
+            "night_18_06": {
+              "count": 4,
+              "denominator": 37,
+              "percent": 10.81
+            },
+            "weekday_counts_mon_to_sun": [
+              9,
+              8,
+              5,
+              4,
+              4,
+              5,
+              2
+            ],
+            "weekend": {
+              "count": 7,
+              "denominator": 37,
+              "percent": 18.92
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 37,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 37,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 7,
+              "denominator": 37,
+              "percent": 18.92
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 14,
+              "denominator": 37,
+              "percent": 37.84
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 11,
+              "denominator": 37,
+              "percent": 29.73
+            },
+            "ingestion_lag_minutes": {
+              "n": 37,
+              "min": 0.523,
+              "median": 19.681,
+              "mean": 18.537,
+              "p95_nearest_rank": 37.507,
+              "max": 47.737
+            },
+            "lag_over_45_min": {
+              "count": 1,
+              "denominator": 37,
+              "percent": 2.7
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 37,
+              "percent": 0.0
+            },
+            "archived_records": 3
+          }
+        },
+        {
+          "media_type": 11,
+          "media_name": "リジョブケア(旧リジョブ介護)",
+          "records": 2,
+          "time_usable": false,
+          "metrics": null
+        },
+        {
+          "media_type": 16,
+          "media_name": "engage",
+          "records": 1,
+          "time_usable": true,
+          "metrics": {
+            "records": 1,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "11": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "15": 0,
+              "16": 1,
+              "17": 0,
+              "18": 0,
+              "19": 0,
+              "20": 0,
+              "21": 0,
+              "22": 0,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 0,
+                "denominator": 1,
+                "percent": 0.0
+              },
+              "09-18": {
+                "count": 1,
+                "denominator": 1,
+                "percent": 100.0
+              },
+              "18-22": {
+                "count": 0,
+                "denominator": 1,
+                "percent": 0.0
+              },
+              "22-06": {
+                "count": 0,
+                "denominator": 1,
+                "percent": 0.0
+              }
+            },
+            "night_18_06": {
+              "count": 0,
+              "denominator": 1,
+              "percent": 0.0
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "weekend": {
+              "count": 1,
+              "denominator": 1,
+              "percent": 100.0
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 1,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 1,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 1,
+              "denominator": 1,
+              "percent": 100.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 1,
+              "denominator": 1,
+              "percent": 100.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 1,
+              "denominator": 1,
+              "percent": 100.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 1,
+              "min": 17.16,
+              "median": 17.16,
+              "mean": 17.16,
+              "p95_nearest_rank": 17.16,
+              "max": 17.16
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 1,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 1,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        },
+        {
+          "media_type": 21,
+          "media_name": "キャリオス ワーク（旧 介護求人ナビ）",
+          "records": 10,
+          "time_usable": true,
+          "metrics": {
+            "records": 10,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 0,
+              "8": 0,
+              "9": 2,
+              "10": 0,
+              "11": 1,
+              "12": 3,
+              "13": 0,
+              "14": 0,
+              "15": 1,
+              "16": 1,
+              "17": 0,
+              "18": 0,
+              "19": 0,
+              "20": 0,
+              "21": 1,
+              "22": 0,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 1,
+                "denominator": 10,
+                "percent": 10.0
+              },
+              "09-18": {
+                "count": 8,
+                "denominator": 10,
+                "percent": 80.0
+              },
+              "18-22": {
+                "count": 1,
+                "denominator": 10,
+                "percent": 10.0
+              },
+              "22-06": {
+                "count": 0,
+                "denominator": 10,
+                "percent": 0.0
+              }
+            },
+            "night_18_06": {
+              "count": 1,
+              "denominator": 10,
+              "percent": 10.0
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              4,
+              3,
+              0,
+              0,
+              0,
+              3
+            ],
+            "weekend": {
+              "count": 3,
+              "denominator": 10,
+              "percent": 30.0
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 10,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 10,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 3,
+              "denominator": 10,
+              "percent": 30.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 5,
+              "denominator": 10,
+              "percent": 50.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 5,
+              "denominator": 10,
+              "percent": 50.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 10,
+              "min": 1.382,
+              "median": 12.258,
+              "mean": 15.171,
+              "p95_nearest_rank": 32.047,
+              "max": 32.047
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 10,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 10,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        },
+        {
+          "media_type": 58,
+          "media_name": "Airwork2.0",
+          "records": 3,
+          "time_usable": true,
+          "metrics": {
+            "records": 3,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 1,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 1,
+              "10": 0,
+              "11": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "15": 0,
+              "16": 0,
+              "17": 0,
+              "18": 0,
+              "19": 0,
+              "20": 1,
+              "21": 0,
+              "22": 0,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 0,
+                "denominator": 3,
+                "percent": 0.0
+              },
+              "09-18": {
+                "count": 1,
+                "denominator": 3,
+                "percent": 33.33
+              },
+              "18-22": {
+                "count": 1,
+                "denominator": 3,
+                "percent": 33.33
+              },
+              "22-06": {
+                "count": 1,
+                "denominator": 3,
+                "percent": 33.33
+              }
+            },
+            "night_18_06": {
+              "count": 2,
+              "denominator": 3,
+              "percent": 66.67
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "weekend": {
+              "count": 1,
+              "denominator": 3,
+              "percent": 33.33
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 3,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 3,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 1,
+              "denominator": 3,
+              "percent": 33.33
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 2,
+              "denominator": 3,
+              "percent": 66.67
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 2,
+              "denominator": 3,
+              "percent": 66.67
+            },
+            "ingestion_lag_minutes": {
+              "n": 3,
+              "min": 6.999,
+              "median": 13.497,
+              "mean": 15.276,
+              "p95_nearest_rank": 25.331,
+              "max": 25.331
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 3,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 3,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        },
+        {
+          "media_type": 63,
+          "media_name": "ジョブコロ",
+          "records": 4,
+          "time_usable": false,
+          "metrics": null
+        }
+      ],
+      "monthly_all_routes_records": {
+        "2026-07": 34,
+        "2026-08": 93,
+        "2026-09": 102,
+        "2026-10": 69
+      },
+      "theoretical_wait_scenarios": {
+        "weekdays_09_18_excl_holidays": {
+          "status": "hypothetical, not actual contact",
+          "hours": {
+            "n": 87,
+            "min": 0.174,
+            "median": 16.952,
+            "mean": 30.557,
+            "p95_nearest_rank": 91.419,
+            "max": 132.819
+          },
+          "over_24h": 35
+        },
+        "weekdays_08_19_excl_holidays": {
+          "status": "hypothetical, not actual contact",
+          "hours": {
+            "n": 73,
+            "min": 0.031,
+            "median": 19.538,
+            "mean": 32.937,
+            "p95_nearest_rank": 115.06,
+            "max": 131.819
+          },
+          "over_24h": 34
+        }
+      },
+      "observed_earliest_outbound_log": {
+        "definition": "Earliest recorded outbound email or media message after application and before period end; not guaranteed first actual contact. SMS zero records. Delivery status NULL in all queried logs; not proof of delivery. Excludes unknown application time sources.",
+        "coverage": {
+          "count": 58,
+          "denominator": 157,
+          "percent": 36.94
+        },
+        "hours": {
+          "n": 58,
+          "min": 0.011,
+          "median": 10.504,
+          "mean": 15.064,
+          "p95_nearest_rank": 61.73,
+          "max": 147.398
+        },
+        "over_24h": 8,
+        "by_media_count": {
+          "10": 4,
+          "6": 53,
+          "58": 1
+        },
+        "missing_log_is_not_no_contact": true
+      },
+      "sensitivity_exclude_archived": {
+        "records": 153,
+        "hour_bins": {
+          "0": 1,
+          "1": 0,
+          "2": 3,
+          "3": 2,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 6,
+          "8": 6,
+          "9": 9,
+          "10": 4,
+          "11": 11,
+          "12": 18,
+          "13": 9,
+          "14": 9,
+          "15": 9,
+          "16": 14,
+          "17": 9,
+          "18": 12,
+          "19": 4,
+          "20": 11,
+          "21": 6,
+          "22": 3,
+          "23": 3
+        },
+        "time_bands": {
+          "06-09": {
+            "count": 15,
+            "denominator": 153,
+            "percent": 9.8
+          },
+          "09-18": {
+            "count": 92,
+            "denominator": 153,
+            "percent": 60.13
+          },
+          "18-22": {
+            "count": 33,
+            "denominator": 153,
+            "percent": 21.57
+          },
+          "22-06": {
+            "count": 13,
+            "denominator": 153,
+            "percent": 8.5
+          }
+        },
+        "night_18_06": {
+          "count": 46,
+          "denominator": 153,
+          "percent": 30.07
+        },
+        "weekday_counts_mon_to_sun": [
+          23,
+          30,
+          22,
+          20,
+          22,
+          18,
+          18
+        ],
+        "weekend": {
+          "count": 36,
+          "denominator": 153,
+          "percent": 23.53
+        },
+        "holiday_including_weekend": {
+          "count": 8,
+          "denominator": 153,
+          "percent": 5.23
+        },
+        "holiday_weekday_only": {
+          "count": 8,
+          "denominator": 153,
+          "percent": 5.23
+        },
+        "weekend_or_holiday": {
+          "count": 44,
+          "denominator": 153,
+          "percent": 28.76
+        },
+        "outside_assumed_weekdays_09_18_excl_holidays": {
+          "count": 86,
+          "denominator": 153,
+          "percent": 56.21
+        },
+        "outside_assumed_weekdays_08_19_excl_holidays": {
+          "count": 72,
+          "denominator": 153,
+          "percent": 47.06
+        },
+        "ingestion_lag_minutes": {
+          "n": 153,
+          "min": 0.426,
+          "median": 14.129,
+          "mean": 14.638,
+          "p95_nearest_rank": 35.425,
+          "max": 47.737
+        },
+        "lag_over_45_min": {
+          "count": 1,
+          "denominator": 153,
+          "percent": 0.65
+        },
+        "lag_over_24h": {
+          "count": 0,
+          "denominator": 153,
+          "percent": 0.0
+        },
+        "archived_records": 0
+      }
+    },
+    "12m": {
+      "start_jst": "2025-10-21 00:00:00",
+      "end_exclusive_jst": "2026-10-22 00:00:00",
+      "all_routes_records": 1499,
+      "external_media_records": 1015,
+      "owned_999_records": 17,
+      "null_media_type_records": 467,
+      "time_unknown_external_records": 128,
+      "time_known_external": {
+        "records": 887,
+        "hour_bins": {
+          "0": 20,
+          "1": 9,
+          "2": 9,
+          "3": 5,
+          "4": 1,
+          "5": 8,
+          "6": 17,
+          "7": 30,
+          "8": 41,
+          "9": 44,
+          "10": 31,
+          "11": 48,
+          "12": 74,
+          "13": 71,
+          "14": 55,
+          "15": 46,
+          "16": 58,
+          "17": 59,
+          "18": 56,
+          "19": 42,
+          "20": 53,
+          "21": 50,
+          "22": 35,
+          "23": 25
+        },
+        "time_bands": {
+          "06-09": {
+            "count": 88,
+            "denominator": 887,
+            "percent": 9.92
+          },
+          "09-18": {
+            "count": 486,
+            "denominator": 887,
+            "percent": 54.79
+          },
+          "18-22": {
+            "count": 201,
+            "denominator": 887,
+            "percent": 22.66
+          },
+          "22-06": {
+            "count": 112,
+            "denominator": 887,
+            "percent": 12.63
+          }
+        },
+        "night_18_06": {
+          "count": 313,
+          "denominator": 887,
+          "percent": 35.29
+        },
+        "weekday_counts_mon_to_sun": [
+          133,
+          134,
+          135,
+          156,
+          132,
+          101,
+          96
+        ],
+        "weekend": {
+          "count": 197,
+          "denominator": 887,
+          "percent": 22.21
+        },
+        "holiday_including_weekend": {
+          "count": 38,
+          "denominator": 887,
+          "percent": 4.28
+        },
+        "holiday_weekday_only": {
+          "count": 34,
+          "denominator": 887,
+          "percent": 3.83
+        },
+        "weekend_or_holiday": {
+          "count": 231,
+          "denominator": 887,
+          "percent": 26.04
+        },
+        "outside_assumed_weekdays_09_18_excl_holidays": {
+          "count": 524,
+          "denominator": 887,
+          "percent": 59.08
+        },
+        "outside_assumed_weekdays_08_19_excl_holidays": {
+          "count": 453,
+          "denominator": 887,
+          "percent": 51.07
+        },
+        "ingestion_lag_minutes": {
+          "n": 887,
+          "min": 0.371,
+          "median": 12.483,
+          "mean": 503.098,
+          "p95_nearest_rank": 31.896,
+          "max": 95781.434
+        },
+        "lag_over_45_min": {
+          "count": 19,
+          "denominator": 887,
+          "percent": 2.14
+        },
+        "lag_over_24h": {
+          "count": 9,
+          "denominator": 887,
+          "percent": 1.01
+        },
+        "archived_records": 166
+      },
+      "media": [
+        {
+          "media_type": 3,
+          "media_name": "ハローワーク",
+          "records": 84,
+          "time_usable": false,
+          "metrics": null
+        },
+        {
+          "media_type": 6,
+          "media_name": "ジョブメドレー",
+          "records": 479,
+          "time_usable": true,
+          "metrics": {
+            "records": 479,
+            "hour_bins": {
+              "0": 12,
+              "1": 2,
+              "2": 3,
+              "3": 2,
+              "4": 0,
+              "5": 3,
+              "6": 9,
+              "7": 14,
+              "8": 25,
+              "9": 26,
+              "10": 14,
+              "11": 24,
+              "12": 38,
+              "13": 39,
+              "14": 27,
+              "15": 32,
+              "16": 35,
+              "17": 35,
+              "18": 32,
+              "19": 14,
+              "20": 29,
+              "21": 30,
+              "22": 20,
+              "23": 14
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 48,
+                "denominator": 479,
+                "percent": 10.02
+              },
+              "09-18": {
+                "count": 270,
+                "denominator": 479,
+                "percent": 56.37
+              },
+              "18-22": {
+                "count": 105,
+                "denominator": 479,
+                "percent": 21.92
+              },
+              "22-06": {
+                "count": 56,
+                "denominator": 479,
+                "percent": 11.69
+              }
+            },
+            "night_18_06": {
+              "count": 161,
+              "denominator": 479,
+              "percent": 33.61
+            },
+            "weekday_counts_mon_to_sun": [
+              75,
+              69,
+              66,
+              77,
+              80,
+              58,
+              54
+            ],
+            "weekend": {
+              "count": 112,
+              "denominator": 479,
+              "percent": 23.38
+            },
+            "holiday_including_weekend": {
+              "count": 29,
+              "denominator": 479,
+              "percent": 6.05
+            },
+            "holiday_weekday_only": {
+              "count": 26,
+              "denominator": 479,
+              "percent": 5.43
+            },
+            "weekend_or_holiday": {
+              "count": 138,
+              "denominator": 479,
+              "percent": 28.81
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 277,
+              "denominator": 479,
+              "percent": 57.83
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 241,
+              "denominator": 479,
+              "percent": 50.31
+            },
+            "ingestion_lag_minutes": {
+              "n": 479,
+              "min": 0.371,
+              "median": 9.57,
+              "mean": 11.211,
+              "p95_nearest_rank": 27.094,
+              "max": 42.762
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 479,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 479,
+              "percent": 0.0
+            },
+            "archived_records": 4
+          }
+        },
+        {
+          "media_type": 10,
+          "media_name": "ウェルミージョブ(旧カイゴジョブ)",
+          "records": 183,
+          "time_usable": true,
+          "metrics": {
+            "records": 183,
+            "hour_bins": {
+              "0": 1,
+              "1": 3,
+              "2": 3,
+              "3": 0,
+              "4": 1,
+              "5": 2,
+              "6": 3,
+              "7": 8,
+              "8": 2,
+              "9": 8,
+              "10": 6,
+              "11": 14,
+              "12": 19,
+              "13": 14,
+              "14": 19,
+              "15": 6,
+              "16": 11,
+              "17": 12,
+              "18": 11,
+              "19": 13,
+              "20": 13,
+              "21": 6,
+              "22": 5,
+              "23": 3
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 13,
+                "denominator": 183,
+                "percent": 7.1
+              },
+              "09-18": {
+                "count": 109,
+                "denominator": 183,
+                "percent": 59.56
+              },
+              "18-22": {
+                "count": 43,
+                "denominator": 183,
+                "percent": 23.5
+              },
+              "22-06": {
+                "count": 18,
+                "denominator": 183,
+                "percent": 9.84
+              }
+            },
+            "night_18_06": {
+              "count": 61,
+              "denominator": 183,
+              "percent": 33.33
+            },
+            "weekday_counts_mon_to_sun": [
+              34,
+              24,
+              25,
+              39,
+              24,
+              20,
+              17
+            ],
+            "weekend": {
+              "count": 37,
+              "denominator": 183,
+              "percent": 20.22
+            },
+            "holiday_including_weekend": {
+              "count": 6,
+              "denominator": 183,
+              "percent": 3.28
+            },
+            "holiday_weekday_only": {
+              "count": 6,
+              "denominator": 183,
+              "percent": 3.28
+            },
+            "weekend_or_holiday": {
+              "count": 43,
+              "denominator": 183,
+              "percent": 23.5
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 102,
+              "denominator": 183,
+              "percent": 55.74
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 90,
+              "denominator": 183,
+              "percent": 49.18
+            },
+            "ingestion_lag_minutes": {
+              "n": 183,
+              "min": 0.523,
+              "median": 17.278,
+              "mean": 17.642,
+              "p95_nearest_rank": 31.896,
+              "max": 107.067
+            },
+            "lag_over_45_min": {
+              "count": 2,
+              "denominator": 183,
+              "percent": 1.09
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 183,
+              "percent": 0.0
+            },
+            "archived_records": 8
+          }
+        },
+        {
+          "media_type": 11,
+          "media_name": "リジョブケア(旧リジョブ介護)",
+          "records": 40,
+          "time_usable": false,
+          "metrics": null
+        },
+        {
+          "media_type": 12,
+          "media_name": "バイトル/バイトルPRO",
+          "records": 6,
+          "time_usable": true,
+          "metrics": {
+            "records": 6,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "11": 1,
+              "12": 1,
+              "13": 0,
+              "14": 0,
+              "15": 0,
+              "16": 2,
+              "17": 1,
+              "18": 0,
+              "19": 0,
+              "20": 0,
+              "21": 0,
+              "22": 0,
+              "23": 1
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 0,
+                "denominator": 6,
+                "percent": 0.0
+              },
+              "09-18": {
+                "count": 5,
+                "denominator": 6,
+                "percent": 83.33
+              },
+              "18-22": {
+                "count": 0,
+                "denominator": 6,
+                "percent": 0.0
+              },
+              "22-06": {
+                "count": 1,
+                "denominator": 6,
+                "percent": 16.67
+              }
+            },
+            "night_18_06": {
+              "count": 1,
+              "denominator": 6,
+              "percent": 16.67
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "weekend": {
+              "count": 3,
+              "denominator": 6,
+              "percent": 50.0
+            },
+            "holiday_including_weekend": {
+              "count": 1,
+              "denominator": 6,
+              "percent": 16.67
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 6,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 3,
+              "denominator": 6,
+              "percent": 50.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 3,
+              "denominator": 6,
+              "percent": 50.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 3,
+              "denominator": 6,
+              "percent": 50.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 6,
+              "min": 4.292,
+              "median": 27.757,
+              "mean": 27.291,
+              "p95_nearest_rank": 52.692,
+              "max": 52.692
+            },
+            "lag_over_45_min": {
+              "count": 2,
+              "denominator": 6,
+              "percent": 33.33
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 6,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        },
+        {
+          "media_type": 16,
+          "media_name": "engage",
+          "records": 4,
+          "time_usable": true,
+          "metrics": {
+            "records": 4,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 1,
+              "9": 0,
+              "10": 0,
+              "11": 0,
+              "12": 0,
+              "13": 1,
+              "14": 0,
+              "15": 0,
+              "16": 1,
+              "17": 0,
+              "18": 0,
+              "19": 0,
+              "20": 0,
+              "21": 1,
+              "22": 0,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 1,
+                "denominator": 4,
+                "percent": 25.0
+              },
+              "09-18": {
+                "count": 2,
+                "denominator": 4,
+                "percent": 50.0
+              },
+              "18-22": {
+                "count": 1,
+                "denominator": 4,
+                "percent": 25.0
+              },
+              "22-06": {
+                "count": 0,
+                "denominator": 4,
+                "percent": 0.0
+              }
+            },
+            "night_18_06": {
+              "count": 1,
+              "denominator": 4,
+              "percent": 25.0
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "weekend": {
+              "count": 1,
+              "denominator": 4,
+              "percent": 25.0
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 4,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 4,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 1,
+              "denominator": 4,
+              "percent": 25.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 3,
+              "denominator": 4,
+              "percent": 75.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 2,
+              "denominator": 4,
+              "percent": 50.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 4,
+              "min": 4.517,
+              "median": 21.607,
+              "mean": 19.366,
+              "p95_nearest_rank": 29.732,
+              "max": 29.732
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 4,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 4,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        },
+        {
+          "media_type": 21,
+          "media_name": "キャリオス ワーク（旧 介護求人ナビ）",
+          "records": 29,
+          "time_usable": true,
+          "metrics": {
+            "records": 29,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 3,
+              "10": 1,
+              "11": 3,
+              "12": 3,
+              "13": 1,
+              "14": 1,
+              "15": 2,
+              "16": 4,
+              "17": 1,
+              "18": 3,
+              "19": 0,
+              "20": 1,
+              "21": 2,
+              "22": 0,
+              "23": 1
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 3,
+                "denominator": 29,
+                "percent": 10.34
+              },
+              "09-18": {
+                "count": 19,
+                "denominator": 29,
+                "percent": 65.52
+              },
+              "18-22": {
+                "count": 6,
+                "denominator": 29,
+                "percent": 20.69
+              },
+              "22-06": {
+                "count": 1,
+                "denominator": 29,
+                "percent": 3.45
+              }
+            },
+            "night_18_06": {
+              "count": 7,
+              "denominator": 29,
+              "percent": 24.14
+            },
+            "weekday_counts_mon_to_sun": [
+              2,
+              6,
+              5,
+              5,
+              5,
+              2,
+              4
+            ],
+            "weekend": {
+              "count": 6,
+              "denominator": 29,
+              "percent": 20.69
+            },
+            "holiday_including_weekend": {
+              "count": 2,
+              "denominator": 29,
+              "percent": 6.9
+            },
+            "holiday_weekday_only": {
+              "count": 2,
+              "denominator": 29,
+              "percent": 6.9
+            },
+            "weekend_or_holiday": {
+              "count": 8,
+              "denominator": 29,
+              "percent": 27.59
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 16,
+              "denominator": 29,
+              "percent": 55.17
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 13,
+              "denominator": 29,
+              "percent": 44.83
+            },
+            "ingestion_lag_minutes": {
+              "n": 29,
+              "min": 1.382,
+              "median": 25.933,
+              "mean": 14721.304,
+              "p95_nearest_rank": 87788.634,
+              "max": 95781.434
+            },
+            "lag_over_45_min": {
+              "count": 9,
+              "denominator": 29,
+              "percent": 31.03
+            },
+            "lag_over_24h": {
+              "count": 8,
+              "denominator": 29,
+              "percent": 27.59
+            },
+            "archived_records": 9
+          }
+        },
+        {
+          "media_type": 33,
+          "media_name": "求人ボックス",
+          "records": 2,
+          "time_usable": true,
+          "metrics": {
+            "records": 2,
+            "hour_bins": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "11": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "15": 0,
+              "16": 0,
+              "17": 1,
+              "18": 0,
+              "19": 0,
+              "20": 0,
+              "21": 0,
+              "22": 1,
+              "23": 0
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 0,
+                "denominator": 2,
+                "percent": 0.0
+              },
+              "09-18": {
+                "count": 1,
+                "denominator": 2,
+                "percent": 50.0
+              },
+              "18-22": {
+                "count": 0,
+                "denominator": 2,
+                "percent": 0.0
+              },
+              "22-06": {
+                "count": 1,
+                "denominator": 2,
+                "percent": 50.0
+              }
+            },
+            "night_18_06": {
+              "count": 1,
+              "denominator": 2,
+              "percent": 50.0
+            },
+            "weekday_counts_mon_to_sun": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "weekend": {
+              "count": 0,
+              "denominator": 2,
+              "percent": 0.0
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 2,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 2,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 0,
+              "denominator": 2,
+              "percent": 0.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 1,
+              "denominator": 2,
+              "percent": 50.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 1,
+              "denominator": 2,
+              "percent": 50.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 2,
+              "min": 12.511,
+              "median": 3399.274,
+              "mean": 3399.274,
+              "p95_nearest_rank": 6786.037,
+              "max": 6786.037
+            },
+            "lag_over_45_min": {
+              "count": 1,
+              "denominator": 2,
+              "percent": 50.0
+            },
+            "lag_over_24h": {
+              "count": 1,
+              "denominator": 2,
+              "percent": 50.0
+            },
+            "archived_records": 2
+          }
+        },
+        {
+          "media_type": 58,
+          "media_name": "Airwork2.0",
+          "records": 169,
+          "time_usable": true,
+          "metrics": {
+            "records": 169,
+            "hour_bins": {
+              "0": 6,
+              "1": 3,
+              "2": 3,
+              "3": 3,
+              "4": 0,
+              "5": 3,
+              "6": 4,
+              "7": 7,
+              "8": 12,
+              "9": 6,
+              "10": 9,
+              "11": 6,
+              "12": 12,
+              "13": 15,
+              "14": 7,
+              "15": 5,
+              "16": 4,
+              "17": 8,
+              "18": 10,
+              "19": 14,
+              "20": 10,
+              "21": 10,
+              "22": 7,
+              "23": 5
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 23,
+                "denominator": 169,
+                "percent": 13.61
+              },
+              "09-18": {
+                "count": 72,
+                "denominator": 169,
+                "percent": 42.6
+              },
+              "18-22": {
+                "count": 44,
+                "denominator": 169,
+                "percent": 26.04
+              },
+              "22-06": {
+                "count": 30,
+                "denominator": 169,
+                "percent": 17.75
+              }
+            },
+            "night_18_06": {
+              "count": 74,
+              "denominator": 169,
+              "percent": 43.79
+            },
+            "weekday_counts_mon_to_sun": [
+              18,
+              30,
+              35,
+              31,
+              20,
+              17,
+              18
+            ],
+            "weekend": {
+              "count": 35,
+              "denominator": 169,
+              "percent": 20.71
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 169,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 169,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 35,
+              "denominator": 169,
+              "percent": 20.71
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 113,
+              "denominator": 169,
+              "percent": 66.86
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 94,
+              "denominator": 169,
+              "percent": 55.62
+            },
+            "ingestion_lag_minutes": {
+              "n": 169,
+              "min": 1.11,
+              "median": 20.191,
+              "mean": 20.803,
+              "p95_nearest_rank": 35.24,
+              "max": 225.513
+            },
+            "lag_over_45_min": {
+              "count": 5,
+              "denominator": 169,
+              "percent": 2.96
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 169,
+              "percent": 0.0
+            },
+            "archived_records": 143
+          }
+        },
+        {
+          "media_type": 63,
+          "media_name": "ジョブコロ",
+          "records": 4,
+          "time_usable": false,
+          "metrics": null
+        },
+        {
+          "media_type": 68,
+          "media_name": "ジョブノート",
+          "records": 15,
+          "time_usable": true,
+          "metrics": {
+            "records": 15,
+            "hour_bins": {
+              "0": 1,
+              "1": 1,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0,
+              "8": 0,
+              "9": 1,
+              "10": 1,
+              "11": 0,
+              "12": 1,
+              "13": 1,
+              "14": 1,
+              "15": 1,
+              "16": 1,
+              "17": 1,
+              "18": 0,
+              "19": 1,
+              "20": 0,
+              "21": 1,
+              "22": 2,
+              "23": 1
+            },
+            "time_bands": {
+              "06-09": {
+                "count": 0,
+                "denominator": 15,
+                "percent": 0.0
+              },
+              "09-18": {
+                "count": 8,
+                "denominator": 15,
+                "percent": 53.33
+              },
+              "18-22": {
+                "count": 2,
+                "denominator": 15,
+                "percent": 13.33
+              },
+              "22-06": {
+                "count": 5,
+                "denominator": 15,
+                "percent": 33.33
+              }
+            },
+            "night_18_06": {
+              "count": 7,
+              "denominator": 15,
+              "percent": 46.67
+            },
+            "weekday_counts_mon_to_sun": [
+              4,
+              3,
+              3,
+              2,
+              0,
+              2,
+              1
+            ],
+            "weekend": {
+              "count": 3,
+              "denominator": 15,
+              "percent": 20.0
+            },
+            "holiday_including_weekend": {
+              "count": 0,
+              "denominator": 15,
+              "percent": 0.0
+            },
+            "holiday_weekday_only": {
+              "count": 0,
+              "denominator": 15,
+              "percent": 0.0
+            },
+            "weekend_or_holiday": {
+              "count": 3,
+              "denominator": 15,
+              "percent": 20.0
+            },
+            "outside_assumed_weekdays_09_18_excl_holidays": {
+              "count": 9,
+              "denominator": 15,
+              "percent": 60.0
+            },
+            "outside_assumed_weekdays_08_19_excl_holidays": {
+              "count": 9,
+              "denominator": 15,
+              "percent": 60.0
+            },
+            "ingestion_lag_minutes": {
+              "n": 15,
+              "min": 0.693,
+              "median": 7.347,
+              "mean": 11.714,
+              "p95_nearest_rank": 28.636,
+              "max": 28.636
+            },
+            "lag_over_45_min": {
+              "count": 0,
+              "denominator": 15,
+              "percent": 0.0
+            },
+            "lag_over_24h": {
+              "count": 0,
+              "denominator": 15,
+              "percent": 0.0
+            },
+            "archived_records": 0
+          }
+        }
+      ],
+      "monthly_all_routes_records": {
+        "2025-10": 53,
+        "2025-11": 114,
+        "2025-12": 100,
+        "2026-01": 122,
+        "2026-02": 99,
+        "2026-03": 244,
+        "2026-04": 131,
+        "2026-05": 122,
+        "2026-06": 152,
+        "2026-07": 98,
+        "2026-08": 93,
+        "2026-09": 102,
+        "2026-10": 69
+      },
+      "theoretical_wait_scenarios": {
+        "weekdays_09_18_excl_holidays": {
+          "status": "hypothetical, not actual contact",
+          "hours": {
+            "n": 524,
+            "min": 0.022,
+            "median": 14.626,
+            "mean": 25.677,
+            "p95_nearest_rank": 68.192,
+            "max": 134.968
+          },
+          "over_24h": 191
+        },
+        "weekdays_08_19_excl_holidays": {
+          "status": "hypothetical, not actual contact",
+          "hours": {
+            "n": 453,
+            "min": 0.031,
+            "median": 16.107,
+            "mean": 25.931,
+            "p95_nearest_rank": 67.631,
+            "max": 131.819
+          },
+          "over_24h": 173
+        }
+      },
+      "observed_earliest_outbound_log": {
+        "definition": "Earliest recorded outbound email or media message after application and before period end; not guaranteed first actual contact. SMS zero records. Delivery status NULL in all queried logs; not proof of delivery. Excludes unknown application time sources.",
+        "coverage": {
+          "count": 178,
+          "denominator": 887,
+          "percent": 20.07
+        },
+        "hours": {
+          "n": 178,
+          "min": 0.011,
+          "median": 17.616,
+          "mean": 34.212,
+          "p95_nearest_rank": 141.775,
+          "max": 483.999
+        },
+        "over_24h": 64,
+        "by_media_count": {
+          "58": 5,
+          "10": 28,
+          "6": 142,
+          "68": 2,
+          "21": 1
+        },
+        "missing_log_is_not_no_contact": true
+      },
+      "sensitivity_exclude_archived": {
+        "records": 721,
+        "hour_bins": {
+          "0": 13,
+          "1": 6,
+          "2": 6,
+          "3": 4,
+          "4": 1,
+          "5": 8,
+          "6": 13,
+          "7": 24,
+          "8": 28,
+          "9": 39,
+          "10": 23,
+          "11": 42,
+          "12": 60,
+          "13": 59,
+          "14": 46,
+          "15": 40,
+          "16": 52,
+          "17": 50,
+          "18": 45,
+          "19": 28,
+          "20": 43,
+          "21": 42,
+          "22": 30,
+          "23": 19
+        },
+        "time_bands": {
+          "06-09": {
+            "count": 65,
+            "denominator": 721,
+            "percent": 9.02
+          },
+          "09-18": {
+            "count": 411,
+            "denominator": 721,
+            "percent": 57.0
+          },
+          "18-22": {
+            "count": 158,
+            "denominator": 721,
+            "percent": 21.91
+          },
+          "22-06": {
+            "count": 87,
+            "denominator": 721,
+            "percent": 12.07
+          }
+        },
+        "night_18_06": {
+          "count": 245,
+          "denominator": 721,
+          "percent": 33.98
+        },
+        "weekday_counts_mon_to_sun": [
+          113,
+          107,
+          105,
+          122,
+          108,
+          85,
+          81
+        ],
+        "weekend": {
+          "count": 166,
+          "denominator": 721,
+          "percent": 23.02
+        },
+        "holiday_including_weekend": {
+          "count": 38,
+          "denominator": 721,
+          "percent": 5.27
+        },
+        "holiday_weekday_only": {
+          "count": 34,
+          "denominator": 721,
+          "percent": 4.72
+        },
+        "weekend_or_holiday": {
+          "count": 200,
+          "denominator": 721,
+          "percent": 27.74
+        },
+        "outside_assumed_weekdays_09_18_excl_holidays": {
+          "count": 416,
+          "denominator": 721,
+          "percent": 57.7
+        },
+        "outside_assumed_weekdays_08_19_excl_holidays": {
+          "count": 365,
+          "denominator": 721,
+          "percent": 50.62
+        },
+        "ingestion_lag_minutes": {
+          "n": 721,
+          "min": 0.371,
+          "median": 11.412,
+          "mean": 14.803,
+          "p95_nearest_rank": 29.723,
+          "max": 1021.217
+        },
+        "lag_over_45_min": {
+          "count": 5,
+          "denominator": 721,
+          "percent": 0.69
+        },
+        "lag_over_24h": {
+          "count": 0,
+          "denominator": 721,
+          "percent": 0.0
+        },
+        "archived_records": 0
+      }
+    }
+  },
+  "definitions": {
+    "record_unit": "application records, not deduplicated people",
+    "filter": "is_subscribe=1 AND is_delete_apply=0; archive included",
+    "external_media": "media_type in (3,6,10,11,12,16,21,33,58,63,68); excludes owned media_type=999",
+    "time_analysis": "external_media excluding date-only media 3,11 and all-midnight media 63",
+    "media_type_null": "manual/other or web; excluded from time analysis; no implication all are referrals",
+    "actual_first_contact": "not fully established; recorded earliest outbound log available for subset only",
+    "operating_hours": "not established; 09-18 and 08-19 are scenarios only"
+  },
+  "period_boundary": "start inclusive; end exclusive 2026-10-22 00:00 JST, includes entire Oct 21. 3m starts Jul 21 00:00, 12m starts Oct 21 2025 00:00; label matches source calendar dates, not exact duration of 3/12 months.",
+  "holiday_source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
+  "media_formats": [
+    {
+      "media_id": 3,
+      "media_name": "ハローワーク",
+      "subscribe_date_format": "%Y年%m月%d日"
+    },
+    {
+      "media_id": 6,
+      "media_name": "ジョブメドレー",
+      "subscribe_date_format": "%Y-%m-%dT%H:%M:%S.%f+09:00"
+    },
+    {
+      "media_id": 10,
+      "media_name": "ウェルミージョブ(旧カイゴジョブ)",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    },
+    {
+      "media_id": 11,
+      "media_name": "リジョブケア(旧リジョブ介護)",
+      "subscribe_date_format": "%Y年%m月%d日"
+    },
+    {
+      "media_id": 12,
+      "media_name": "バイトル/バイトルPRO",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    },
+    {
+      "media_id": 16,
+      "media_name": "engage",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    },
+    {
+      "media_id": 21,
+      "media_name": "キャリオス ワーク（旧 介護求人ナビ）",
+      "subscribe_date_format": "%Y-%m-%d %H:%M:%S"
+    },
+    {
+      "media_id": 33,
+      "media_name": "求人ボックス",
+      "subscribe_date_format": "%Y/%m/%d %H:%M"
+    },
+    {
+      "media_id": 58,
+      "media_name": "Airwork2.0",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    },
+    {
+      "media_id": 63,
+      "media_name": "ジョブコロ",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    },
+    {
+      "media_id": 68,
+      "media_name": "ジョブノート",
+      "subscribe_date_format": "%Y/%m/%d %H:%M"
+    },
+    {
+      "media_id": 999,
+      "media_name": "HRモンスター求人",
+      "subscribe_date_format": "%Y/%m/%d %H:%M:%S"
+    }
+  ],
+  "operation_logs": {
+    "all_logs": {
+      "count": 17149,
+      "active_dates": 87,
+      "hour_bins": {
+        "0": 34,
+        "1": 7,
+        "2": 2,
+        "3": 7,
+        "4": 0,
+        "5": 0,
+        "6": 10,
+        "7": 164,
+        "8": 449,
+        "9": 2935,
+        "10": 2630,
+        "11": 1954,
+        "12": 1920,
+        "13": 1396,
+        "14": 941,
+        "15": 1429,
+        "16": 1273,
+        "17": 1057,
+        "18": 722,
+        "19": 155,
+        "20": 34,
+        "21": 22,
+        "22": 8,
+        "23": 0
+      },
+      "weekend_count": 500,
+      "holiday_count": 629,
+      "weekend_or_holiday_count": 1129,
+      "weekend_or_holiday_dates": 25,
+      "weekdays_09_18_excl_holidays": {
+        "count": 14717,
+        "denominator": 17149,
+        "percent": 85.82
+      },
+      "daily_hour_cells": 735
+    },
+    "active_logs": {
+      "count": 4750,
+      "active_dates": 80,
+      "hour_bins": {
+        "0": 15,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 131,
+        "9": 975,
+        "10": 843,
+        "11": 423,
+        "12": 616,
+        "13": 362,
+        "14": 209,
+        "15": 329,
+        "16": 336,
+        "17": 250,
+        "18": 234,
+        "19": 27,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0
+      },
+      "weekend_count": 177,
+      "holiday_count": 204,
+      "weekend_or_holiday_count": 381,
+      "weekend_or_holiday_dates": 18,
+      "weekdays_09_18_excl_holidays": {
+        "count": 4099,
+        "denominator": 4750,
+        "percent": 86.29
+      },
+      "daily_hour_cells": 361
+    },
+    "captions": [
+      {
+        "caption": "HRモンスター非表示",
+        "n": 5084
+      },
+      {
+        "caption": "HRモンスター再表示",
+        "n": 4556
+      },
+      {
+        "caption": "応募者データ変更",
+        "n": 3989
+      },
+      {
+        "caption": "HRモンスターアクセス",
+        "n": 1044
+      },
+      {
+        "caption": "テーブル設定変更",
+        "n": 1041
+      },
+      {
+        "caption": "HRモンスター離脱",
+        "n": 644
+      },
+      {
+        "caption": "応募者ステージ変更",
+        "n": 366
+      },
+      {
+        "caption": "応募者詳細画面 保存",
+        "n": 209
+      },
+      {
+        "caption": "新規応募者登録",
+        "n": 118
+      },
+      {
+        "caption": "応募者情報エクスポート",
+        "n": 68
+      },
+      {
+        "caption": "応募者生年月日選択",
+        "n": 9
+      },
+      {
+        "caption": "外部媒体連携　削除",
+        "n": 4
+      },
+      {
+        "caption": "外部媒体連携　変更",
+        "n": 4
+      },
+      {
+        "caption": "外部媒体連携　登録",
+        "n": 3
+      },
+      {
+        "caption": "媒体連携項目マスター",
+        "n": 3
+      },
+      {
+        "caption": "媒体連携項目マスター編集状態遷移",
+        "n": 1
+      },
+      {
+        "caption": "媒体連携項目マスター編集保存",
+        "n": 1
+      },
+      {
+        "caption": "Agent Portal 応募者リスト切替",
+        "n": 1
+      },
+      {
+        "caption": "Agent Portal 未読メッセージ一覧を開く",
+        "n": 1
+      },
+      {
+        "caption": "Agent Portal ステージ別応募者 全画面表示切替",
+        "n": 1
+      },
+      {
+        "caption": "Agent Portal 母集団形成ハブ 応募者を集める",
+        "n": 1
+      },
+      {
+        "caption": "Agent Portal 会社切替",
+        "n": 1
+      }
+    ]
+  },
+  "contact_log_counts": {
+    "directtalk_emaillog": [
+      {
+        "inbound": 0,
+        "delivery_status": null,
+        "n": 281,
+        "in3": "28"
+      }
+    ],
+    "directtalk_smslog": [],
+    "directtalk_mediamessagelog": [
+      {
+        "inbound": 1,
+        "delivery_status": null,
+        "n": 234,
+        "in3": "209"
+      },
+      {
+        "inbound": 0,
+        "delivery_status": null,
+        "n": 220,
+        "in3": "186"
+      }
+    ]
+  },
+  "manual_registration_flags": [
+    {
+      "in3": 0,
+      "n": 350,
+      "manual_candidate": "348",
+      "web_candidate": "2"
+    },
+    {
+      "in3": 1,
+      "n": 117,
+      "manual_candidate": "117",
+      "web_candidate": "0"
+    }
+  ],
+  "generated_date_jst": "2026-10-22",
+  "warnings": [
+    "External media ID does not by itself prove fully automatic ingestion: CSV import may set media_type. Source flags show media_subscribe_id on 872/1015 external records in 12m; 3m was not separately queried (see source_flags).",
+    "Ingestion lag uses created_at minus subscribe_date, not verified scheduled job start/end. Historical backfill is included.",
+    "Date-only 3,11 and empirical date-only 63 excluded from hourly and lag statistics. Their count is retained in total external applications.",
+    "Operating logs include page visibility events; active_logs selects five explicit action captions, but does not measure contact or staffed shifts.",
+    "Current nondeleted subscribed snapshot at query time; source-period historical deletion/archive state cannot be reconstructed.",
+    "End-inclusive Oct 21 creates 93 calendar days / 366 calendar days, and division by 3 or 12 is a reporting convention, not exact monthly exposure."
+  ],
+  "source_flags": [
+    {
+      "media_type": null,
+      "n": 467,
+      "media_app_id": "0",
+      "account_id": "0",
+      "route_present": "0",
+      "url_present": "2",
+      "subsecond": "391",
+      "midnight": "0"
+    },
+    {
+      "media_type": 58,
+      "n": 169,
+      "media_app_id": "169",
+      "account_id": "0",
+      "route_present": "169",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 6,
+      "n": 479,
+      "media_app_id": "479",
+      "account_id": "0",
+      "route_present": "479",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 11,
+      "n": 40,
+      "media_app_id": "0",
+      "account_id": "0",
+      "route_present": "40",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 68,
+      "n": 15,
+      "media_app_id": "0",
+      "account_id": "0",
+      "route_present": "15",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 10,
+      "n": 183,
+      "media_app_id": "183",
+      "account_id": "0",
+      "route_present": "183",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 16,
+      "n": 4,
+      "media_app_id": "0",
+      "account_id": "0",
+      "route_present": "4",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 63,
+      "n": 4,
+      "media_app_id": "4",
+      "account_id": "0",
+      "route_present": "4",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 3,
+      "n": 84,
+      "media_app_id": "0",
+      "account_id": "0",
+      "route_present": "84",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 999,
+      "n": 17,
+      "media_app_id": "17",
+      "account_id": "0",
+      "route_present": "17",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 21,
+      "n": 29,
+      "media_app_id": "29",
+      "account_id": "0",
+      "route_present": "29",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 12,
+      "n": 6,
+      "media_app_id": "6",
+      "account_id": "0",
+      "route_present": "6",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    },
+    {
+      "media_type": 33,
+      "n": 2,
+      "media_app_id": "2",
+      "account_id": "0",
+      "route_present": "2",
+      "url_present": "0",
+      "subsecond": "0",
+      "midnight": "0"
+    }
+  ],
+  "sql_queries": [
+    {
+      "label": "time_second",
+      "sql": "SELECT media_type,subscribe_date,created_at,is_archive,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive ORDER BY subscribe_date LIMIT 500 OFFSET 500"
+    },
+    {
+      "label": "time_third",
+      "sql": "SELECT media_type,subscribe_date,created_at,is_archive,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive ORDER BY subscribe_date LIMIT 500 OFFSET 1000"
+    },
+    {
+      "label": "source_flags",
+      "sql": "SELECT media_type,COUNT(*) n,SUM(media_subscribe_id IS NOT NULL AND media_subscribe_id!='') media_app_id,SUM(media_account_id IS NOT NULL AND media_account_id!='') account_id,SUM(recruit_route IS NOT NULL AND recruit_route!='') route_present,SUM(url IS NOT NULL AND url!='') url_present,SUM(MICROSECOND(subscribe_date)>0) subsecond,SUM(TIME(DATE_ADD(subscribe_date,INTERVAL 9 HOUR))='00:00:00') midnight FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type"
+    },
+    {
+      "label": "logs_second",
+      "sql": "SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n,COUNT(DISTINCT user_id) users FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 500 OFFSET 500"
+    },
+    {
+      "label": "active_logs",
+      "sql": "SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' AND caption IN ('応募者データ変更','応募者ステージ変更','応募者詳細画面 保存','新規応募者登録','応募者情報エクスポート') GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 500"
+    },
+    {
+      "label": "explain_directtalk_emaillog",
+      "sql": "EXPLAIN SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_emaillog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status"
+    },
+    {
+      "label": "directtalk_emaillog",
+      "sql": "SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_emaillog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status"
+    },
+    {
+      "label": "explain_directtalk_smslog",
+      "sql": "EXPLAIN SELECT is_receive inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_smslog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_receive,delivery_status"
+    },
+    {
+      "label": "directtalk_smslog",
+      "sql": "SELECT is_receive inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_smslog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_receive,delivery_status"
+    },
+    {
+      "label": "explain_directtalk_mediamessagelog",
+      "sql": "EXPLAIN SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_mediamessagelog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status"
+    },
+    {
+      "label": "directtalk_mediamessagelog",
+      "sql": "SELECT is_received inbound,delivery_status,COUNT(*) n,SUM(created_at>='2026-07-20 15:00:00') in3 FROM directtalk_mediamessagelog WHERE company_id=59 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY is_received,delivery_status"
+    },
+    {
+      "label": "first_contact_explain",
+      "sql": "EXPLAIN SELECT s.media_type,s.subscribe_date,MIN(c.created_at) first_outbound_log,COUNT(*) logs FROM directtalk_seeker s JOIN (SELECT seeker_id,created_at FROM directtalk_emaillog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' UNION ALL SELECT seeker_id,created_at FROM directtalk_mediamessagelog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00') c ON c.seeker_id=s.id AND c.created_at>=s.subscribe_date WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_subscribe=1 AND s.is_delete_apply=0 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.id,s.media_type,s.subscribe_date ORDER BY s.subscribe_date LIMIT 500"
+    },
+    {
+      "label": "first_contact",
+      "sql": "SELECT s.media_type,s.subscribe_date,MIN(c.created_at) first_outbound_log,COUNT(*) logs FROM directtalk_seeker s JOIN (SELECT seeker_id,created_at FROM directtalk_emaillog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00' UNION ALL SELECT seeker_id,created_at FROM directtalk_mediamessagelog WHERE company_id=59 AND is_received=0 AND created_at>='2025-10-20 15:00:00' AND created_at<'2026-10-21 15:00:00') c ON c.seeker_id=s.id AND c.created_at>=s.subscribe_date WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_subscribe=1 AND s.is_delete_apply=0 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.id,s.media_type,s.subscribe_date ORDER BY s.subscribe_date LIMIT 500"
+    },
+    {
+      "label": "time_first",
+      "sql": "SELECT media_type,subscribe_date,created_at,is_archive,(url IS NULL OR url='') url_blank,(recruit_url IS NULL OR recruit_url='') recruit_url_blank,COUNT(*) n FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' GROUP BY media_type,subscribe_date,created_at,is_archive,url_blank,recruit_url_blank ORDER BY subscribe_date LIMIT 2000"
+    },
+    {
+      "label": "media_counts",
+      "sql": "SELECT s.media_type,m.media_name,COUNT(*) n,SUM(s.subscribe_date>='2026-07-20 15:00:00') n3,SUM(s.created_at=s.subscribe_date) same_time,SUM(s.is_archive=1) archived FROM directtalk_seeker s LEFT JOIN recruitment_media_recruitmentmedia m ON m.media_id=s.media_type WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date>='2025-10-20 15:00:00' AND s.subscribe_date<'2026-10-21 15:00:00' GROUP BY s.media_type,m.media_name"
+    },
+    {
+      "label": "logs_first",
+      "sql": "SELECT DATE(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_date,HOUR(DATE_ADD(created_at,INTERVAL 9 HOUR)) jst_hour,COUNT(*) n,COUNT(DISTINCT user_id) users FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY jst_date,jst_hour ORDER BY jst_date,jst_hour LIMIT 2000"
+    },
+    {
+      "label": "captions",
+      "sql": "SELECT caption,COUNT(*) n FROM users_usercontrollog WHERE company_id=59 AND created_at>='2026-07-20 15:00:00' AND created_at<'2026-10-21 15:00:00' GROUP BY caption ORDER BY n DESC LIMIT 50"
+    },
+    {
+      "label": "media_formats",
+      "sql": "SELECT media_id,media_name,subscribe_date_format FROM recruitment_media_recruitmentmedia WHERE media_id IN (3,6,10,11,12,16,21,33,58,63,68,999)"
+    },
+    {
+      "label": "manual_flags",
+      "sql": "SELECT (subscribe_date>='2026-07-20 15:00:00') in3,COUNT(*) n,SUM(url IS NULL OR url='') manual_candidate,SUM(url IS NOT NULL AND url!='') web_candidate FROM directtalk_seeker WHERE `group`='1dad12e572955a7fc7fbb820a0b30a79' AND is_delete_apply=0 AND is_subscribe=1 AND subscribe_date>='2025-10-20 15:00:00' AND subscribe_date<'2026-10-21 15:00:00' AND media_type IS NULL GROUP BY in3"
+    }
+  ],
+  "query_safety": {
+    "read_only": true,
+    "seeker_explain_estimated_rows": 23570,
+    "seeker_index": "idx_seeker_optimize",
+    "control_log_explain_estimated_rows": 141446,
+    "control_log_index": "company_id index",
+    "pagination": "MCP caps at 500 rows. Applicant groups read as 500+500+499; log date-hour cells 500+235; active action cells 361. Group total matches independent media counts.",
+    "pii": "No names, emails, phones, addresses, message bodies or seeker IDs saved in deliverables."
+  },
+  "source_code_evidence": [
+    {
+      "file": "/root/project/hrm_project/back/ndr/settings.py",
+      "lines": "380,386",
+      "finding": "Asia/Tokyo and USE_TZ=True"
+    },
+    {
+      "file": "/root/project/hrm_project/back/domain_modules/seeker/applicant_manage.py",
+      "lines": "983-985,2305-2353",
+      "finding": "Manual/other/web classification; CSV import can assign media_type"
+    },
+    {
+      "file": "/root/project/hrm_project/back/directtalk/models.py",
+      "lines": "1084-1135,1240-1290",
+      "finding": "EmailLog and MediaMessageLog sender/time/status semantics"
+    },
+    {
+      "file": "/root/project/hrm_project/back/domain_modules/communication_tools/media_messaging/jobmedley.py",
+      "lines": "430-470",
+      "finding": "Media sender direction and original created_at parsing"
+    },
+    {
+      "file": "/root/project/hrm_project/batch/media_cooperation_batch/crawler/jobmedley.py",
+      "lines": "725-744",
+      "finding": "Fallback to notify_now when media created_at absent"
+    }
+  ]
+}

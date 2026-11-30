@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT CASE WHEN created_at >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,is_receive,from_scenario,delivery_status,COUNT(*) n,COUNT(DISTINCT seeker_id) seekers FROM directtalk_smslog WHERE company_id=59 AND created_at >= '2025-10-20 15:00:00' AND created_at < '2026-10-21 15:00:00' GROUP BY period,is_receive,from_scenario,delivery_status"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"period\",\n    \"is_receive\",\n    \"from_scenario\",\n    \"delivery_status\",\n    \"n\",\n    \"seekers\"\n  ],\n  \"rows\": [],\n  \"row_count\": 0,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT COUNT(*) n,COUNT(DISTINCT NULLIF(s.applicant_id,0)) distinct_applicant_ids,SUM(s.is_archive) archived,SUM(s.recruitment_flow_status_id IS NOT NULL) with_status FROM directtalk_seeker s WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00'"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"n\",\n    \"distinct_applicant_ids\",\n    \"archived\",\n    \"with_status\"\n  ],\n  \"rows\": [\n    [\n      1499,\n      1499,\n      \"202\",\n      \"0\"\n    ]\n  ],\n  \"row_count\": 1,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

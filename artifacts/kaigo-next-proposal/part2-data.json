@@ -1,0 +1,6450 @@
+{
+  "company": {
+    "id": 59,
+    "company_hash": "1dad12e572955a7fc7fbb820a0b30a79",
+    "name": "株式会社介護NEXT"
+  },
+  "status": "completed_with_explicit_measurement_limits",
+  "extracted_at_utc": "2026-10-22T01:38:32.541577+00:00",
+  "periods": {
+    "recent3m": {
+      "start_jst": "2026-07-21T00:00:00+09:00",
+      "end_exclusive_jst": "2026-10-22T00:00:00+09:00",
+      "start_db_utc": "2026-07-20 15:00:00",
+      "end_exclusive_db_utc": "2026-10-21 15:00:00"
+    },
+    "12m": {
+      "start_jst": "2025-10-21T00:00:00+09:00",
+      "end_exclusive_jst": "2026-10-22T00:00:00+09:00",
+      "start_db_utc": "2025-10-20 15:00:00",
+      "end_exclusive_db_utc": "2026-10-21 15:00:00"
+    }
+  },
+  "cohort_definition": {
+    "filters": "`group`=company_hash AND is_subscribe=1 AND is_delete_apply=0; subscribe_date within period",
+    "unit": "応募レコード（人ではない）",
+    "archive": "主集計では含む。全除外の感度分析を併記。重複フラグとは扱わない。",
+    "snapshot": "応募期間を固定、選考段階は抽出時点の現在値。2026-10-21時点を復元した数値ではない。",
+    "deduplication": "applicant_idは1499件全て異なるが同一人物の再応募は未統合。個人情報列は照会していない。"
+  },
+  "stage_definitions": {
+    "391": "面接後：不採用",
+    "388": "面接前：不採用",
+    "None": null,
+    "389": "連絡つかず離脱",
+    "387": "面接前：辞退",
+    "393": "採用🌞",
+    "390": "面接後：辞退",
+    "392": "採用予定",
+    "382": "応募",
+    "383": "面接調整中",
+    "385": "面接設定完了"
+  },
+  "metrics": {
+    "recent3m": {
+      "all_records": {
+        "records": 298,
+        "archived_records": 10,
+        "current_stages": {
+          "387": 38,
+          "None": 7,
+          "388": 141,
+          "393": 23,
+          "392": 8,
+          "389": 24,
+          "391": 24,
+          "383": 7,
+          "385": 16,
+          "390": 10
+        },
+        "no_contact": {
+          "count": 24,
+          "denominator": 298,
+          "percent": 8.0537
+        },
+        "pre_interview_withdrawal": {
+          "count": 38,
+          "denominator": 298,
+          "percent": 12.7517
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 62,
+          "denominator": 298,
+          "percent": 20.8054
+        },
+        "pre_interview_rejection_separate": {
+          "count": 141,
+          "denominator": 298,
+          "percent": 47.3154
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 23,
+          "denominator": 298,
+          "percent": 7.7181
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 16,
+          "denominator": 298,
+          "percent": 5.3691
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 65,
+          "denominator": 298,
+          "percent": 21.8121
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 34,
+          "denominator": 298,
+          "percent": 11.4094
+        },
+        "stage_unknown": {
+          "count": 7,
+          "denominator": 298,
+          "percent": 2.349
+        }
+      },
+      "archive_excluded_sensitivity": {
+        "records": 288,
+        "archived_records": 0,
+        "current_stages": {
+          "387": 38,
+          "388": 140,
+          "393": 23,
+          "392": 8,
+          "389": 24,
+          "391": 24,
+          "383": 7,
+          "385": 14,
+          "390": 10
+        },
+        "no_contact": {
+          "count": 24,
+          "denominator": 288,
+          "percent": 8.3333
+        },
+        "pre_interview_withdrawal": {
+          "count": 38,
+          "denominator": 288,
+          "percent": 13.1944
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 62,
+          "denominator": 288,
+          "percent": 21.5278
+        },
+        "pre_interview_rejection_separate": {
+          "count": 140,
+          "denominator": 288,
+          "percent": 48.6111
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 23,
+          "denominator": 288,
+          "percent": 7.9861
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 14,
+          "denominator": 288,
+          "percent": 4.8611
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 65,
+          "denominator": 288,
+          "percent": 22.5694
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 34,
+          "denominator": 288,
+          "percent": 11.8056
+        },
+        "stage_unknown": {
+          "count": 0,
+          "denominator": 288,
+          "percent": 0.0
+        }
+      },
+      "media_code_present_including_hellowork_and_own": {
+        "records": 181,
+        "archived_records": 8,
+        "current_stages": {
+          "387": 19,
+          "None": 7,
+          "393": 10,
+          "388": 84,
+          "392": 5,
+          "389": 18,
+          "391": 16,
+          "383": 3,
+          "385": 10,
+          "390": 9
+        },
+        "no_contact": {
+          "count": 18,
+          "denominator": 181,
+          "percent": 9.9448
+        },
+        "pre_interview_withdrawal": {
+          "count": 19,
+          "denominator": 181,
+          "percent": 10.4972
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 37,
+          "denominator": 181,
+          "percent": 20.442
+        },
+        "pre_interview_rejection_separate": {
+          "count": 84,
+          "denominator": 181,
+          "percent": 46.4088
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 10,
+          "denominator": 181,
+          "percent": 5.5249
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 10,
+          "denominator": 181,
+          "percent": 5.5249
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 40,
+          "denominator": 181,
+          "percent": 22.0994
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 25,
+          "denominator": 181,
+          "percent": 13.8122
+        },
+        "stage_unknown": {
+          "count": 7,
+          "denominator": 181,
+          "percent": 3.8674
+        }
+      },
+      "external_media_or_ats_code_only": {
+        "records": 163,
+        "archived_records": 6,
+        "current_stages": {
+          "387": 18,
+          "None": 6,
+          "393": 5,
+          "388": 83,
+          "392": 5,
+          "389": 18,
+          "391": 11,
+          "383": 3,
+          "385": 7,
+          "390": 7
+        },
+        "no_contact": {
+          "count": 18,
+          "denominator": 163,
+          "percent": 11.0429
+        },
+        "pre_interview_withdrawal": {
+          "count": 18,
+          "denominator": 163,
+          "percent": 11.0429
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 36,
+          "denominator": 163,
+          "percent": 22.0859
+        },
+        "pre_interview_rejection_separate": {
+          "count": 83,
+          "denominator": 163,
+          "percent": 50.9202
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 5,
+          "denominator": 163,
+          "percent": 3.0675
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 7,
+          "denominator": 163,
+          "percent": 4.2945
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 28,
+          "denominator": 163,
+          "percent": 17.1779
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 18,
+          "denominator": 163,
+          "percent": 11.0429
+        },
+        "stage_unknown": {
+          "count": 6,
+          "denominator": 163,
+          "percent": 3.681
+        }
+      }
+    },
+    "12m": {
+      "all_records": {
+        "records": 1499,
+        "archived_records": 202,
+        "current_stages": {
+          "391": 161,
+          "388": 582,
+          "None": 188,
+          "389": 133,
+          "387": 196,
+          "393": 117,
+          "390": 71,
+          "392": 15,
+          "382": 3,
+          "383": 10,
+          "385": 23
+        },
+        "no_contact": {
+          "count": 133,
+          "denominator": 1499,
+          "percent": 8.8726
+        },
+        "pre_interview_withdrawal": {
+          "count": 196,
+          "denominator": 1499,
+          "percent": 13.0754
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 329,
+          "denominator": 1499,
+          "percent": 21.948
+        },
+        "pre_interview_rejection_separate": {
+          "count": 582,
+          "denominator": 1499,
+          "percent": 38.8259
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 117,
+          "denominator": 1499,
+          "percent": 7.8052
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 23,
+          "denominator": 1499,
+          "percent": 1.5344
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 364,
+          "denominator": 1499,
+          "percent": 24.2829
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 232,
+          "denominator": 1499,
+          "percent": 15.477
+        },
+        "stage_unknown": {
+          "count": 188,
+          "denominator": 1499,
+          "percent": 12.5417
+        }
+      },
+      "archive_excluded_sensitivity": {
+        "records": 1297,
+        "archived_records": 0,
+        "current_stages": {
+          "391": 161,
+          "388": 581,
+          "389": 133,
+          "387": 195,
+          "393": 116,
+          "390": 71,
+          "392": 15,
+          "383": 7,
+          "385": 17,
+          "382": 1
+        },
+        "no_contact": {
+          "count": 133,
+          "denominator": 1297,
+          "percent": 10.2544
+        },
+        "pre_interview_withdrawal": {
+          "count": 195,
+          "denominator": 1297,
+          "percent": 15.0347
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 328,
+          "denominator": 1297,
+          "percent": 25.2891
+        },
+        "pre_interview_rejection_separate": {
+          "count": 581,
+          "denominator": 1297,
+          "percent": 44.7957
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 116,
+          "denominator": 1297,
+          "percent": 8.9437
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 17,
+          "denominator": 1297,
+          "percent": 1.3107
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 363,
+          "denominator": 1297,
+          "percent": 27.9877
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 232,
+          "denominator": 1297,
+          "percent": 17.8874
+        },
+        "stage_unknown": {
+          "count": 0,
+          "denominator": 1297,
+          "percent": 0.0
+        }
+      },
+      "media_code_present_including_hellowork_and_own": {
+        "records": 1032,
+        "archived_records": 190,
+        "current_stages": {
+          "None": 185,
+          "389": 101,
+          "387": 121,
+          "388": 377,
+          "390": 56,
+          "391": 109,
+          "393": 56,
+          "392": 8,
+          "383": 4,
+          "385": 13,
+          "382": 2
+        },
+        "no_contact": {
+          "count": 101,
+          "denominator": 1032,
+          "percent": 9.7868
+        },
+        "pre_interview_withdrawal": {
+          "count": 121,
+          "denominator": 1032,
+          "percent": 11.7248
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 222,
+          "denominator": 1032,
+          "percent": 21.5116
+        },
+        "pre_interview_rejection_separate": {
+          "count": 377,
+          "denominator": 1032,
+          "percent": 36.531
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 56,
+          "denominator": 1032,
+          "percent": 5.4264
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 13,
+          "denominator": 1032,
+          "percent": 1.2597
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 229,
+          "denominator": 1032,
+          "percent": 22.1899
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 165,
+          "denominator": 1032,
+          "percent": 15.9884
+        },
+        "stage_unknown": {
+          "count": 185,
+          "denominator": 1032,
+          "percent": 17.9264
+        }
+      },
+      "external_media_or_ats_code_only": {
+        "records": 931,
+        "archived_records": 169,
+        "current_stages": {
+          "None": 166,
+          "389": 101,
+          "387": 110,
+          "388": 365,
+          "390": 44,
+          "391": 86,
+          "393": 36,
+          "392": 8,
+          "383": 4,
+          "385": 9,
+          "382": 2
+        },
+        "no_contact": {
+          "count": 101,
+          "denominator": 931,
+          "percent": 10.8485
+        },
+        "pre_interview_withdrawal": {
+          "count": 110,
+          "denominator": 931,
+          "percent": 11.8153
+        },
+        "no_contact_plus_pre_interview_withdrawal": {
+          "count": 211,
+          "denominator": 931,
+          "percent": 22.6638
+        },
+        "pre_interview_rejection_separate": {
+          "count": 365,
+          "denominator": 931,
+          "percent": 39.2052
+        },
+        "hired_stage_not_verified_joining": {
+          "count": 36,
+          "denominator": 931,
+          "percent": 3.8668
+        },
+        "interview_set_current_stage_not_cumulative": {
+          "count": 9,
+          "denominator": 931,
+          "percent": 0.9667
+        },
+        "post_interview_stage_proxy_including_hiring": {
+          "count": 174,
+          "denominator": 931,
+          "percent": 18.6896
+        },
+        "post_interview_stage_explicit_only": {
+          "count": 130,
+          "denominator": 931,
+          "percent": 13.9635
+        },
+        "stage_unknown": {
+          "count": 166,
+          "denominator": 931,
+          "percent": 17.8303
+        }
+      }
+    }
+  },
+  "route_classification": {
+    "rule_priority": "media_typeを媒体マスタmedia_idへJOIN、次にカスタム項目1031の明示ラベル。未確認はother_or_unresolved。",
+    "external_manual_labels": [
+      "みんジョブ",
+      "かるける",
+      "ジョブコロ",
+      "ジョブメドレー",
+      "ウェルミージョブ",
+      "介護求人ナビ",
+      "エン転職",
+      "求人ボックス",
+      "バイトな女子",
+      "介護な女子",
+      "マイナビ"
+    ],
+    "own_direct_labels": [
+      "HP",
+      "直接応募",
+      "店舗直応募",
+      "サイト見て、店舗直電"
+    ],
+    "ambiguous_examples": [
+      "紹介",
+      "ReSTA",
+      "直截応募",
+      "ユーケア経由",
+      "タイミー経由",
+      "復縁"
+    ],
+    "by_period": {
+      "recent3m": {
+        "external_media_or_ats_code": {
+          "records": 163,
+          "archived_records": 6,
+          "current_stages": {
+            "387": 18,
+            "None": 6,
+            "393": 5,
+            "388": 83,
+            "392": 5,
+            "389": 18,
+            "391": 11,
+            "383": 3,
+            "385": 7,
+            "390": 7
+          },
+          "no_contact": {
+            "count": 18,
+            "denominator": 163,
+            "percent": 11.0429
+          },
+          "pre_interview_withdrawal": {
+            "count": 18,
+            "denominator": 163,
+            "percent": 11.0429
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 36,
+            "denominator": 163,
+            "percent": 22.0859
+          },
+          "pre_interview_rejection_separate": {
+            "count": 83,
+            "denominator": 163,
+            "percent": 50.9202
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 5,
+            "denominator": 163,
+            "percent": 3.0675
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 7,
+            "denominator": 163,
+            "percent": 4.2945
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 28,
+            "denominator": 163,
+            "percent": 17.1779
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 18,
+            "denominator": 163,
+            "percent": 11.0429
+          },
+          "stage_unknown": {
+            "count": 6,
+            "denominator": 163,
+            "percent": 3.681
+          }
+        },
+        "external_media_label_manual": {
+          "records": 81,
+          "archived_records": 0,
+          "current_stages": {
+            "388": 49,
+            "387": 15,
+            "393": 3,
+            "390": 1,
+            "391": 3,
+            "392": 2,
+            "389": 6,
+            "383": 2
+          },
+          "no_contact": {
+            "count": 6,
+            "denominator": 81,
+            "percent": 7.4074
+          },
+          "pre_interview_withdrawal": {
+            "count": 15,
+            "denominator": 81,
+            "percent": 18.5185
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 21,
+            "denominator": 81,
+            "percent": 25.9259
+          },
+          "pre_interview_rejection_separate": {
+            "count": 49,
+            "denominator": 81,
+            "percent": 60.4938
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 3,
+            "denominator": 81,
+            "percent": 3.7037
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 81,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 9,
+            "denominator": 81,
+            "percent": 11.1111
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 4,
+            "denominator": 81,
+            "percent": 4.9383
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 81,
+            "percent": 0.0
+          }
+        },
+        "employee_referral": {
+          "records": 4,
+          "archived_records": 0,
+          "current_stages": {
+            "393": 4
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 4,
+            "denominator": 4,
+            "percent": 100.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 4,
+            "denominator": 4,
+            "percent": 100.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 4,
+            "percent": 0.0
+          }
+        },
+        "own_or_direct_explicit_label": {
+          "records": 24,
+          "archived_records": 1,
+          "current_stages": {
+            "388": 7,
+            "387": 4,
+            "391": 4,
+            "393": 2,
+            "383": 2,
+            "385": 4,
+            "392": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 24,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 4,
+            "denominator": 24,
+            "percent": 16.6667
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 4,
+            "denominator": 24,
+            "percent": 16.6667
+          },
+          "pre_interview_rejection_separate": {
+            "count": 7,
+            "denominator": 24,
+            "percent": 29.1667
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 2,
+            "denominator": 24,
+            "percent": 8.3333
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 4,
+            "denominator": 24,
+            "percent": 16.6667
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 7,
+            "denominator": 24,
+            "percent": 29.1667
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 4,
+            "denominator": 24,
+            "percent": 16.6667
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 24,
+            "percent": 0.0
+          }
+        },
+        "hellowork": {
+          "records": 19,
+          "archived_records": 2,
+          "current_stages": {
+            "393": 6,
+            "391": 5,
+            "None": 1,
+            "385": 3,
+            "387": 1,
+            "390": 2,
+            "388": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 19,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 1,
+            "denominator": 19,
+            "percent": 5.2632
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 1,
+            "denominator": 19,
+            "percent": 5.2632
+          },
+          "pre_interview_rejection_separate": {
+            "count": 1,
+            "denominator": 19,
+            "percent": 5.2632
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 6,
+            "denominator": 19,
+            "percent": 31.5789
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 3,
+            "denominator": 19,
+            "percent": 15.7895
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 13,
+            "denominator": 19,
+            "percent": 68.4211
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 7,
+            "denominator": 19,
+            "percent": 36.8421
+          },
+          "stage_unknown": {
+            "count": 1,
+            "denominator": 19,
+            "percent": 5.2632
+          }
+        },
+        "agency_explicit_label": {
+          "records": 1,
+          "archived_records": 0,
+          "current_stages": {
+            "391": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 1,
+            "denominator": 1,
+            "percent": 100.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 1,
+            "denominator": 1,
+            "percent": 100.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          }
+        },
+        "other_or_unresolved": {
+          "records": 5,
+          "archived_records": 1,
+          "current_stages": {
+            "393": 3,
+            "385": 1,
+            "388": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 5,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 5,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 5,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 1,
+            "denominator": 5,
+            "percent": 20.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 3,
+            "denominator": 5,
+            "percent": 60.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 1,
+            "denominator": 5,
+            "percent": 20.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 3,
+            "denominator": 5,
+            "percent": 60.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 5,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 5,
+            "percent": 0.0
+          }
+        },
+        "school_source": {
+          "records": 1,
+          "archived_records": 0,
+          "current_stages": {
+            "385": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 1,
+            "denominator": 1,
+            "percent": 100.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          }
+        }
+      },
+      "12m": {
+        "hellowork": {
+          "records": 92,
+          "archived_records": 6,
+          "current_stages": {
+            "391": 24,
+            "393": 26,
+            "388": 11,
+            "None": 3,
+            "387": 11,
+            "390": 12,
+            "385": 5
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 92,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 11,
+            "denominator": 92,
+            "percent": 11.9565
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 11,
+            "denominator": 92,
+            "percent": 11.9565
+          },
+          "pre_interview_rejection_separate": {
+            "count": 11,
+            "denominator": 92,
+            "percent": 11.9565
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 26,
+            "denominator": 92,
+            "percent": 28.2609
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 5,
+            "denominator": 92,
+            "percent": 5.4348
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 62,
+            "denominator": 92,
+            "percent": 67.3913
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 36,
+            "denominator": 92,
+            "percent": 39.1304
+          },
+          "stage_unknown": {
+            "count": 3,
+            "denominator": 92,
+            "percent": 3.2609
+          }
+        },
+        "own_or_direct_explicit_label": {
+          "records": 89,
+          "archived_records": 3,
+          "current_stages": {
+            "388": 30,
+            "393": 15,
+            "389": 3,
+            "391": 13,
+            "387": 10,
+            "390": 8,
+            "383": 3,
+            "385": 5,
+            "392": 2
+          },
+          "no_contact": {
+            "count": 3,
+            "denominator": 89,
+            "percent": 3.3708
+          },
+          "pre_interview_withdrawal": {
+            "count": 10,
+            "denominator": 89,
+            "percent": 11.236
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 13,
+            "denominator": 89,
+            "percent": 14.6067
+          },
+          "pre_interview_rejection_separate": {
+            "count": 30,
+            "denominator": 89,
+            "percent": 33.7079
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 15,
+            "denominator": 89,
+            "percent": 16.8539
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 5,
+            "denominator": 89,
+            "percent": 5.618
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 38,
+            "denominator": 89,
+            "percent": 42.6966
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 21,
+            "denominator": 89,
+            "percent": 23.5955
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 89,
+            "percent": 0.0
+          }
+        },
+        "external_media_label_manual": {
+          "records": 329,
+          "archived_records": 4,
+          "current_stages": {
+            "388": 173,
+            "387": 64,
+            "391": 35,
+            "389": 29,
+            "393": 12,
+            "382": 1,
+            "390": 6,
+            "None": 1,
+            "392": 4,
+            "383": 3,
+            "385": 1
+          },
+          "no_contact": {
+            "count": 29,
+            "denominator": 329,
+            "percent": 8.8146
+          },
+          "pre_interview_withdrawal": {
+            "count": 64,
+            "denominator": 329,
+            "percent": 19.4529
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 93,
+            "denominator": 329,
+            "percent": 28.2675
+          },
+          "pre_interview_rejection_separate": {
+            "count": 173,
+            "denominator": 329,
+            "percent": 52.5836
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 12,
+            "denominator": 329,
+            "percent": 3.6474
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 1,
+            "denominator": 329,
+            "percent": 0.304
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 57,
+            "denominator": 329,
+            "percent": 17.3252
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 41,
+            "denominator": 329,
+            "percent": 12.462
+          },
+          "stage_unknown": {
+            "count": 1,
+            "denominator": 329,
+            "percent": 0.304
+          }
+        },
+        "external_media_or_ats_code": {
+          "records": 931,
+          "archived_records": 169,
+          "current_stages": {
+            "None": 166,
+            "389": 101,
+            "387": 110,
+            "388": 365,
+            "390": 44,
+            "391": 86,
+            "393": 36,
+            "392": 8,
+            "383": 4,
+            "385": 9,
+            "382": 2
+          },
+          "no_contact": {
+            "count": 101,
+            "denominator": 931,
+            "percent": 10.8485
+          },
+          "pre_interview_withdrawal": {
+            "count": 110,
+            "denominator": 931,
+            "percent": 11.8153
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 211,
+            "denominator": 931,
+            "percent": 22.6638
+          },
+          "pre_interview_rejection_separate": {
+            "count": 365,
+            "denominator": 931,
+            "percent": 39.2052
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 36,
+            "denominator": 931,
+            "percent": 3.8668
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 9,
+            "denominator": 931,
+            "percent": 0.9667
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 174,
+            "denominator": 931,
+            "percent": 18.6896
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 130,
+            "denominator": 931,
+            "percent": 13.9635
+          },
+          "stage_unknown": {
+            "count": 166,
+            "denominator": 931,
+            "percent": 17.8303
+          }
+        },
+        "other_or_unresolved": {
+          "records": 26,
+          "archived_records": 3,
+          "current_stages": {
+            "393": 16,
+            "391": 2,
+            "390": 1,
+            "387": 1,
+            "385": 1,
+            "None": 2,
+            "392": 1,
+            "388": 2
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 26,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 1,
+            "denominator": 26,
+            "percent": 3.8462
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 1,
+            "denominator": 26,
+            "percent": 3.8462
+          },
+          "pre_interview_rejection_separate": {
+            "count": 2,
+            "denominator": 26,
+            "percent": 7.6923
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 16,
+            "denominator": 26,
+            "percent": 61.5385
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 1,
+            "denominator": 26,
+            "percent": 3.8462
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 20,
+            "denominator": 26,
+            "percent": 76.9231
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 3,
+            "denominator": 26,
+            "percent": 11.5385
+          },
+          "stage_unknown": {
+            "count": 2,
+            "denominator": 26,
+            "percent": 7.6923
+          }
+        },
+        "employee_referral": {
+          "records": 7,
+          "archived_records": 0,
+          "current_stages": {
+            "393": 7
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 7,
+            "denominator": 7,
+            "percent": 100.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 7,
+            "denominator": 7,
+            "percent": 100.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          }
+        },
+        "own_site_code": {
+          "records": 17,
+          "archived_records": 16,
+          "current_stages": {
+            "None": 16,
+            "388": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 1,
+            "denominator": 17,
+            "percent": 5.8824
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 17,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 16,
+            "denominator": 17,
+            "percent": 94.1176
+          }
+        },
+        "agency_explicit_label": {
+          "records": 1,
+          "archived_records": 0,
+          "current_stages": {
+            "391": 1
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 1,
+            "denominator": 1,
+            "percent": 100.0
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 1,
+            "denominator": 1,
+            "percent": 100.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 1,
+            "percent": 0.0
+          }
+        },
+        "school_source": {
+          "records": 7,
+          "archived_records": 1,
+          "current_stages": {
+            "393": 5,
+            "385": 2
+          },
+          "no_contact": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "no_contact_plus_pre_interview_withdrawal": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "pre_interview_rejection_separate": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "hired_stage_not_verified_joining": {
+            "count": 5,
+            "denominator": 7,
+            "percent": 71.4286
+          },
+          "interview_set_current_stage_not_cumulative": {
+            "count": 2,
+            "denominator": 7,
+            "percent": 28.5714
+          },
+          "post_interview_stage_proxy_including_hiring": {
+            "count": 5,
+            "denominator": 7,
+            "percent": 71.4286
+          },
+          "post_interview_stage_explicit_only": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          },
+          "stage_unknown": {
+            "count": 0,
+            "denominator": 7,
+            "percent": 0.0
+          }
+        }
+      }
+    }
+  },
+  "interview_schedule_days": {
+    "recent3m": {
+      "all_records": {
+        "date_entries": 99,
+        "negative_days_excluded": 1,
+        "future_dates_excluded": 8,
+        "valid_records": 90,
+        "median_calendar_days": 5.5,
+        "mean_calendar_days": 7.055555555555555,
+        "min_days": 0,
+        "max_days": 30,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      },
+      "media_code_present": {
+        "date_entries": 61,
+        "negative_days_excluded": 0,
+        "future_dates_excluded": 4,
+        "valid_records": 57,
+        "median_calendar_days": 7,
+        "mean_calendar_days": 7.87719298245614,
+        "min_days": 1,
+        "max_days": 30,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      },
+      "external_media_or_ats_code_only": {
+        "date_entries": 45,
+        "negative_days_excluded": 0,
+        "future_dates_excluded": 2,
+        "valid_records": 43,
+        "median_calendar_days": 7,
+        "mean_calendar_days": 8.720930232558139,
+        "min_days": 1,
+        "max_days": 30,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      }
+    },
+    "12m": {
+      "all_records": {
+        "date_entries": 502,
+        "negative_days_excluded": 7,
+        "future_dates_excluded": 8,
+        "valid_records": 487,
+        "median_calendar_days": 6,
+        "mean_calendar_days": 7.188911704312115,
+        "min_days": 0,
+        "max_days": 34,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      },
+      "media_code_present": {
+        "date_entries": 313,
+        "negative_days_excluded": 0,
+        "future_dates_excluded": 4,
+        "valid_records": 309,
+        "median_calendar_days": 6,
+        "mean_calendar_days": 7.466019417475728,
+        "min_days": 1,
+        "max_days": 31,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      },
+      "external_media_or_ats_code_only": {
+        "date_entries": 243,
+        "negative_days_excluded": 0,
+        "future_dates_excluded": 2,
+        "valid_records": 241,
+        "median_calendar_days": 6,
+        "mean_calendar_days": 7.8921161825726145,
+        "min_days": 1,
+        "max_days": 31,
+        "definition": "応募JST日付からカスタム項目6828「面接日時」の予定日まで。実施・一次面接・登録時刻は未確認。"
+      }
+    }
+  },
+  "costs": {
+    "field_id": 1035,
+    "field_name": "採用費",
+    "tax_and_currency_basis": "項目名に税区分・通貨・費用範囲の指定なし。円としての解釈は参考のみ。",
+    "12m": {
+      "all_records": 1499,
+      "with_custom_cost_row": 19,
+      "nonempty_cost_records": 12,
+      "hired_stage_records": 117,
+      "hired_stage_nonempty_cost_records": 7,
+      "hired_stage_numeric_cost_records": 6,
+      "hired_stage_numeric_zero_records": 4,
+      "hired_stage_numeric_positive_records": 2,
+      "hired_stage_numeric_sum_reference": 80000,
+      "hired_stage_numeric_mean_reference": 13333.333333333334,
+      "numeric_sample_mean_publishable": false,
+      "non_numeric_hired_cost": "年収の15%（1件、年収不明のため金額換算不可）"
+    },
+    "recent3m": {
+      "hired_stage_records": 23,
+      "hired_stage_nonempty_cost_records": 0
+    },
+    "route_average_hiring_cost": null,
+    "cost_saving_estimate": null,
+    "reason": "採用費は採用段階117件のうち金額化可能6件のみ。求人媒体経由の採用レコードの費用入力を確認できず、紹介と媒体の比較・削減額を算定できない。",
+    "raw_grouped_inputs": [
+      {
+        "period": "prior9m",
+        "stage_id": 388,
+        "media_type": null,
+        "input_route": "HP",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 388,
+        "media_type": 6,
+        "input_route": "ジョブメドレー",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 388,
+        "media_type": 11,
+        "input_route": "リジョブケア",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 389,
+        "media_type": null,
+        "input_route": "サイト見て、店舗直電",
+        "cost_input": "０",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 391,
+        "media_type": 3,
+        "input_route": "ハローワーク",
+        "cost_input": "０",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 391,
+        "media_type": 6,
+        "input_route": "ジョブメドレー",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 392,
+        "media_type": 11,
+        "input_route": "リジョブケア",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "HP",
+        "cost_input": "０円",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "ReSTA",
+        "cost_input": "年収の15%",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "スタッフ紹介",
+        "cost_input": "50,000",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "タイミー",
+        "cost_input": "30000",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "ハローワーク",
+        "cost_input": "0",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "ハローワーク",
+        "cost_input": "０",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "stage_id": 393,
+        "media_type": null,
+        "input_route": "紹介",
+        "cost_input": "０円",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "stage_id": 383,
+        "media_type": 6,
+        "input_route": "ジョブメドレー",
+        "cost_input": "",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "stage_id": 385,
+        "media_type": null,
+        "input_route": "カイテク",
+        "cost_input": "0",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "stage_id": 385,
+        "media_type": null,
+        "input_route": "日建学院大宮校",
+        "cost_input": "なし",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "stage_id": 387,
+        "media_type": null,
+        "input_route": "みんジョブ",
+        "cost_input": "",
+        "n": 1
+      }
+    ]
+  },
+  "feature_usage": {
+    "email": {
+      "12m_outgoing_log_records": 281,
+      "recent3m_outgoing_log_records": 28,
+      "12m_is_deliver_true_records": 272,
+      "recent3m_is_deliver_true_records": 27,
+      "12m_from_scenario_log_records": 2,
+      "recent3m_from_scenario_log_records": 0,
+      "definition": "会社ID=59のEmailLog。is_received=0。送信ログ数であり到達・既読・応募者への初回連絡を意味しない。is_deliverはDBフラグ値。",
+      "company_and_seeker_join_counts_match": true
+    },
+    "sms": {
+      "12m_log_records": 0,
+      "recent3m_log_records": 0
+    },
+    "recruitment_flow_action_history": {
+      "12m_log_records": 0,
+      "recent3m_log_records": 0
+    },
+    "event_from_scenario": {
+      "12m_log_records": 0,
+      "recent3m_log_records": 0
+    },
+    "standard_interview_history_created_in_period": {
+      "12m_records": 0,
+      "recent3m_records": 0
+    },
+    "availability_links_current": 0,
+    "auto_flow_settings_current": 0,
+    "limitations": "0件は指定ログ・期間・有効応募レコードとの関連の範囲。外部ツール、削除済み応募、他テーブルまで含めた未利用の断定ではない。メールは過去シナリオ送信あり。"
+  },
+  "not_measurable": [
+    "実際の入社数・入社日",
+    "面接実施数・一次面接実施までの所要時間",
+    "累積面接設定率・累積面接到達率",
+    "応募から面接日程登録までの時間",
+    "紹介・媒体の代表採用単価と削減額",
+    "正確な重複統合人数",
+    "指定終了日現在の選考スナップショット"
+  ],
+  "page_guidance": {
+    "7": "全経路1,499応募レコードの現在の段階別構成を表示。連絡つかず133件＋面接前辞退196件＝329件21.9%。面接前不採用582件38.8%は別記。人・確定離脱率・終了日現在の値と記載しない。",
+    "8": "独自項目の面接予定日まで：12カ月487件の中央値6日（負値7件・期間末後8件除外）、3カ月90件の中央値5.5日。面接実施・一次面接・予定登録までの値としない。",
+    "9": "採用費の入力整備へ差し替え。採用段階117件中、金額入力として解釈できる6件。媒体/紹介単価の比較は掲載不可。",
+    "10": "メール送信記録：直近3カ月28件、12カ月281件。SMS・自動アクション・予約ログは指定範囲0件。未利用の断定を避ける。",
+    "12": "面接設定率の現状値は算定不可。必要なら媒体/ATS連携コード931件を対象に改善幅+5ptで46.55件、+10ptで93.1件の追加機会という仮定のみ。手入力媒体応募は対象外、応募レコード単位。改善実績・人数・保証として記載しない。",
+    "15": "削減金額の断定を削除。費用入力・入社結果・実施面接と予約完了の記録を整え、導入後の実測で検証する計画に差し替え。"
+  },
+  "supporting_aggregates": {
+    "stages": [
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 44
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 148
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 143
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 47
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 64
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 143
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 48
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 28
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 33
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 55
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 77
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 26
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 14
+      },
+      {
+        "period": "prior9m",
+        "media_type": 16,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 62
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 56
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 27
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 15
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 13
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 18
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 44
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 18
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 17
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 19
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 999,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 16
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 23
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 382,
+        "stage": "応募",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 21,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 10
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 22
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 12
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 383,
+        "stage": "面接調整中",
+        "is_archive": 0,
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 8
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 12,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 382,
+        "stage": "応募",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 9
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 14
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": 58,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 383,
+        "stage": "面接調整中",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": 11,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 383,
+        "stage": "面接調整中",
+        "is_archive": 1,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 33,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 383,
+        "stage": "面接調整中",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 1,
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 16,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 58,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 1,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 16,
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 382,
+        "stage": "応募",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": null,
+        "stage": null,
+        "is_archive": 1,
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 12,
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 999,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_archive": 0,
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_archive": 1,
+        "n": 1
+      }
+    ],
+    "quality_active": [
+      {
+        "period": "prior9m",
+        "is_archive": 0,
+        "n": 1009,
+        "missing_applicant_id": "0",
+        "distinct_applicant_ids": 1009
+      },
+      {
+        "period": "prior9m",
+        "is_archive": 1,
+        "n": 192,
+        "missing_applicant_id": "0",
+        "distinct_applicant_ids": 192
+      },
+      {
+        "period": "recent3m",
+        "is_archive": 0,
+        "n": 288,
+        "missing_applicant_id": "0",
+        "distinct_applicant_ids": 288
+      },
+      {
+        "period": "recent3m",
+        "is_archive": 1,
+        "n": 10,
+        "missing_applicant_id": "0",
+        "distinct_applicant_ids": 10
+      }
+    ],
+    "quality_deleted": [
+      {
+        "n": 0
+      }
+    ],
+    "quality_all": [
+      {
+        "n": 1499,
+        "distinct_applicant_ids": 1499,
+        "archived": "202",
+        "with_status": "0"
+      }
+    ],
+    "custom_coverage": [
+      {
+        "column_id": 1035,
+        "name": "採用費",
+        "rows_n": 19,
+        "seekers_n": 19,
+        "nonempty": "12"
+      },
+      {
+        "column_id": 6161,
+        "name": "連絡日",
+        "rows_n": 5,
+        "seekers_n": 5,
+        "nonempty": "5"
+      },
+      {
+        "column_id": 6828,
+        "name": "面接日時",
+        "rows_n": 502,
+        "seekers_n": 502,
+        "nonempty": "502"
+      }
+    ],
+    "company_columns": [
+      {
+        "id": 921,
+        "name": "媒体",
+        "template_type": 1,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 922,
+        "name": "名前",
+        "template_type": 2,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 923,
+        "name": "振り仮名",
+        "template_type": 3,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 924,
+        "name": "Email",
+        "template_type": 4,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 925,
+        "name": "TEL",
+        "template_type": 5,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 926,
+        "name": "生年月日",
+        "template_type": 6,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 927,
+        "name": "住所",
+        "template_type": 7,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 928,
+        "name": "ファイル",
+        "template_type": 8,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 929,
+        "name": "性別",
+        "template_type": 9,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 930,
+        "name": "状況",
+        "template_type": 10,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 931,
+        "name": "応募日",
+        "template_type": 11,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 932,
+        "name": "応募回数",
+        "template_type": 12,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 933,
+        "name": "備考",
+        "template_type": 13,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 934,
+        "name": "学歴/職歴",
+        "template_type": 14,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 935,
+        "name": "資格",
+        "template_type": 15,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 936,
+        "name": "スカウト",
+        "template_type": 16,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 937,
+        "name": "連携ID",
+        "template_type": 17,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 939,
+        "name": "職種",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 952,
+        "name": "資格",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 973,
+        "name": "応募店舗",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 974,
+        "name": "その他資格",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1001,
+        "name": "面接予定日",
+        "template_type": 22,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1004,
+        "name": "運転免許証",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1005,
+        "name": "エリア",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1006,
+        "name": "都道府県",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1030,
+        "name": "外部媒体",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1031,
+        "name": "媒体",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1034,
+        "name": "正・パ・業",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1035,
+        "name": "採用費",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1081,
+        "name": "録画面接",
+        "template_type": 23,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1112,
+        "name": "採用店舗",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1131,
+        "name": "一言",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1132,
+        "name": "面接希望日程",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1150,
+        "name": "採用メモ",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1331,
+        "name": "ステージ",
+        "template_type": 19,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1354,
+        "name": "ステータス",
+        "template_type": 20,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1377,
+        "name": "アクション",
+        "template_type": 21,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1419,
+        "name": "応募日",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1420,
+        "name": "状況",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 1513,
+        "name": "再連絡候補",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 1556,
+        "name": "フラグ",
+        "template_type": 24,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 2237,
+        "name": "外部情報",
+        "template_type": 18,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3167,
+        "name": "応募職種",
+        "template_type": 26,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3168,
+        "name": "応募勤務拠点",
+        "template_type": 27,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3169,
+        "name": "応募タイトル",
+        "template_type": 28,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3392,
+        "name": "ロボ会話履歴",
+        "template_type": 25,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3466,
+        "name": "応募者番号",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3575,
+        "name": "担当者",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 3783,
+        "name": "媒体連携資格",
+        "template_type": 29,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 4014,
+        "name": "管理ID",
+        "template_type": 30,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 1
+      },
+      {
+        "id": 5465,
+        "name": "施設名",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 5933,
+        "name": "不採用・辞退理由",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 6161,
+        "name": "連絡日",
+        "template_type": 0,
+        "type_for_custom_column": 3,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 6512,
+        "name": "面接調整メモ",
+        "template_type": 0,
+        "type_for_custom_column": 1,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 6827,
+        "name": "面接方法",
+        "template_type": 0,
+        "type_for_custom_column": 2,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 6828,
+        "name": "面接日時",
+        "template_type": 0,
+        "type_for_custom_column": 3,
+        "is_delete": 0,
+        "is_disabled": 0
+      },
+      {
+        "id": 6829,
+        "name": "面接第一希望日",
+        "template_type": 0,
+        "type_for_custom_column": 2,
+        "is_delete": 0,
+        "is_disabled": 0
+      }
+    ],
+    "company_flow": [
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 234,
+        "status": "選考中",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 235,
+        "status": "不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 786,
+        "status": "離脱",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 787,
+        "status": "履歴書まち",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 788,
+        "status": "充足お断り",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 789,
+        "status": "ヒアリング中",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 50,
+        "stage": "応募/書類選考",
+        "is_delete_apply": 1,
+        "status_id": 790,
+        "status": "応募辞退",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 236,
+        "status": "日程調整前",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 237,
+        "status": "日程調整 - 仮予約",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 238,
+        "status": "日程調整 - 再調整",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 239,
+        "status": "日程確定済",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 240,
+        "status": "面接後（評価前）",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 241,
+        "status": "面接後（評価後）",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 242,
+        "status": "辞退",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 51,
+        "stage": "一次面接",
+        "is_delete_apply": 1,
+        "status_id": 243,
+        "status": "不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 244,
+        "status": "日程調整前",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 245,
+        "status": "日程調整 - 仮予約",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 246,
+        "status": "日程調整 - 再調整",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 247,
+        "status": "日程確定済",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 248,
+        "status": "面接後（評価前）",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 249,
+        "status": "面接後（評価後）",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 250,
+        "status": "辞退",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 52,
+        "stage": "二次面接",
+        "is_delete_apply": 1,
+        "status_id": 251,
+        "status": "不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 53,
+        "stage": "内々定",
+        "is_delete_apply": 1,
+        "status_id": 252,
+        "status": "条件面談前",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 53,
+        "stage": "内々定",
+        "is_delete_apply": 1,
+        "status_id": 253,
+        "status": "条件面談後",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 53,
+        "stage": "内々定",
+        "is_delete_apply": 1,
+        "status_id": 254,
+        "status": "入社日未確",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 53,
+        "stage": "内々定",
+        "is_delete_apply": 1,
+        "status_id": 255,
+        "status": "入社日確定",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 53,
+        "stage": "内々定",
+        "is_delete_apply": 1,
+        "status_id": 256,
+        "status": "辞退",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 168,
+        "stage": "書類選考",
+        "is_delete_apply": 1,
+        "status_id": 795,
+        "status": "履歴書待ち",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 168,
+        "stage": "書類選考",
+        "is_delete_apply": 1,
+        "status_id": 796,
+        "status": "書類確認→書類選考中",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 791,
+        "status": "ヒアリング中",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 792,
+        "status": "応募辞退",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 793,
+        "status": "充足お断り",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 794,
+        "status": "不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 799,
+        "status": "連絡取れず不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 169,
+        "stage": "応募・ヒアリング中",
+        "is_delete_apply": 1,
+        "status_id": 800,
+        "status": "不採用",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 170,
+        "stage": "内定",
+        "is_delete_apply": 1,
+        "status_id": 797,
+        "status": "入社前",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 170,
+        "stage": "内定",
+        "is_delete_apply": 1,
+        "status_id": 798,
+        "status": "入社済み",
+        "status_deleted": 0
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 171,
+        "stage": "不採用",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 541,
+        "stage": "不採用理由",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 172,
+        "stage": "面接後",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 173,
+        "stage": "面接後不採用",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 194,
+        "stage": "不採用",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 226,
+        "stage": "追加",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 382,
+        "stage": "応募",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 383,
+        "stage": "面接調整中",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 384,
+        "stage": "穿設設定完了",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 385,
+        "stage": "面接設定完了",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 386,
+        "stage": "面接前不採用",
+        "is_delete_apply": 1,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 387,
+        "stage": "面接前：辞退",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 388,
+        "stage": "面接前：不採用",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 389,
+        "stage": "連絡つかず離脱",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 390,
+        "stage": "面接後：辞退",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 391,
+        "stage": "面接後：不採用",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 392,
+        "stage": "採用予定",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      },
+      {
+        "flow_id": 11,
+        "flow": "採用フロー１",
+        "stage_id": 393,
+        "stage": "採用🌞",
+        "is_delete_apply": 0,
+        "status_id": null,
+        "status": null,
+        "status_deleted": null
+      }
+    ],
+    "media_master": [
+      {
+        "id": 1,
+        "media_id": 0,
+        "media_name": "type(旧@type)"
+      },
+      {
+        "id": 2,
+        "media_id": 1,
+        "media_name": "マイナビ転職"
+      },
+      {
+        "id": 3,
+        "media_id": 2,
+        "media_name": "Airワーク(旧ジョブオプライト)"
+      },
+      {
+        "id": 4,
+        "media_id": 3,
+        "media_name": "ハローワーク"
+      },
+      {
+        "id": 5,
+        "media_id": 4,
+        "media_name": "おうぼうけるくん"
+      },
+      {
+        "id": 6,
+        "media_id": 5,
+        "media_name": "e介護転職"
+      },
+      {
+        "id": 7,
+        "media_id": 6,
+        "media_name": "ジョブメドレー"
+      },
+      {
+        "id": 8,
+        "media_id": 7,
+        "media_name": "ジョブオプ"
+      },
+      {
+        "id": 9,
+        "media_id": 8,
+        "media_name": "リクナビNEXT"
+      },
+      {
+        "id": 10,
+        "media_id": 9,
+        "media_name": "Wantedly"
+      },
+      {
+        "id": 11,
+        "media_id": 10,
+        "media_name": "ウェルミージョブ(旧カイゴジョブ)"
+      },
+      {
+        "id": 12,
+        "media_id": 11,
+        "media_name": "リジョブケア(旧リジョブ介護)"
+      },
+      {
+        "id": 13,
+        "media_id": 12,
+        "media_name": "バイトル/バイトルPRO"
+      },
+      {
+        "id": 14,
+        "media_id": 13,
+        "media_name": "アイデム"
+      },
+      {
+        "id": 15,
+        "media_id": 14,
+        "media_name": "リクオプ"
+      },
+      {
+        "id": 16,
+        "media_id": 15,
+        "media_name": "介護求人パーク"
+      },
+      {
+        "id": 17,
+        "media_id": 16,
+        "media_name": "engage"
+      },
+      {
+        "id": 18,
+        "media_id": 17,
+        "media_name": "えんと～り(求人ジャーナル)"
+      },
+      {
+        "id": 19,
+        "media_id": 18,
+        "media_name": "en転職"
+      },
+      {
+        "id": 20,
+        "media_id": 19,
+        "media_name": "しゅふJOBパート"
+      },
+      {
+        "id": 21,
+        "media_id": 20,
+        "media_name": "マッハバイト"
+      },
+      {
+        "id": 22,
+        "media_id": 21,
+        "media_name": "キャリオス ワーク（旧 介護求人ナビ）"
+      },
+      {
+        "id": 23,
+        "media_id": 22,
+        "media_name": "マイベストジョブ"
+      },
+      {
+        "id": 24,
+        "media_id": 23,
+        "media_name": "milto"
+      },
+      {
+        "id": 25,
+        "media_id": 24,
+        "media_name": "JOBLIST"
+      },
+      {
+        "id": 26,
+        "media_id": 25,
+        "media_name": "コメディカルドットコム"
+      },
+      {
+        "id": 27,
+        "media_id": 26,
+        "media_name": "へるナビ"
+      },
+      {
+        "id": 28,
+        "media_id": 27,
+        "media_name": "GUPPY"
+      },
+      {
+        "id": 29,
+        "media_id": 28,
+        "media_name": "かいごたす"
+      },
+      {
+        "id": 30,
+        "media_id": 29,
+        "media_name": "シニア求人ナビ"
+      },
+      {
+        "id": 31,
+        "media_id": 30,
+        "media_name": "トレマッセ"
+      },
+      {
+        "id": 32,
+        "media_id": 31,
+        "media_name": "mapjob介護"
+      },
+      {
+        "id": 33,
+        "media_id": 32,
+        "media_name": "Green"
+      },
+      {
+        "id": 34,
+        "media_id": 33,
+        "media_name": "求人ボックス"
+      },
+      {
+        "id": 35,
+        "media_id": 34,
+        "media_name": "riksak(リクナビ)"
+      },
+      {
+        "id": 36,
+        "media_id": 35,
+        "media_name": "doda"
+      },
+      {
+        "id": 37,
+        "media_id": 36,
+        "media_name": "MIWS新卒採用(マイナビ新卒)"
+      },
+      {
+        "id": 38,
+        "media_id": 37,
+        "media_name": "リスジョブ"
+      },
+      {
+        "id": 39,
+        "media_id": 38,
+        "media_name": "JOBOLE"
+      },
+      {
+        "id": 40,
+        "media_id": 39,
+        "media_name": "Q-mate"
+      },
+      {
+        "id": 41,
+        "media_id": 40,
+        "media_name": "介護求人ネット"
+      },
+      {
+        "id": 42,
+        "media_id": 41,
+        "media_name": "アルタスネオ"
+      },
+      {
+        "id": 43,
+        "media_id": 42,
+        "media_name": "HITO-Manager"
+      },
+      {
+        "id": 44,
+        "media_id": 43,
+        "media_name": "クラウドハウス(自社専用URL使用)"
+      },
+      {
+        "id": 45,
+        "media_id": 44,
+        "media_name": "BABナビ"
+      },
+      {
+        "id": 46,
+        "media_id": 45,
+        "media_name": "ジョブカン採用"
+      },
+      {
+        "id": 47,
+        "media_id": 46,
+        "media_name": "ゆめほいくPlus"
+      },
+      {
+        "id": 48,
+        "media_id": 47,
+        "media_name": "女の転職"
+      },
+      {
+        "id": 49,
+        "media_id": 48,
+        "media_name": "Re就活"
+      },
+      {
+        "id": 50,
+        "media_id": 49,
+        "media_name": "プラスアイ"
+      },
+      {
+        "id": 51,
+        "media_id": 50,
+        "media_name": "テスト用ダミー媒体"
+      },
+      {
+        "id": 52,
+        "media_id": 51,
+        "media_name": "Indeed"
+      },
+      {
+        "id": 53,
+        "media_id": 52,
+        "media_name": "マイナビバイト"
+      },
+      {
+        "id": 54,
+        "media_id": 53,
+        "media_name": "ナース専科求人ナビ"
+      },
+      {
+        "id": 55,
+        "media_id": 54,
+        "media_name": "トルー"
+      },
+      {
+        "id": 56,
+        "media_id": 55,
+        "media_name": "求人情報ビズ"
+      },
+      {
+        "id": 57,
+        "media_id": 56,
+        "media_name": "はたらこねっと"
+      },
+      {
+        "id": 58,
+        "media_id": 57,
+        "media_name": "マイナビミドルシニア"
+      },
+      {
+        "id": 59,
+        "media_id": 58,
+        "media_name": "Airwork2.0"
+      },
+      {
+        "id": 61,
+        "media_id": 59,
+        "media_name": "マイナビ医療福祉キャリア(旧 マイナビ福祉・介護のシゴト)"
+      },
+      {
+        "id": 62,
+        "media_id": 60,
+        "media_name": "nhs求人"
+      },
+      {
+        "id": 63,
+        "media_id": 61,
+        "media_name": "RecruitingCloud"
+      },
+      {
+        "id": 64,
+        "media_id": 62,
+        "media_name": "TORUSAKU"
+      },
+      {
+        "id": 65,
+        "media_id": 63,
+        "media_name": "ジョブコロ"
+      },
+      {
+        "id": 66,
+        "media_id": 64,
+        "media_name": "キャリアチケット"
+      },
+      {
+        "id": 67,
+        "media_id": 65,
+        "media_name": "求人あるある"
+      },
+      {
+        "id": 68,
+        "media_id": 66,
+        "media_name": "わークック"
+      },
+      {
+        "id": 69,
+        "media_id": 67,
+        "media_name": "オファーボックス"
+      },
+      {
+        "id": 70,
+        "media_id": 68,
+        "media_name": "ジョブノート"
+      },
+      {
+        "id": 71,
+        "media_id": 69,
+        "media_name": "EUSTYLE CAREER"
+      },
+      {
+        "id": 72,
+        "media_id": 70,
+        "media_name": "ギガバイト（キューオペ）"
+      },
+      {
+        "id": 73,
+        "media_id": 71,
+        "media_name": "JOBBASE"
+      },
+      {
+        "id": 74,
+        "media_id": 72,
+        "media_name": "ウービー"
+      },
+      {
+        "id": 75,
+        "media_id": 73,
+        "media_name": "自社サイト応募"
+      },
+      {
+        "id": 76,
+        "media_id": 74,
+        "media_name": "飲食店ドットコム"
+      },
+      {
+        "id": 77,
+        "media_id": 75,
+        "media_name": "ディスカバイト"
+      },
+      {
+        "id": 78,
+        "media_id": 76,
+        "media_name": "エントリーポケット"
+      },
+      {
+        "id": 79,
+        "media_id": 77,
+        "media_name": "HIKOMA CLOUD"
+      },
+      {
+        "id": 80,
+        "media_id": 78,
+        "media_name": "ほいコレナビ"
+      },
+      {
+        "id": 81,
+        "media_id": 79,
+        "media_name": "シカトル"
+      },
+      {
+        "id": 82,
+        "media_id": 80,
+        "media_name": "クラウドハウス"
+      },
+      {
+        "id": 83,
+        "media_id": 81,
+        "media_name": "HAPPY CAREER"
+      },
+      {
+        "id": 85,
+        "media_id": 82,
+        "media_name": "キャリアスマイル派遣"
+      },
+      {
+        "id": 84,
+        "media_id": 83,
+        "media_name": "CIRCUS AGENT"
+      },
+      {
+        "id": 86,
+        "media_id": 84,
+        "media_name": "オウンドメーカー"
+      },
+      {
+        "id": 87,
+        "media_id": 85,
+        "media_name": "学情"
+      },
+      {
+        "id": 88,
+        "media_id": 86,
+        "media_name": "ビズコミ"
+      },
+      {
+        "id": 89,
+        "media_id": 87,
+        "media_name": "ArxHRクラウド"
+      },
+      {
+        "id": 90,
+        "media_id": 88,
+        "media_name": "バイトな女子"
+      },
+      {
+        "id": 60,
+        "media_id": 999,
+        "media_name": "HRモンスター求人"
+      }
+    ],
+    "custom_media": [
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "FC移転",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "HP",
+        "n": 47
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ReSTA",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "かるける",
+        "n": 7
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "みんジョブ",
+        "n": 207
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ウェルミージョブ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "サイト見て、店舗直電",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブコロ",
+        "n": 13
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブメドレー",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "スタッフ紹介",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "タイミー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "タイミー経由",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ハローワーク",
+        "n": 7
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "バイトな女子",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "マイナビ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ユーケア経由",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "介護な女子",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "介護求人ナビ",
+        "n": 7
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "国試黒本",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "学校紹介",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "店舗直応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "復職",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "求人ボックス",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "直截応募",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "直接応募",
+        "n": 16
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "紹介",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "群馬県福祉マンパワーセンター",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "職員紹介",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ハローワーク",
+        "n": 64
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブメドレー",
+        "n": 371
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ウェルミージョブ",
+        "n": 143
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "リジョブケア",
+        "n": 37
+      },
+      {
+        "period": "prior9m",
+        "media_type": 12,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "バイトル/バイトルPRO",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 16,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "engage",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "キャリオスワーク(介護求人ナビ)",
+        "n": 7
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "介護求人ナビ",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "Airwork2.0",
+        "n": 22
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "Airワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブノート",
+        "n": 15
+      },
+      {
+        "period": "prior9m",
+        "media_type": 999,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "HRモンスター求人",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "HP",
+        "n": 20
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "かるける",
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "みんジョブ",
+        "n": 67
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "エン転職",
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "カイテク",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブコロ",
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "スタッフ紹介",
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "タイミー経由",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "リファラル",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "介護な女子",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "復縁",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "日建学院大宮校",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "直接応募",
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "紹介会社",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ハローワーク",
+        "n": 17
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブメドレー",
+        "n": 103
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ウェルミージョブ",
+        "n": 34
+      },
+      {
+        "period": "recent3m",
+        "media_type": 11,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "リジョブケア",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 16,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "engage",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 21,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "キャリオスワーク(介護求人ナビ)",
+        "n": 9
+      },
+      {
+        "period": "recent3m",
+        "media_type": 21,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "キャリオスワーク(介護求人ナビ) 媒体",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 58,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "Airwork2.0",
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "column_id": 1031,
+        "name": "媒体",
+        "content": "ジョブコロ",
+        "n": 2
+      }
+    ],
+    "route_stages": [
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "求人ボックス",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 143
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 47
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 64
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 143
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 28
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 33
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 44
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 100
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ユーケア経由",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 77
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 28
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "バイトな女子",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 14
+      },
+      {
+        "period": "prior9m",
+        "media_type": 16,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "engage",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 61
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "介護な女子",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 41
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 8
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 27
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 15
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "スタッフ紹介",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 18
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 42
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 18
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 17
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 17
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "タイミー経由",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 13
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 999,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 16
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 23
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 10
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 382,
+        "is_archive": 1,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 21,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "キャリオスワーク(介護求人ナビ)",
+        "n": 9
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 21
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "キャリオスワーク(介護求人ナビ)",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 22
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 11
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 383,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 3
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "紹介会社",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "群馬県福祉マンパワーセンター",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "介護求人ナビ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 393,
+        "is_archive": 1,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 12,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "バイトル/バイトルPRO",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 5
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 6
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ReSTA",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 10
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "学校紹介",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブコロ",
+        "n": 12
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "直截応募",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 382,
+        "is_archive": 1,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 9
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 5
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "介護な女子",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 58,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "介護求人ナビ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "店舗直応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ユーケア経由",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "介護求人ナビ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 383,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 11,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "未入力",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "エン転職",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "復縁",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 383,
+        "is_archive": 1,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "スタッフ紹介",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "サイト見て、店舗直電",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": 33,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 10,
+        "stage_id": 383,
+        "is_archive": 1,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "HP",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 6
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 4
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 3
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "タイミー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 383,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 7
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "直截応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 68,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ジョブノート",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "カイテク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "介護な女子",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 6,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 16,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "engage",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "復職",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 10,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブコロ",
+        "n": 4
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "ジョブコロ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "マイナビ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "介護な女子",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "エン転職",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 383,
+        "is_archive": 1,
+        "input_route": "HP",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ウェルミージョブ",
+        "n": 2
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "直截応募",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 3,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "職員紹介",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "介護求人ナビ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "FC移転",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 58,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 390,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "リファラル",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 1,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "タイミー経由",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ジョブコロ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "介護な女子",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "Airwork2.0",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "紹介",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 3,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "キャリオスワーク(介護求人ナビ)",
+        "n": 2
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "HP",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "日建学院大宮校",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "HP",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 21,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "キャリオスワーク(介護求人ナビ)",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "エン転職",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 63,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "ジョブコロ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "ハローワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 58,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "Airワーク",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 16,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "engage",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "介護求人ナビ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 1,
+        "input_route": "学校紹介",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": 382,
+        "is_archive": 0,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 12,
+        "stage_id": 389,
+        "is_archive": 0,
+        "input_route": "バイトル/バイトルPRO",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 6,
+        "stage_id": null,
+        "is_archive": 1,
+        "input_route": "ジョブメドレー",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 999,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "HRモンスター求人",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 393,
+        "is_archive": 0,
+        "input_route": "国試黒本",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": null,
+        "stage_id": 385,
+        "is_archive": 0,
+        "input_route": "みんジョブ",
+        "n": 1
+      },
+      {
+        "period": "prior9m",
+        "media_type": 11,
+        "stage_id": 392,
+        "is_archive": 0,
+        "input_route": "リジョブケア",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": 21,
+        "stage_id": 388,
+        "is_archive": 0,
+        "input_route": "キャリオスワーク(介護求人ナビ) 媒体",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 388,
+        "is_archive": 1,
+        "input_route": "未入力",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 387,
+        "is_archive": 0,
+        "input_route": "かるける",
+        "n": 1
+      },
+      {
+        "period": "recent3m",
+        "media_type": null,
+        "stage_id": 391,
+        "is_archive": 0,
+        "input_route": "直接応募",
+        "n": 1
+      }
+    ],
+    "meeting_formats": [
+      {
+        "column_id": 6161,
+        "format_type": "dash",
+        "len": 10,
+        "n": 5
+      },
+      {
+        "column_id": 6828,
+        "format_type": "dash",
+        "len": 10,
+        "n": 502
+      }
+    ]
+  },
+  "sql_file": "part2-queries.sql",
+  "evidence_directory": "part2-evidence/"
+}

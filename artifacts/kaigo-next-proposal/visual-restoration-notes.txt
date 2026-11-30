@@ -1,0 +1,3 @@
+元のUI/UXを維持できていなかったため再改訂。元PDFの白地・紺・オレンジ、スライド範囲、パネル配置、グラフと図解の構成を復元。表紙のイラストは原本を再利用。介護NEXT様の集計結果と観測限界は維持し、根拠のない改善実績や採用費削減額は復活させない。
+編集元：build_visual_proposal.py。再生成：python3 build_proposal.py。本文参照：proposal-content.json。
+以前の文章中心のPDF・原稿・生成処理はbefore-design-restoration/に保存。Desktopコピー一致確認済み。

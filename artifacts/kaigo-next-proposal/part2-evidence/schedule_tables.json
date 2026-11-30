@@ -1,0 +1,19 @@
+{
+  "tool": "list_tables",
+  "arguments": {
+    "name_like": "schedule"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"TABLE_NAME\",\n    \"TABLE_ROWS\",\n    \"TABLE_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"chatbot_sendscheduledmessage\",\n      17792,\n      \"\"\n    ],\n    [\n      \"schedule_availability_link\",\n      22,\n      \"\"\n    ],\n    [\n      \"schedule_booking_brand_setting\",\n      1,\n      \"\"\n    ],\n    [\n      \"schedule_calendar\",\n      40543,\n      \"\"\n    ],\n    [\n      \"schedule_calendar_attendees\",\n      3964,\n      \"\"\n    ],\n    [\n      \"schedule_calendar_sharers\",\n      151,\n      \"\"\n    ],\n    [\n      \"schedule_calendartokenstatus\",\n      232,\n      \"\"\n    ],\n    [\n      \"schedule_cybozucalendar\",\n      502,\n      \"\"\n    ],\n    [\n      \"schedule_eventfile\",\n      11,\n      \"\"\n    ],\n    [\n      \"schedule_eventfilegroup\",\n      12,\n      \"\"\n    ],\n    [\n      \"schedule_eventfromscenario\",\n      63807,\n      \"\"\n    ],\n    [\n      \"schedule_eventfromscenario_other_users\",\n      6141,\n      \"\"\n    ],\n    [\n      \"schedule_eventgroup\",\n      12,\n      \"\"\n    ],\n    [\n      \"schedule_garooncalendar\",\n      14724,\n      \"\"\n    ],\n    [\n      \"schedule_googlecalendar\",\n      15220,\n      \"\"\n    ],\n    [\n      \"schedule_googledriveattachmentinfo\",\n      7,\n      \"\"\n    ],\n    [\n      \"schedule_msofficecalendar\",\n      11,\n      \"\"\n    ],\n    [\n      \"schedule_reminder\",\n      10139,\n      \"\"\n    ],\n    [\n      \"schedule_schedule\",\n      35247,\n      \"\"\n    ],\n    [\n      \"schedule_seeker_date_reminder_dispatch\",\n      0,\n      \"\"\n    ],\n    [\n      \"schedule_seeker_date_reminder_rule\",\n      0,\n      \"\"\n    ],\n    [\n      \"schedule_temporaryevent\",\n      137,\n      \"\"\n    ]\n  ],\n  \"row_count\": 22,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

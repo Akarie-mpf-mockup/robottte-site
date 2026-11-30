@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT CASE WHEN s.subscribe_date >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,s.recruitment_flow_stage_id stage_id,s.media_type,COALESCE(r.content,'未入力') input_route,c.content cost_input,COUNT(DISTINCT s.id) n FROM directtalk_seeker s JOIN directtalk_seeker_custom l ON l.seeker_id=s.id JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id LEFT JOIN directtalk_seeker_custom rl ON rl.seeker_id=s.id LEFT JOIN directtalk_seekercustomcolumns r ON r.id=rl.seekercustomcolumns_id AND r.column_id=1031 WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' AND c.column_id=1035 AND r.column_id=1031 GROUP BY period,stage_id,s.media_type,r.content,c.content"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"period\",\n    \"stage_id\",\n    \"media_type\",\n    \"input_route\",\n    \"cost_input\",\n    \"n\"\n  ],\n  \"rows\": [\n    [\n      \"prior9m\",\n      388,\n      null,\n      \"HP\",\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      388,\n      6,\n      \"ジョブメドレー\",\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      388,\n      11,\n      \"リジョブケア\",\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      389,\n      null,\n      \"サイト見て、店舗直電\",\n      \"０\",\n      1\n    ],\n    [\n      \"prior9m\",\n      391,\n      3,\n      \"ハローワーク\",\n      \"０\",\n      2\n    ],\n    [\n      \"prior9m\",\n      391,\n      6,\n      \"ジョブメドレー\",\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      392,\n      11,\n      \"リジョブケア\",\n      \"\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"HP\",\n      \"０円\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"ReSTA\",\n      \"年収の15%\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"スタッフ紹介\",\n      \"50,000\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"タイミー\",\n      \"30000\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"ハローワーク\",\n      \"0\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"ハローワーク\",\n      \"０\",\n      1\n    ],\n    [\n      \"prior9m\",\n      393,\n      null,\n      \"紹介\",\n      \"０円\",\n      1\n    ],\n    [\n      \"recent3m\",\n      383,\n      6,\n      \"ジョブメドレー\",\n      \"\",\n      1\n    ],\n    [\n      \"recent3m\",\n      385,\n      null,\n      \"カイテク\",\n      \"0\",\n      1\n    ],\n    [\n      \"recent3m\",\n      385,\n      null,\n      \"日建学院大宮校\",\n      \"なし\",\n      1\n    ],\n    [\n      \"recent3m\",\n      387,\n      null,\n      \"みんジョブ\",\n      \"\",\n      1\n    ]\n  ],\n  \"row_count\": 18,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

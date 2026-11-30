@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "SELECT is_active,COUNT(*) n,SUM(booked_count) booked_count FROM schedule_availability_link WHERE company_id=59 GROUP BY is_active"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"is_active\",\n    \"n\",\n    \"booked_count\"\n  ],\n  \"rows\": [],\n  \"row_count\": 0,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

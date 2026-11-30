@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_autoflow"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"type\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"timing\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"created_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"updated_at\",\n      \"datetime(6)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"action_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"company_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"chatbot_id\",\n      \"char(32)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"cp_name\",\n      \"varchar(100)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"company_recruit_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"cv_label\",\n      \"varchar(50)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 11,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

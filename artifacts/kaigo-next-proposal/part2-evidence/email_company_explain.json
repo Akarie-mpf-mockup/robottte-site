@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "EXPLAIN SELECT CASE WHEN created_at >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,is_received,from_scenario,is_deliver,delivery_status,COUNT(*) n,COUNT(DISTINCT seeker_id) seekers FROM directtalk_emaillog WHERE company_id=59 AND created_at >= '2025-10-20 15:00:00' AND created_at < '2026-10-21 15:00:00' GROUP BY period,is_received,from_scenario,is_deliver,delivery_status"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"id\",\n    \"select_type\",\n    \"table\",\n    \"partitions\",\n    \"type\",\n    \"possible_keys\",\n    \"key\",\n    \"key_len\",\n    \"ref\",\n    \"rows\",\n    \"filtered\",\n    \"Extra\"\n  ],\n  \"rows\": [\n    [\n      1,\n      \"SIMPLE\",\n      \"directtalk_emaillog\",\n      null,\n      \"ref\",\n      \"directtalk_emaillog_company_id_b9691e14_fk_users_company_id\",\n      \"directtalk_emaillog_company_id_b9691e14_fk_users_company_id\",\n      \"5\",\n      \"const\",\n      6304,\n      11.11,\n      \"Using where; Using filesort\"\n    ]\n  ],\n  \"row_count\": 1,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

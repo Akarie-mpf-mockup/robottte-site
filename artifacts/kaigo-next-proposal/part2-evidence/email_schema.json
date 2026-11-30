@@ -1,0 +1,19 @@
+{
+  "tool": "describe_table",
+  "arguments": {
+    "table": "directtalk_emaillog"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"COLUMN_NAME\",\n    \"COLUMN_TYPE\",\n    \"IS_NULLABLE\",\n    \"COLUMN_KEY\",\n    \"COLUMN_COMMENT\"\n  ],\n  \"rows\": [\n    [\n      \"id\",\n      \"int\",\n      \"NO\",\n      \"PRI\",\n      \"\"\n    ],\n    [\n      \"message_id\",\n      \"varchar(100)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"email_subject\",\n      \"varchar(200)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"is_open\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"is_link\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"created_at\",\n      \"datetime(6)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"chatbot_id\",\n      \"char(32)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"seeker_id\",\n      \"char(32)\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"is_deliver\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"from_scenario\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"address_from\",\n      \"varchar(254)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"is_received\",\n      \"tinyint(1)\",\n      \"NO\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"delivery_status\",\n      \"varchar(20)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"error_code\",\n      \"varchar(50)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"error_message\",\n      \"longtext\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"attachment_filename\",\n      \"varchar(255)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ],\n    [\n      \"company_id\",\n      \"int\",\n      \"YES\",\n      \"MUL\",\n      \"\"\n    ],\n    [\n      \"opened_at\",\n      \"datetime(6)\",\n      \"YES\",\n      \"\",\n      \"\"\n    ]\n  ],\n  \"row_count\": 18,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

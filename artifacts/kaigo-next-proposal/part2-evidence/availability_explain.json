@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "EXPLAIN SELECT is_active,COUNT(*) n,SUM(booked_count) booked_count FROM schedule_availability_link WHERE company_id=59 GROUP BY is_active"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"id\",\n    \"select_type\",\n    \"table\",\n    \"partitions\",\n    \"type\",\n    \"possible_keys\",\n    \"key\",\n    \"key_len\",\n    \"ref\",\n    \"rows\",\n    \"filtered\",\n    \"Extra\"\n  ],\n  \"rows\": [\n    [\n      1,\n      \"SIMPLE\",\n      \"schedule_availability_link\",\n      null,\n      \"ref\",\n      \"schedule_availabilit_company_id_fa8c8659_fk_users_com,schedule_availability_link_is_active_053d5287\",\n      \"schedule_availabilit_company_id_fa8c8659_fk_users_com\",\n      \"4\",\n      \"const\",\n      1,\n      100.0,\n      \"Using temporary\"\n    ]\n  ],\n  \"row_count\": 1,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

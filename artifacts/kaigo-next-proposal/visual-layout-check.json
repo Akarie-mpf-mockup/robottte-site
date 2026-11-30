@@ -1,0 +1,2323 @@
+{
+  "pages": 18,
+  "text_boxes": 386,
+  "min_font_size": 6.5,
+  "fit_checks": [
+    {
+      "page": 1,
+      "size": 10.2,
+      "requested": 10.2,
+      "text": "H R  M O N S T E R  ／ 応募データ分析レポート"
+    },
+    {
+      "page": 1,
+      "size": 29.15,
+      "requested": 31.4,
+      "text": "株式会社介護NEXT様\n応募データ分析と\n応募対応自動化のご提案"
+    },
+    {
+      "page": 1,
+      "size": 12.3,
+      "requested": 12.3,
+      "text": "夜間・休日も含む返信速度の安定化から、\n無理なく小さく検証してみませんか"
+    },
+    {
+      "page": 1,
+      "size": 9,
+      "requested": 9,
+      "text": "対象期間：2026/7/21〜2026/10/21（直近3カ月）\n補足：直近12カ月（2025/"
+    },
+    {
+      "page": 2,
+      "size": 9,
+      "requested": 9,
+      "text": "01"
+    },
+    {
+      "page": 2,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "分析のサマリー"
+    },
+    {
+      "page": 2,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "夜間・休日にも応募が届いています。取り込み後の連絡と予約を、同じ指標で検証します。"
+    },
+    {
+      "page": 2,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "株式会社robottte ｜ 2026.10.22"
+    },
+    {
+      "page": 2,
+      "size": 7,
+      "requested": 7,
+      "text": "2"
+    },
+    {
+      "page": 2,
+      "size": 25.75,
+      "requested": 29,
+      "text": "30%"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "夜間18〜翌6時に届く応募"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "47／157件・直近3カ月"
+    },
+    {
+      "page": 2,
+      "size": 25.75,
+      "requested": 29,
+      "text": "28%"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "土日祝に届く応募"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "44／157件・夜間との重複あり"
+    },
+    {
+      "page": 2,
+      "size": 25.75,
+      "requested": 29,
+      "text": "21.9%"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "連絡つかず＋面接前辞退"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "329／1,499件・12カ月・全経路"
+    },
+    {
+      "page": 2,
+      "size": 26.0,
+      "requested": 29,
+      "text": "約14分"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込みまでの中央値"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "応募日時→レコード作成・157件"
+    },
+    {
+      "page": 2,
+      "size": 26.0,
+      "requested": 29,
+      "text": "6.0日"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "応募→面接予定日（中央値）"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "487件・12カ月・実施は未確認"
+    },
+    {
+      "page": 2,
+      "size": 25.75,
+      "requested": 29,
+      "text": "5.1%"
+    },
+    {
+      "page": 2,
+      "size": 10,
+      "requested": 10,
+      "text": "採用段階の費用金額化率"
+    },
+    {
+      "page": 2,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "6／117件・採用単価は未算定"
+    },
+    {
+      "page": 2,
+      "size": 8,
+      "requested": 8,
+      "text": "時間帯は時刻判定可能な外部媒体157件。選考・面接予定・費用はそれぞれ別の対象・分母です。"
+    },
+    {
+      "page": 3,
+      "size": 9,
+      "requested": 9,
+      "text": "02"
+    },
+    {
+      "page": 3,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "応募が届く時間帯"
+    },
+    {
+      "page": 3,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "媒体応募の30%が夜間（18〜翌6時）、28%が土日祝に届いています。"
+    },
+    {
+      "page": 3,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 外部媒体181件から時刻不明24件を除外。媒体コードなし117件は含まず。人数ではなく応募レ"
+    },
+    {
+      "page": 3,
+      "size": 7,
+      "requested": 7,
+      "text": "3"
+    },
+    {
+      "page": 3,
+      "size": 10,
+      "requested": 10,
+      "text": "時間帯別の応募数（157件／直近3カ月）"
+    },
+    {
+      "page": 3,
+      "size": 9,
+      "requested": 9,
+      "text": "早朝（6〜9時）"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "15件 9.6%"
+    },
+    {
+      "page": 3,
+      "size": 9,
+      "requested": 9,
+      "text": "日中（9〜18時）"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "95件 60.5%"
+    },
+    {
+      "page": 3,
+      "size": 9,
+      "requested": 9,
+      "text": "夜（18〜22時）"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "33件 21.0%"
+    },
+    {
+      "page": 3,
+      "size": 9,
+      "requested": 9,
+      "text": "深夜（22〜翌6時）"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "14件 8.9%"
+    },
+    {
+      "page": 3,
+      "size": 8,
+      "requested": 8,
+      "text": "夜間は47件（29.9%）。\n時刻の分かる応募のみで集計しています。\n日付のみの媒体を「深夜0時"
+    },
+    {
+      "page": 3,
+      "size": 10,
+      "requested": 10,
+      "text": "曜日区分"
+    },
+    {
+      "page": 3,
+      "size": 7.5,
+      "requested": 7.5,
+      "text": "平日 113件 72%"
+    },
+    {
+      "page": 3,
+      "size": 7.5,
+      "requested": 7.5,
+      "text": "土日祝44件"
+    },
+    {
+      "page": 3,
+      "size": 10,
+      "requested": 10,
+      "text": "媒体別（時刻判定可能な応募）"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "媒体"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "件数"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "ジョブメドレー"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "106"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "ウェルミージョブ"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "37"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "キャリオス ワーク"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "10"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "Airwork2.0／engage"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "3／1"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "合計"
+    },
+    {
+      "page": 3,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "157"
+    },
+    {
+      "page": 4,
+      "size": 9,
+      "requested": 9,
+      "text": "03"
+    },
+    {
+      "page": 4,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "担当者の操作時間と応募の時間帯"
+    },
+    {
+      "page": 4,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "操作は主に平日日中に集中していますが、土日祝や夕方にも記録があります。"
+    },
+    {
+      "page": 4,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 操作記録から固定の勤務時間・不在時間・電話や媒体画面での連絡状況は確定できません。"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "4"
+    },
+    {
+      "page": 4,
+      "size": 10,
+      "requested": 10,
+      "text": "1日の時間軸で見る「応募」と「操作」"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "深夜"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "早朝"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "日中 95件"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "夜33件"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "深夜"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "0時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "6時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "9時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "12時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "18時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "22時"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "24時"
+    },
+    {
+      "page": 4,
+      "size": 10,
+      "requested": 10,
+      "text": "能動操作の参考集合（3カ月・4,750件）"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "0"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "6"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "9"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "12"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "18"
+    },
+    {
+      "page": 4,
+      "size": 7,
+      "requested": 7,
+      "text": "23"
+    },
+    {
+      "page": 4,
+      "size": 26.25,
+      "requested": 30,
+      "text": "86.3%"
+    },
+    {
+      "page": 4,
+      "size": 11,
+      "requested": 11,
+      "text": "平日9〜18時の操作割合"
+    },
+    {
+      "page": 4,
+      "size": 8,
+      "requested": 8,
+      "text": "土日祝にも381件・18日の操作記録。\n「休日は対応なし」とは判断できません。"
+    },
+    {
+      "page": 5,
+      "size": 9,
+      "requested": 9,
+      "text": "04"
+    },
+    {
+      "page": 5,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "取り込みと最初の送信を分けて評価"
+    },
+    {
+      "page": 5,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "取り込みは中央値約14分。電話等を含む、実際の初回連絡時間は別途計測が必要です。"
+    },
+    {
+      "page": 5,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 送信は観測58件に限定。ログのない99件を未対応とは判定しません。到達・既読も保証しません。"
+    },
+    {
+      "page": 5,
+      "size": 7,
+      "requested": 7,
+      "text": "5"
+    },
+    {
+      "page": 5,
+      "size": 26.0,
+      "requested": 29,
+      "text": "13.97分"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込み中央値・157件"
+    },
+    {
+      "page": 5,
+      "size": 26.0,
+      "requested": 29,
+      "text": "14.50分"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込み平均・157件"
+    },
+    {
+      "page": 5,
+      "size": 26.0,
+      "requested": 29,
+      "text": "10.50時間"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "最初の送信ログ中央値・58件"
+    },
+    {
+      "page": 5,
+      "size": 25.75,
+      "requested": 29,
+      "text": "58 / 157"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "送信ログを観測できた応募"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "応募からの流れと、今回データで観測できる範囲"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "応募"
+    },
+    {
+      "page": 5,
+      "size": 8,
+      "requested": 8,
+      "text": "時間帯を判定：157件"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込み"
+    },
+    {
+      "page": 5,
+      "size": 8,
+      "requested": 8,
+      "text": "中央値 約14分"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "送信ログ"
+    },
+    {
+      "page": 5,
+      "size": 8,
+      "requested": 8,
+      "text": "観測：58件"
+    },
+    {
+      "page": 5,
+      "size": 10,
+      "requested": 10,
+      "text": "初回連絡"
+    },
+    {
+      "page": 5,
+      "size": 8,
+      "requested": 8,
+      "text": "電話等も含め別途確認"
+    },
+    {
+      "page": 5,
+      "size": 8,
+      "requested": 8,
+      "text": "取り込み＝レコード作成日時との差。送信＝メール・媒体メッセージで観測された最も早い記録。\n送信ロ"
+    },
+    {
+      "page": 6,
+      "size": 9,
+      "requested": 9,
+      "text": "05"
+    },
+    {
+      "page": 6,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "1年間で見た応募の傾向"
+    },
+    {
+      "page": 6,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "3カ月・12カ月とも夜間・土日祝の応募があります。同じ定義で比較しています。"
+    },
+    {
+      "page": 6,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 3カ月157件、12カ月887件。時刻不明24／128件を除外。夜間と土日祝は重複します。"
+    },
+    {
+      "page": 6,
+      "size": 7,
+      "requested": 7,
+      "text": "6"
+    },
+    {
+      "page": 6,
+      "size": 10,
+      "requested": 10,
+      "text": "時間帯・曜日の構成比"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "直近3カ月（157件）"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "直近12カ月（887件）"
+    },
+    {
+      "page": 6,
+      "size": 10,
+      "requested": 10,
+      "text": "夜間 18〜翌6時"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "29.9%"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "35.3%"
+    },
+    {
+      "page": 6,
+      "size": 10,
+      "requested": 10,
+      "text": "土日祝"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "28.0%"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "26.0%"
+    },
+    {
+      "page": 6,
+      "size": 10,
+      "requested": 10,
+      "text": "平日9〜18時以外（仮定）"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "55.4%"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "59.1%"
+    },
+    {
+      "page": 6,
+      "size": 15,
+      "requested": 15,
+      "text": "比較の読み方"
+    },
+    {
+      "page": 6,
+      "size": 17,
+      "requested": 17,
+      "text": "夜間・休日を含む\n返信速度の安定化を\n検証します。"
+    },
+    {
+      "page": 6,
+      "size": 8,
+      "requested": 8,
+      "text": "営業時間は未確認です。\n「平日9〜18時以外」は\n土日祝休みを置いた仮定で、\n実際の不在時間では"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "06"
+    },
+    {
+      "page": 7,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "選考の進み具合（現在の段階）"
+    },
+    {
+      "page": 7,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "連絡つかず・面接前辞退は21.9%。企業判断の不採用と分けて確認します。"
+    },
+    {
+      "page": 7,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 12カ月・全経路1,499応募レコード。2026/10/22抽出時点の段階。人物の重複統合な"
+    },
+    {
+      "page": 7,
+      "size": 7,
+      "requested": 7,
+      "text": "7"
+    },
+    {
+      "page": 7,
+      "size": 10,
+      "requested": 10,
+      "text": "12カ月・全経路（1,499件）の現在の段階"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "連絡つかず"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "133件 8.9%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "面接前辞退"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "196件 13.1%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "面接前不採用"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "582件 38.8%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "面接後不採用"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "161件 10.7%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "採用段階"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "117件 7.8%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "段階不明"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "188件 12.5%"
+    },
+    {
+      "page": 7,
+      "size": 9,
+      "requested": 9,
+      "text": "その他"
+    },
+    {
+      "page": 7,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "122件 8.1%"
+    },
+    {
+      "page": 7,
+      "size": 28.75,
+      "requested": 34,
+      "text": "21.9%"
+    },
+    {
+      "page": 7,
+      "size": 12,
+      "requested": 12,
+      "text": "連絡つかず＋面接前辞退"
+    },
+    {
+      "page": 7,
+      "size": 8,
+      "requested": 8,
+      "text": "133件 ＋ 196件 ＝ 329件／1,499件"
+    },
+    {
+      "page": 7,
+      "size": 10,
+      "requested": 10,
+      "text": "直近3カ月も分けて確認"
+    },
+    {
+      "page": 7,
+      "size": 24.5,
+      "requested": 28,
+      "text": "20.8%"
+    },
+    {
+      "page": 7,
+      "size": 8,
+      "requested": 8,
+      "text": "62／298件・全経路\n採用段階は入社済みを意味しません。\n現在段階から累積面接率は算定しません"
+    },
+    {
+      "page": 8,
+      "size": 9,
+      "requested": 9,
+      "text": "07"
+    },
+    {
+      "page": 8,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "応募から面接予定日までの日数"
+    },
+    {
+      "page": 8,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "12カ月の中央値は6日。予定日の登録と、面接の実施を区別します。"
+    },
+    {
+      "page": 8,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 全経路。応募JST日付とカスタム項目「面接日時」の予定日との差。一次面接・実施・登録時刻は未"
+    },
+    {
+      "page": 8,
+      "size": 7,
+      "requested": 7,
+      "text": "8"
+    },
+    {
+      "page": 8,
+      "size": 26.0,
+      "requested": 29,
+      "text": "6.0日"
+    },
+    {
+      "page": 8,
+      "size": 10,
+      "requested": 10,
+      "text": "12カ月・予定日までの中央値"
+    },
+    {
+      "page": 8,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "有効487件／平均7.19日／0〜34日"
+    },
+    {
+      "page": 8,
+      "size": 26.0,
+      "requested": 29,
+      "text": "5.5日"
+    },
+    {
+      "page": 8,
+      "size": 10,
+      "requested": 10,
+      "text": "直近3カ月・予定日までの中央値"
+    },
+    {
+      "page": 8,
+      "size": 7.8,
+      "requested": 7.8,
+      "text": "有効90件／平均7.06日／0〜30日"
+    },
+    {
+      "page": 8,
+      "size": 8,
+      "requested": 8,
+      "text": "12カ月：入力502件から応募日前7件、期間末後8件を除外。3カ月：入力99件から各1件・8件を"
+    },
+    {
+      "page": 8,
+      "size": 10,
+      "requested": 10,
+      "text": "検証で区別して記録すること"
+    },
+    {
+      "page": 8,
+      "size": 9,
+      "requested": 9,
+      "text": "1"
+    },
+    {
+      "page": 8,
+      "size": 13,
+      "requested": 13,
+      "text": "応募日時"
+    },
+    {
+      "page": 8,
+      "size": 8,
+      "requested": 8,
+      "text": "取り込み日時・最初の連絡も記録"
+    },
+    {
+      "page": 8,
+      "size": 9,
+      "requested": 9,
+      "text": "2"
+    },
+    {
+      "page": 8,
+      "size": 13,
+      "requested": 13,
+      "text": "面接予約の確定"
+    },
+    {
+      "page": 8,
+      "size": 8,
+      "requested": 8,
+      "text": "予約成立時刻と予定日を別々に保存"
+    },
+    {
+      "page": 8,
+      "size": 9,
+      "requested": 9,
+      "text": "3"
+    },
+    {
+      "page": 8,
+      "size": 13,
+      "requested": 13,
+      "text": "面接の実施"
+    },
+    {
+      "page": 8,
+      "size": 8,
+      "requested": 8,
+      "text": "辞退・変更・不来場も確認"
+    },
+    {
+      "page": 9,
+      "size": 9,
+      "requested": 9,
+      "text": "08"
+    },
+    {
+      "page": 9,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "採用費を比較できる記録を整える"
+    },
+    {
+      "page": 9,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "費用の入力が限られるため、経路別の代表単価・年間削減額は算定しません。"
+    },
+    {
+      "page": 9,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 12カ月・採用段階117件。採用段階は入社確認ではありません。税区分・費用範囲も未確定。"
+    },
+    {
+      "page": 9,
+      "size": 7,
+      "requested": 7,
+      "text": "9"
+    },
+    {
+      "page": 9,
+      "size": 10,
+      "requested": 10,
+      "text": "採用段階117件の採用費データ"
+    },
+    {
+      "page": 9,
+      "size": 27.5,
+      "requested": 34,
+      "text": "5.1%"
+    },
+    {
+      "page": 9,
+      "size": 12,
+      "requested": 12,
+      "text": "金額化できるのは6件／117件"
+    },
+    {
+      "page": 9,
+      "size": 9,
+      "requested": 9,
+      "text": "金額化可能：6件（うち4件は0）"
+    },
+    {
+      "page": 9,
+      "size": 9,
+      "requested": 9,
+      "text": "非空だが金額換算不可：1件"
+    },
+    {
+      "page": 9,
+      "size": 9,
+      "requested": 9,
+      "text": "費用の非空入力なし：110件"
+    },
+    {
+      "page": 9,
+      "size": 10,
+      "requested": 10,
+      "text": "比較前にそろえる情報"
+    },
+    {
+      "page": 9,
+      "size": 13,
+      "requested": 13,
+      "text": "入社の確認"
+    },
+    {
+      "page": 9,
+      "size": 8,
+      "requested": 8,
+      "text": "採用段階と入社日を区別する"
+    },
+    {
+      "page": 9,
+      "size": 13,
+      "requested": 13,
+      "text": "費用の範囲"
+    },
+    {
+      "page": 9,
+      "size": 8,
+      "requested": 8,
+      "text": "紹介料・広告費・通信費等を統一"
+    },
+    {
+      "page": 9,
+      "size": 13,
+      "requested": 13,
+      "text": "欠損の扱い"
+    },
+    {
+      "page": 9,
+      "size": 8,
+      "requested": 8,
+      "text": "未入力を0円にせず、入力率を併記"
+    },
+    {
+      "page": 10,
+      "size": 9,
+      "requested": 9,
+      "text": "09"
+    },
+    {
+      "page": 10,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "HRモンスターの活用状況"
+    },
+    {
+      "page": 10,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "メール・媒体メッセージの送信実績を活かし、重複送信を防いで予約導線を整えます。"
+    },
+    {
+      "page": 10,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 指定ログ0件は、外部ツールも含めた未利用の断定ではありません。送信は到達・既読を意味しません"
+    },
+    {
+      "page": 10,
+      "size": 7,
+      "requested": 7,
+      "text": "10"
+    },
+    {
+      "page": 10,
+      "size": 10,
+      "requested": 10,
+      "text": "✓ 利用記録あり　既存の連絡・管理"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "メール送信"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "3カ月28件／12カ月281件"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "媒体メッセージ送信"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "送信記録あり。既存対応との重複を確認"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "シナリオ経由メール"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "12カ月に2件の送信記録"
+    },
+    {
+      "page": 10,
+      "size": 10,
+      "requested": 10,
+      "text": "追加検証　予約・自動対応"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "SMS・予約・自動アクション"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "12カ月の指定ログは0件"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "予約リンク・自動フロー"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "現存の対象設定は0件"
+    },
+    {
+      "page": 10,
+      "size": 12,
+      "requested": 12,
+      "text": "送信条件を確認"
+    },
+    {
+      "page": 10,
+      "size": 8,
+      "requested": 8,
+      "text": "連絡済み・辞退済みの除外、停止・通知"
+    },
+    {
+      "page": 11,
+      "size": 9,
+      "requested": 9,
+      "text": "10"
+    },
+    {
+      "page": 11,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "導入前後で効果を確かめる"
+    },
+    {
+      "page": 11,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "他社の改善率を達成見込みに置かず、貴社の同じ指標で比較します。"
+    },
+    {
+      "page": 11,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "株式会社robottte ｜ 2026.10.22"
+    },
+    {
+      "page": 11,
+      "size": 7,
+      "requested": 7,
+      "text": "11"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "導入前 → 検証期間 → 継続判断"
+    },
+    {
+      "page": 11,
+      "size": 15,
+      "requested": 15,
+      "text": "導入前"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "連絡・予約・\n作業時間を記録"
+    },
+    {
+      "page": 11,
+      "size": 15,
+      "requested": 15,
+      "text": "検証中"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "一次返信と\n予約導線を追加"
+    },
+    {
+      "page": 11,
+      "size": 15,
+      "requested": 15,
+      "text": "比較"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "同じ条件で\n変化を確認"
+    },
+    {
+      "page": 11,
+      "size": 8,
+      "requested": 8,
+      "text": "対象媒体・期間・除外条件をそろえ、媒体構成や担当体制の変化も併記します。"
+    },
+    {
+      "page": 11,
+      "size": 18.5,
+      "requested": 21,
+      "text": "返信速度"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "応募→取り込み→最初の連絡"
+    },
+    {
+      "page": 11,
+      "size": 8,
+      "requested": 8,
+      "text": "電話・媒体も含めて計測"
+    },
+    {
+      "page": 11,
+      "size": 18.5,
+      "requested": 21,
+      "text": "面接機会"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "設定・実施・辞退・不来場"
+    },
+    {
+      "page": 11,
+      "size": 8,
+      "requested": 8,
+      "text": "予定日だけを実施と扱わない"
+    },
+    {
+      "page": 11,
+      "size": 18.5,
+      "requested": 21,
+      "text": "運用負担"
+    },
+    {
+      "page": 11,
+      "size": 10,
+      "requested": 10,
+      "text": "担当者の作業時間・追加費用"
+    },
+    {
+      "page": 11,
+      "size": 8,
+      "requested": 8,
+      "text": "機会と費用を合わせて判断"
+    },
+    {
+      "page": 12,
+      "size": 9,
+      "requested": 9,
+      "text": "11"
+    },
+    {
+      "page": 12,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "面接機会を測る共通のものさし"
+    },
+    {
+      "page": 12,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "面接設定と実施を別々に記録し、同じ応募コホートで比較します。"
+    },
+    {
+      "page": 12,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 現在段階の件数から累積設定率・実施率は確定できません。再予約は重複計上しません。"
+    },
+    {
+      "page": 12,
+      "size": 7,
+      "requested": 7,
+      "text": "12"
+    },
+    {
+      "page": 12,
+      "size": 25.0,
+      "requested": 29,
+      "text": "01"
+    },
+    {
+      "page": 12,
+      "size": 14,
+      "requested": 14,
+      "text": "面接設定率"
+    },
+    {
+      "page": 12,
+      "size": 10,
+      "requested": 10,
+      "text": "予定が確定した応募\n÷ 対象応募"
+    },
+    {
+      "page": 12,
+      "size": 25.0,
+      "requested": 29,
+      "text": "02"
+    },
+    {
+      "page": 12,
+      "size": 14,
+      "requested": 14,
+      "text": "面接実施率"
+    },
+    {
+      "page": 12,
+      "size": 10,
+      "requested": 10,
+      "text": "実施を確認した応募\n÷ 同じ対象応募"
+    },
+    {
+      "page": 12,
+      "size": 25.0,
+      "requested": 29,
+      "text": "03"
+    },
+    {
+      "page": 12,
+      "size": 14,
+      "requested": 14,
+      "text": "辞退・不来場"
+    },
+    {
+      "page": 12,
+      "size": 10,
+      "requested": 10,
+      "text": "予約後の変化を記録\n理由も区別"
+    },
+    {
+      "page": 12,
+      "size": 25.0,
+      "requested": 29,
+      "text": "04"
+    },
+    {
+      "page": 12,
+      "size": 14,
+      "requested": 14,
+      "text": "継続観測"
+    },
+    {
+      "page": 12,
+      "size": 10,
+      "requested": 10,
+      "text": "選考中は追跡\n入社まで確認"
+    },
+    {
+      "page": 12,
+      "size": 11,
+      "requested": 11,
+      "text": "同じ対象・同じ定義で比較し、追加広告費だけに頼らず面接の機会を確かめます。"
+    },
+    {
+      "page": 12,
+      "size": 8,
+      "requested": 8,
+      "text": "設定の成立日時、面接予定日、実施確認日を分けて保存。導入前後で媒体構成や応募数が変わった場合も併"
+    },
+    {
+      "page": 13,
+      "size": 9,
+      "requested": 9,
+      "text": "12"
+    },
+    {
+      "page": 13,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "ご提案：応募直後の自動対応"
+    },
+    {
+      "page": 13,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "取り込み済みの応募に一次返信と予約導線を加え、返信速度の安定化を目指します。"
+    },
+    {
+      "page": 13,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 画面・文面・時刻はイメージ。機能・連携可否・夜間の送信方針は開始前に確認します。"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "13"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "現在も利用"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "① 応募の取り込み"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "追加検証"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "② 自動の一次返信"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "追加検証"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "③ 面接日程の予約"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "追加検証"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "④ 自動リマインド"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "一次返信・予約の流れ（運用イメージ）"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "応募"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "媒体から応募"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込み"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "中央値約14分"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "一次返信"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "対象条件で自動送信"
+    },
+    {
+      "page": 13,
+      "size": 10,
+      "requested": 10,
+      "text": "予約"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "応募者が枠を選択"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "既存連絡との重複・辞退済みの送信を防止。\n予約までの時間は応募者の行動で異なります。"
+    },
+    {
+      "page": 13,
+      "size": 7.4,
+      "requested": 7.4,
+      "text": "株式会社介護NEXT\n採用担当"
+    },
+    {
+      "page": 13,
+      "size": 8,
+      "requested": 8,
+      "text": "ご応募ありがとう\nございます。\n面接のご希望日時を\nお選びください。"
+    },
+    {
+      "page": 13,
+      "size": 7.5,
+      "requested": 7.5,
+      "text": "面接日時を予約する"
+    },
+    {
+      "page": 13,
+      "size": 7,
+      "requested": 7,
+      "text": "予約が完了しました"
+    },
+    {
+      "page": 14,
+      "size": 9,
+      "requested": 9,
+      "text": "13"
+    },
+    {
+      "page": 14,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "課題と打ち手の対応"
+    },
+    {
+      "page": 14,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "確認できたデータに対して、一次返信・予約・記録の3点を検証します。"
+    },
+    {
+      "page": 14,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "株式会社robottte ｜ 2026.10.22"
+    },
+    {
+      "page": 14,
+      "size": 7,
+      "requested": 7,
+      "text": "14"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "確認できた事実"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "打ち手"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "検証する指標"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "夜間30%・土日祝28%\n時刻判定可能157件"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "条件を合意して一次返信\n既存連絡との重複を防止"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "取り込み後の送信時間\n失敗・停止の運用"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "連絡つかず＋面接前辞退21.9%\n12カ月・全経路1,499件"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "予約リンクと変更・取消導線\n面接の設定・実施を記録"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "設定率・実施率\n辞退・不来場"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "面接予定日まで中央値6日\n12カ月・全経路487件"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "空き枠・担当者負担を確認\n変更とリマインドを整備"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "予約確定までの時間\n予定日までの日数"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "採用費の金額化6／117件\n採用段階・12カ月"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "入社・経路・費用をそろえる\n未入力を0円にしない"
+    },
+    {
+      "page": 14,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "費用入力率\n確認済み入社・追加費用"
+    },
+    {
+      "page": 15,
+      "size": 9,
+      "requested": 9,
+      "text": "14"
+    },
+    {
+      "page": 15,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "採用費削減を検証する手順"
+    },
+    {
+      "page": 15,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "削減金額を先に置かず、入社と費用の記録、紹介利用の代替を確認します。"
+    },
+    {
+      "page": 15,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 現状は実入社数・比較可能な代表単価が未確定。年間削減額は算定しません。"
+    },
+    {
+      "page": 15,
+      "size": 7,
+      "requested": 7,
+      "text": "15"
+    },
+    {
+      "page": 15,
+      "size": 18.5,
+      "requested": 19,
+      "text": "入社を確認"
+    },
+    {
+      "page": 15,
+      "size": 10,
+      "requested": 10,
+      "text": "入社日・採用経路\n採用段階と区別"
+    },
+    {
+      "page": 15,
+      "size": 18.5,
+      "requested": 19,
+      "text": "費用を統一"
+    },
+    {
+      "page": 15,
+      "size": 10,
+      "requested": 10,
+      "text": "広告・紹介・通信費\n費用範囲と期間"
+    },
+    {
+      "page": 15,
+      "size": 18.5,
+      "requested": 19,
+      "text": "代替を確認"
+    },
+    {
+      "page": 15,
+      "size": 10,
+      "requested": 10,
+      "text": "媒体の入社増と\n紹介採用減を確認"
+    },
+    {
+      "page": 15,
+      "size": 10,
+      "requested": 10,
+      "text": "記録がそろった後の評価式（考え方）"
+    },
+    {
+      "page": 15,
+      "size": 18,
+      "requested": 18,
+      "text": "代替できた紹介採用人数 × 比較可能な単価差 − 追加運用費"
+    },
+    {
+      "page": 15,
+      "size": 10,
+      "requested": 10,
+      "text": "媒体からの入社増だけを、そのまま採用費削減とは扱いません。\n利用料・通信費・設定費・担当者の運用"
+    },
+    {
+      "page": 16,
+      "size": 9,
+      "requested": 9,
+      "text": "15"
+    },
+    {
+      "page": 16,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "月間の対応件数と参考料金"
+    },
+    {
+      "page": 16,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "月約60件の外部媒体応募。料金は参考試算とし、既存ライト契約の範囲を先に確認します。"
+    },
+    {
+      "page": 16,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "※ 税別・元資料記載の料金。正式料金・課金対象・通信費・既存契約との差額は要確認。以下は追加請求"
+    },
+    {
+      "page": 16,
+      "size": 7,
+      "requested": 7,
+      "text": "16"
+    },
+    {
+      "page": 16,
+      "size": 13,
+      "requested": 13,
+      "text": "スポット（従量制）"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "0円＋1件1,800円"
+    },
+    {
+      "page": 16,
+      "size": 23.5,
+      "requested": 25,
+      "text": "52,200円"
+    },
+    {
+      "page": 16,
+      "size": 8,
+      "requested": 8,
+      "text": "仮に月29件が課金対象の場合"
+    },
+    {
+      "page": 16,
+      "size": 13,
+      "requested": 13,
+      "text": "エントリープラン"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "月6,980円＋1件1,200円"
+    },
+    {
+      "page": 16,
+      "size": 23.5,
+      "requested": 25,
+      "text": "41,780円"
+    },
+    {
+      "page": 16,
+      "size": 8,
+      "requested": 8,
+      "text": "仮に月29件が課金対象の場合"
+    },
+    {
+      "page": 16,
+      "size": 13,
+      "requested": 13,
+      "text": "ライトプラン"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "月額29,800円・定額"
+    },
+    {
+      "page": 16,
+      "size": 23.5,
+      "requested": 25,
+      "text": "29,800円"
+    },
+    {
+      "page": 16,
+      "size": 8,
+      "requested": 8,
+      "text": "仮に月29件が課金対象の場合"
+    },
+    {
+      "page": 16,
+      "size": 10,
+      "requested": 10,
+      "text": "仮の月間課金件数別・参考月額"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "仮の件数"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "スポット"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "エントリー"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "ライト"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "52件"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "93,600円"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "69,380円"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "29,800円"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "60件"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "108,000円"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "78,980円"
+    },
+    {
+      "page": 16,
+      "size": 8.5,
+      "requested": 8.5,
+      "text": "29,800円"
+    },
+    {
+      "page": 16,
+      "size": 8,
+      "requested": 8,
+      "text": "件数の目安：外部媒体181÷3＝約60.3件／月。平日9〜18時・土日祝休みの仮定では87÷3＝"
+    },
+    {
+      "page": 17,
+      "size": 9,
+      "requested": 9,
+      "text": "16"
+    },
+    {
+      "page": 17,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "小さく始める検証のご提案"
+    },
+    {
+      "page": 17,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "対象媒体・時間帯・課金範囲を合意し、まず4週間を目安に運用と効果を確かめませんか。"
+    },
+    {
+      "page": 17,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "株式会社robottte ｜ 2026.10.22"
+    },
+    {
+      "page": 17,
+      "size": 7,
+      "requested": 7,
+      "text": "17"
+    },
+    {
+      "page": 17,
+      "size": 12,
+      "requested": 12,
+      "text": "① 初期対応"
+    },
+    {
+      "page": 17,
+      "size": 10,
+      "requested": 10,
+      "text": "取り込み後の送信時間と重複・失敗を確認"
+    },
+    {
+      "page": 17,
+      "size": 12,
+      "requested": 12,
+      "text": "② 面接機会"
+    },
+    {
+      "page": 17,
+      "size": 10,
+      "requested": 10,
+      "text": "設定・実施・辞退・不来場を分けて計測"
+    },
+    {
+      "page": 17,
+      "size": 12,
+      "requested": 12,
+      "text": "③ 採用費"
+    },
+    {
+      "page": 17,
+      "size": 10,
+      "requested": 10,
+      "text": "入社・費用の記録をそろえて追跡"
+    },
+    {
+      "page": 17,
+      "size": 12,
+      "requested": 12,
+      "text": "④ 運用負担"
+    },
+    {
+      "page": 17,
+      "size": 10,
+      "requested": 10,
+      "text": "担当者の作業時間と追加費用を確認"
+    },
+    {
+      "page": 17,
+      "size": 12,
+      "requested": 12,
+      "text": "対象媒体・費用・期間を確認し、検証開始の条件を一緒に決めませんか。"
+    },
+    {
+      "page": 17,
+      "size": 8,
+      "requested": 8,
+      "text": "4週間・目標値は合意前の提案です。件数が不足すれば観測を延長し、入社・費用は選考完了まで追跡しま"
+    },
+    {
+      "page": 18,
+      "size": 9,
+      "requested": 9,
+      "text": "17"
+    },
+    {
+      "page": 18,
+      "size": 18.0,
+      "requested": 18.5,
+      "text": "付録：データの定義と注意点"
+    },
+    {
+      "page": 18,
+      "size": 10.5,
+      "requested": 10.5,
+      "text": "集計日：2026/10/22　出典：HRモンスター利用データ（読み取り専用集計）"
+    },
+    {
+      "page": 18,
+      "size": 6.5,
+      "requested": 6.5,
+      "text": "株式会社robottte ｜ 2026.10.22"
+    },
+    {
+      "page": 18,
+      "size": 7,
+      "requested": 7,
+      "text": "18"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "定義"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "期間"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "3カ月：2026/7/21〜10/21（93日）。\n12カ月：2025/10/21〜2026/1"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "時刻"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "JSTの開始日0時以上、10/22 0時未満。\nDB日時をUTCとして＋9時間で集計。"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "対象・単位"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "応募あり・削除なし。アーカイブを含む。\n3カ月298件／12カ月1,499件。応募レコード単位。"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "時間帯の分母"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "外部媒体181／1,015件から時刻不明24／128件を\n除外し157／887件。媒体コードなし"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "注意点"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "重複・段階"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "人物の再応募は統合しない。段階は抽出時点の\n現在値で、累積面接率・実入社数は確定できない。"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "ログと実態"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "操作＝連絡、送信＝到達、予定日＝実施ではない。\n電話・未取込の媒体連絡は把握できない。"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "土日祝・料金"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "内閣府公表の祝日を使用。会社独自休業日は不明。\n料金は元資料に基づく参考試算。既存契約は別途確認"
+    },
+    {
+      "page": 18,
+      "size": 10,
+      "requested": 10,
+      "text": "データ範囲"
+    },
+    {
+      "page": 18,
+      "size": 8.2,
+      "requested": 8.2,
+      "text": "媒体コードなしにも媒体応募があり、媒体分析は\n全媒体を網羅しない。費用未入力は0円にしない。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "query",
+  "arguments": {
+    "sql": "EXPLAIN SELECT period,media_type,stage_id,is_archive,input_route,COUNT(*) n FROM (SELECT CASE WHEN s.subscribe_date >= '2026-07-20 15:00:00' THEN 'recent3m' ELSE 'prior9m' END period,s.media_type,s.recruitment_flow_stage_id stage_id,s.is_archive,COALESCE(MAX(CASE WHEN c.column_id=1031 THEN c.content END),'未入力') input_route,COUNT(*) dummy FROM directtalk_seeker s LEFT JOIN directtalk_seeker_custom l ON l.seeker_id=s.id LEFT JOIN directtalk_seekercustomcolumns c ON c.id=l.seekercustomcolumns_id AND c.column_id=1031 WHERE s.`group`='1dad12e572955a7fc7fbb820a0b30a79' AND s.is_delete_apply=0 AND s.is_subscribe=1 AND s.subscribe_date >= '2025-10-20 15:00:00' AND s.subscribe_date < '2026-10-21 15:00:00' GROUP BY period,s.media_type,stage_id,s.is_archive,s.id) t GROUP BY period,media_type,stage_id,is_archive,input_route"
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"columns\": [\n    \"id\",\n    \"select_type\",\n    \"table\",\n    \"partitions\",\n    \"type\",\n    \"possible_keys\",\n    \"key\",\n    \"key_len\",\n    \"ref\",\n    \"rows\",\n    \"filtered\",\n    \"Extra\"\n  ],\n  \"rows\": [\n    [\n      1,\n      \"PRIMARY\",\n      \"<derived2>\",\n      null,\n      \"ALL\",\n      null,\n      null,\n      null,\n      null,\n      7464,\n      100.0,\n      \"Using temporary\"\n    ],\n    [\n      2,\n      \"DERIVED\",\n      \"s\",\n      null,\n      \"ref\",\n      \"directtalk_seeker_group_50bde47c,directtalk_seeker_subscribe_date,directtalk_seeker_is_delete_apply_9905c262,idx_seeker_dashboard_metrics,idx_seeker_optimize,idx_subscribe_date_optimized,idx_seeker_mention_search,idx_seeker_stage_subdate,idx_seeker_group_color_subdate,idx_seeker_stage_scan_covering,idx_seeker_group_created\",\n      \"idx_seeker_optimize\",\n      \"405\",\n      \"const,const,const\",\n      23570,\n      4.3,\n      \"Using where; Using temporary\"\n    ],\n    [\n      2,\n      \"DERIVED\",\n      \"l\",\n      null,\n      \"ref\",\n      \"directtalk_seeker_custom_seeker_id_seekercustomco_047b9ef8_uniq\",\n      \"directtalk_seeker_custom_seeker_id_seekercustomco_047b9ef8_uniq\",\n      \"128\",\n      \"ndr.s.id\",\n      7,\n      100.0,\n      \"Using index\"\n    ],\n    [\n      2,\n      \"DERIVED\",\n      \"c\",\n      null,\n      \"eq_ref\",\n      \"PRIMARY,directtalk_seekercus_column_id_c4df8291_fk_users_com\",\n      \"PRIMARY\",\n      \"4\",\n      \"ndr.l.seekercustomcolumns_id\",\n      1,\n      100.0,\n      \"Using where\"\n    ]\n  ],\n  \"row_count\": 4,\n  \"truncated\": false\n}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}
