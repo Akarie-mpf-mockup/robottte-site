@@ -1,0 +1,56 @@
+.opening-film {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  background: white;
+  animation: opening-fade 480ms 1530ms both;
+}
+.opening-film, .opening-film *, .opening-on #opening :is(.corpSignature,h1 span,.introLead) {
+  animation-timing-function: cubic-bezier(.32,.04,.22,1);
+}
+.opening-logo {
+  position: relative;
+  width: min(45vw, 230px);
+  height: auto;
+  animation: opening-fade 240ms 235ms both;
+}
+.opening-triptych {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+}
+.opening-photo {
+  position: relative;
+  overflow: hidden;
+  animation: opening-photo 360ms 340ms both;
+}
+.opening-photo:nth-child(2) { animation-delay: 440ms }
+.opening-photo:nth-child(3) { animation-delay: 540ms }
+.opening-photo img { display: block; width: 100%; height: 100%; object-fit: cover }
+.opening-photo span {
+  position: absolute;
+  left: 8%;
+  bottom: 8%;
+  padding: 3px 10px;
+  color: #182b35;
+  background: white;
+  font: 600 16px/1.6 sans-serif;
+}
+.opening-on #opening .corpSignature { animation: opening-copy 800ms 1700ms both }
+.opening-on #opening h1 span { animation: opening-copy 696ms 1804ms both }
+.opening-on #opening h1 span:nth-child(2) { animation-delay: 1908ms; animation-duration: 592ms }
+.opening-on #opening h1 span:nth-child(3) { animation-delay: 2012ms; animation-duration: 488ms }
+.opening-on #opening .introLead { animation: opening-copy 384ms 2116ms both }
+@keyframes opening-fade { from { opacity: 1 } to { opacity: 0 } }
+@keyframes opening-photo { from { clip-path: inset(100% 0 0 0) } to { clip-path: inset(0) } }
+@keyframes opening-copy { from { opacity: 0; translate: 0 5px } to { opacity: 1; translate: 0 0 } }
+@media (prefers-reduced-motion: reduce) {
+  .opening-film { display: none }
+  .opening-on #opening :is(.corpSignature,h1 span,.introLead) { animation: none }
+}
