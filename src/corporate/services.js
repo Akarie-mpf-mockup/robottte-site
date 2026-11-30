@@ -7,12 +7,9 @@ const services=[
 const byId = id => document.getElementById(id);
 
 let active = 0;
-const dialog = byId('dialog');
-const body = byId('dialogBody');
 const choices = byId('choices');
 
 const taskTitles = ['求人の見せ方を見直す','応募前の質問に答える','応募を受け付け、面接を調整する','入社後の困りごとを聞く'];
-const options = services.map((s,i) => '<option value="'+i+'">'+s.name+'（'+s.phase+'）</option>').join('');
 
 function renderExample(i){
  const area=byId('example');
@@ -89,7 +86,13 @@ function updateCarousel() {
 }
 const productDialog = byId('productDialog');
 let productTrigger;
+const documentLink = byId('productDocuments');
+const documentFormUrl = documentLink.href;
+const documentServiceIds = ['hr-partner', 'hr-chat', 'hr-monster', 'talent-keeper'];
 function openProduct(trigger) {
+  const requestUrl = new URL(documentFormUrl);
+  requestUrl.searchParams.set('services', documentServiceIds[active]);
+  documentLink.href = requestUrl.href;
   productTrigger=trigger || deckCards[active];
   byId('productModalTitle').textContent=services[active].name;
   productDialog.showModal();
@@ -100,7 +103,7 @@ productDialog.addEventListener('click',event=>{
   const r=productDialog.getBoundingClientRect();
   if(event.target===productDialog && (event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom)) productDialog.close();
 });
-productDialog.addEventListener('close',()=>{if(!dialog.open) productTrigger?.focus({preventScroll:true})});
+productDialog.addEventListener('close',()=>{productTrigger?.focus({preventScroll:true})});
 function stepProduct(delta) { showService(active+delta); }
 stage.addEventListener('keydown',e=>{
   if (!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)) return;
@@ -137,48 +140,10 @@ function showService(index, notify = true) {
   updateCarousel();
   if(notify) byId('announce').textContent = service.name+'、'+taskTitles[active];
 }
-function openDialog(label,title) {
-  byId('dialogLabel').textContent=label;
-  byId('dialogTitle').textContent=title;
-  body.replaceChildren();
-  if(!dialog.open) dialog.showModal();
-  dialog.scrollTop=0;
-}
-byId('closeDialog').onclick=()=>dialog.close();
-dialog.addEventListener('click',e=>{if(e.target===dialog) dialog.close()});
-choices.onclick=e=>{const b=e.target.closest('[data-service]');if(b)showService(Number(b.dataset.service))};
 export function composeMail(subject, lines) {
   return 'mailto:kiban@robottte.com?subject=' + encodeURIComponent(subject)
     + '&body=' + encodeURIComponent(lines.join('\r\n'));
 }
-function inquiry(mode, selected) {
-  const docs = mode === 'docs';
-  const title = docs ? '資料請求' : '導入相談';
-  const topics = docs ? ['サービスの概要','画面と操作方法','導入までの流れ'] : ['現在の採用業務','導入後のサポート','複数サービスの利用'];
-  openDialog('お問い合わせ', title);
-  body.innerHTML = '<label for="inqSvc">サービス</label><select id="inqSvc">' + options
-    + '<option value="all">まだ決めていない</option></select><label for="topic">'
-    + (docs ? '資料で知りたいこと' : '相談したいこと') + '</label><select id="topic">'
-    + topics.map(topic => '<option>' + topic + '</option>').join('') + '</select>'
-    + '<div class="actions"><a class="btn blue" id="composeInquiry">'
-    + (docs ? '資料請求のメールを作成' : '相談メールを作成') + '</a></div>'
-    + '<p class="note mailRecipient">送信先　kiban@robottte.com</p>';
-  const service = byId('inqSvc'), topic = byId('topic');
-  service.value = selected;
-  function updateMail() {
-    const name = service.value === 'all' ? '未定' : services[Number(service.value)].name;
-    byId('composeInquiry').href = composeMail(title + (name === '未定' ? '' : '（' + name + '）'),
-      [docs ? 'サービスの資料を希望します。' : 'サービスの導入について相談を希望します。', '',
-       'サービス：' + name, (docs ? '資料で知りたいこと：' : '相談したいこと：') + topic.value]);
-  }
-  service.onchange = topic.onchange = updateMail;
-  updateMail();
-  service.focus();
-}
-document.addEventListener('click',e=>{
-  const button=e.target.closest('[data-mode]');
-  if(button)inquiry(button.dataset.mode,button.closest('#contact')?'all':String(active));
-});
 const menu=byId('menu'),nav=byId('mainnav');
 function menuOpen(open){menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);menu.textContent=open?'閉じる ×':'メニュー ☰'}
 menu.onclick=()=>menuOpen(!nav.classList.contains('open'));
@@ -192,13 +157,18 @@ const serviceSteps=[
 ];
 
 function syncCards(){document.querySelectorAll('.productInner').forEach((el,i)=>el.hidden=i!==active)}
-function go(id){if(dialog.open)dialog.close();if(id==='home'){scrollTo(0,0)}else{const item=byId(id);if(item)window.scrollTo(0,window.scrollY+item.getBoundingClientRect().top-8)}}
+function go(id){if(id==='home'){scrollTo(0,0)}else{const item=byId(id);if(item)window.scrollTo(0,window.scrollY+item.getBoundingClientRect().top-8)}}
 document.addEventListener('click',e=>{
  const pick=e.target.closest('[data-pick]');
  if(pick){showService(Number(pick.dataset.pick));go('services');deckCards[active].focus({preventScroll:true});}
  const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.hash.slice(1));if(a.hash==='#productFacts')byId('productFacts').focus({preventScroll:true});}
 });
 showService(0,false);
+
+choices.addEventListener('click', event => {
+  const button = event.target.closest('[data-service]');
+  if (button) showService(Number(button.dataset.service));
+});
 
 choices.addEventListener('keydown',e=>{
  const button=e.target.closest('[data-service]');
