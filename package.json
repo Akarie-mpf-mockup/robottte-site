@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "postbuild": "node scripts/articles/build.mjs",
     "preview": "vite preview",
     "prebuild": "npm run build:demo-viewer && node scripts/verify-demo-access.mjs",
     "build:demo-viewer": "node scripts/viewer/install-public.mjs g7r4n9s2demo"
