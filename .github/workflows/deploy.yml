@@ -62,7 +62,7 @@ jobs:
         run: |
           test "$DRAFTS_URI" = 'gs://mm-nc-2051-robottte-drafts'
           mkdir -p .private-drafts
-          gcloud storage rsync --recursive "$DRAFTS_URI" .private-drafts/
+          gcloud storage cp --recursive "$DRAFTS_URI/*" .private-drafts/
       - name: Assign daily slots (two articles at 09:00 JST)
         if: github.event_name == 'schedule'
         run: node scripts/articles/scheduled.mjs assign --daily-run
