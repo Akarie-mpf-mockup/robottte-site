@@ -1,21 +1,25 @@
 name: Deploy to GitHub Pages
 
 on:
+  pull_request:
+    branches: [main]
   push:
-    branches:
-      - main
+    branches: [main]
+  schedule:
+    # 00:00 UTC = 09:00 Asia/Tokyo. GitHub cron may start late.
+    - cron: '0 0 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
+    if: github.event_name == 'pull_request' || github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -24,17 +28,89 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node --test tests/scheduled-articles.test.mjs
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: dist
+      - run: node scripts/verify-demo-access.mjs dist
 
-  deploy:
-    needs: build
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Always load latest metadata after acquiring the production concurrency lock.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Download private robottte manuscripts
+        env:
+          DRAFTS_URI: ${{ secrets.ROBOTTTE_DRAFTS_GCS_URI }}
+        run: |
+          test "$DRAFTS_URI" = 'gs://mm-nc-2051-robottte-drafts'
+          mkdir -p .private-drafts
+          gcloud storage rsync --recursive "$DRAFTS_URI" .private-drafts/
+      - name: Assign daily slots (two articles at 09:00 JST)
+        if: github.event_name == 'schedule'
+        run: node scripts/articles/scheduled.mjs assign --daily-run
+      - name: Assign new drafts to the next 09:00 JST on manual runs
+        if: github.event_name == 'workflow_dispatch'
+        run: node scripts/articles/scheduled.mjs assign
+      - name: Restore all due articles, including previously published GCS articles
+        run: node scripts/articles/scheduled.mjs promote
+      - run: npm ci
+      - run: node --test tests/scheduled-articles.test.mjs
+      - run: npm run build
+      - name: Verify final publication bundle
+        run: |
+          node scripts/articles/scheduled.mjs verify
+          node scripts/verify-demo-access.mjs dist
+          test "$(cat dist/CNAME)" = "www.robottte.com"
+          test -s dist/index.html
+      - name: Persist only schedule metadata before publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/scheduled-articles.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: assign robottte article publication slots'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
       - uses: actions/deploy-pages@v5
         id: deployment
+      - name: Check published site
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          curl --fail --silent --show-error --location \
+            --retry 5 --retry-all-errors --retry-delay 10 \
+            --connect-timeout 15 --max-time 60 \
+            --output /dev/null "$SITE_URL"
+      - name: Remove private manuscripts and restored article sources
+        if: always()
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+          const tracked = new Set(execFileSync('git', ['ls-files', 'src/articles'], {encoding:'utf8'}).trim().split('\n').map(p => p.split('/')[2]));
+          for (const e of fs.readdirSync('src/articles', {withFileTypes:true})) {
+            if (e.isDirectory() && /^seo-\d{3}$/.test(e.name) && !tracked.has(e.name)) fs.rmSync(`src/articles/${e.name}`, {recursive:true});
+          }
+          fs.rmSync('.private-drafts', {recursive:true, force:true});
+          JS

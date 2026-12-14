@@ -4,3 +4,6 @@ dist/
 
 __pycache__/
 *.py[cod]
+.private-drafts/
+gha-creds-*.json
+.venv/
