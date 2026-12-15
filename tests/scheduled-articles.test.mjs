@@ -63,6 +63,7 @@ test('actual article build excludes future drafts from listing, JSON, detail URL
   for (const name of ['build.mjs', 'build.py', 'article.css', 'scheduled.mjs']) fs.copyFileSync(`scripts/articles/${name}`, path.join(f.root, 'scripts/articles', name));
   const dist = path.join(f.root, 'dist');
   fs.mkdirSync(dist);
+  fs.copyFileSync('index.html', path.join(dist, 'index.html'));
   const build = () => {
     fs.copyFileSync('public/sitemap.xml', path.join(dist, 'sitemap.xml'));
     execFileSync(process.execPath, [path.join(f.root, 'scripts/articles/build.mjs')], { env: process.env });
