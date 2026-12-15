@@ -621,7 +621,7 @@ body[data-case][data-white] #services #detail{display:grid!important;grid-templa
 @media(max-width:760px){#why .statementLead,#why .statementBody{display:block}#why .statement{padding:32px 5%}#why .statement p{margin:12px 0 22px}body[data-case][data-white] #services #detail{grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "proof" "sample" "action";gap:16px}#detail .caseColumn{border-left:0;border-top:1px solid #b9c3c8;padding:18px 0 0}}
 
 #services .svcHead p{display:block!important;max-width:52em;line-height:1.85;margin:.8em 0 1.6em;color:#34454e;font-size:16px}
-#company-intro-title{container-type:inline-size}body[data-case][data-white] #opening.merged #company-intro-title span{display:block;font-size:min(1em,8.9cqw);line-height:1.32;white-space:nowrap}@media(min-width:711px) and (max-width:1023px){body[data-case][data-white] #opening.merged #company-intro-title{margin:5px 0}body[data-case][data-white] #opening.merged #company-intro-title span{font-size:min(23px,8.9cqw)}}
+#company-intro-title{container-type:inline-size}body[data-case][data-white] #opening.merged #company-intro-title span{display:block;font-size:min(1em,5.7cqw);line-height:1.32;white-space:nowrap}@media(min-width:711px) and (max-width:1023px){body[data-case][data-white] #opening.merged #company-intro-title{margin:5px 0}body[data-case][data-white] #opening.merged #company-intro-title span{font-size:min(23px,5.7cqw)}}
 body[data-case] {--brand:#00A0E8;--brand-ink:#005780;--brand-pale:#e6f5fc}
 body[data-case][data-white] #services #choices button[aria-pressed="true"] {color:#073952!important;background:#e6f5fc!important;box-shadow:inset 0 -4px 0 #00A0E8!important}
 body[data-case][data-white] #services #choices button:focus-visible,
