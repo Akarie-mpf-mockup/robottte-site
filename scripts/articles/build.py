@@ -19,12 +19,19 @@ SERVICE_NAMES = {
 }
 
 
+def product_url(label: str, url: str) -> str:
+    # Older scheduled manuscripts use the Partner homepage for both services.
+    if label.startswith("HRチャット") and url.rstrip("/") == "https://hrpartner.robottte.com":
+        return "https://hrchat.robottte.com/"
+    return url
+
+
 def inline(value: str) -> str:
     escaped = html.escape(value, quote=False)
 
     def link(match: re.Match[str]) -> str:
         label = html.escape(match.group(1), quote=False)
-        url = html.escape(match.group(2), quote=True)
+        url = html.escape(product_url(label, match.group(2)), quote=True)
         external = url.startswith(("https://", "http://"))
         attrs = ' target="_blank" rel="noopener"' if external else ""
         return f'<a href="{url}"{attrs}>{label}</a>'
@@ -122,7 +129,7 @@ def metadata(value: str) -> dict[str, str]:
 
 def cta(value: str) -> tuple[str, str]:
     match = re.search(r"\[([^]]+)\]\((https?://[^)]+)\)", value)
-    return (match.group(1), match.group(2)) if match else (value, "#services")
+    return (match.group(1), product_url(match.group(1), match.group(2))) if match else (value, "#services")
 
 
 def layout(title: str, description: str, canonical: str, body: str, breadcrumb: str, schema: dict, include_header: bool = True) -> str:

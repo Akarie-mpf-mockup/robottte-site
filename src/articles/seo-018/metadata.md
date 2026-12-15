@@ -9,4 +9,4 @@
 - 副キーワード　採用FAQ／応募前の問い合わせ
 - 対象サービス　HRチャット（hr-chat）
 - 検索意図　応募前の疑問を、募集要項と矛盾なく案内したい。
-- CTA　[HRチャットの案内を見る](https://hrpartner.robottte.com/)
+- CTA　[HRチャットの案内を見る](https://hrchat.robottte.com/)

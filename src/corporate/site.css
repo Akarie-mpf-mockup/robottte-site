@@ -809,3 +809,7 @@ html[data-flow] body #services .svcHead h2 span{display:inline-block;white-space
 :is(.flowNav,#choices#choices#choices).flowNav[data-kind=outline-mid] .productName{position:absolute!important;top:calc(var(--drop) + 48px)}
 .flowNav[data-kind=outline-frame] button[aria-pressed=true]::before{height:63px;box-sizing:border-box;border:2px solid #073b55}
 .articleIndexLead{font-size:17px;max-width:55ch;margin-bottom:22px}.articleIndexGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.articleIndexGrid article{border:1px solid var(--edge);border-top:3px solid var(--accent);border-radius:5px;padding:18px;background:#fff}.articleIndexGrid small{display:block;color:var(--accent);font-size:12px;font-weight:700;margin-bottom:6px}.articleIndexGrid h3{font-family:"Yu Mincho","Noto Serif CJK JP",serif;font-size:20px;line-height:1.55;margin:0 0 12px}.articleIndexGrid h3 a{text-decoration:none;color:var(--ink)}.articleIndexGrid article>a{font-size:14px;font-weight:700}.articleIndexMore{margin-top:20px!important}@media(max-width:760px){.articleIndexGrid{grid-template-columns:1fr}.articleIndexGrid h3{font-size:18px}}
+
+.officialTabs{text-align:center;margin:16px auto}
+#officialProduct{display:inline-block;padding:12px 16px;color:#075885;background:white;border:1px solid currentColor;border-radius:24px;font-size:15px;font-weight:700}
+#officialProduct:hover,#officialProduct:focus-visible{text-decoration:underline}

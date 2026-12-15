@@ -136,6 +136,9 @@ function showService(index, notify = true) {
   byId('desc').textContent = services[active].desc;
 
   syncCards();renderExample(active);
+  const official = byId('officialProduct');
+  official.href = productPanel.querySelector('.productInner:not([hidden]) .sources a').href;
+  official.textContent = service.name + '公式サイトを見る ↗';
 
   updateCarousel();
   if(notify) byId('announce').textContent = service.name+'、'+taskTitles[active];
@@ -175,4 +178,16 @@ choices.addEventListener('keydown',e=>{
  if(!button||!['ArrowLeft','ArrowRight','ArrowDown','ArrowUp','Home','End'].includes(e.key))return;
  e.preventDefault();const idx=e.key==='Home'?0:e.key==='End'?3:(Number(button.dataset.service)+(['ArrowLeft','ArrowUp'].includes(e.key)?3:1))%4;
  showService(idx);choices.children[idx].focus();
+});
+
+const productSites = new Map(Array.from(document.querySelectorAll('.productInner .sources a:first-child'),
+  (link, i) => [link.href, documentServiceIds[i]]));
+document.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  const service = productSites.get(link.href);
+  if (service) window.gtag?.('event', 'product_site_click', { service, link_location: link.closest('dialog,section,footer')?.id || 'footer' });
+  const selected = link.closest('#productDialog') ? documentServiceIds[active] : 'all';
+  if (link.href.split('?')[0] === documentFormUrl) window.gtag?.('event', 'material_click', { service: selected });
+  if (link.hostname === 'hr-monster.io' && link.pathname.startsWith('/book/')) window.gtag?.('event', 'booking_click', { service: selected });
 });
