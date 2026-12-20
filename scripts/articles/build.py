@@ -59,7 +59,7 @@ def table(lines: list[str]) -> str:
     return "".join(result)
 
 
-def markdown(value: str) -> tuple[str, str]:
+def markdown(value: str) -> tuple[str, list[str]]:
     lines = value.replace("\r\n", "\n").splitlines()
     title = ""
     blocks = []
@@ -108,7 +108,7 @@ def markdown(value: str) -> tuple[str, str]:
         index += 1
 
     flush_paragraph()
-    return title, "".join(blocks)
+    return title, blocks
 
 
 def metadata(value: str) -> dict[str, str]:
@@ -129,7 +129,30 @@ def metadata(value: str) -> dict[str, str]:
 
 def cta(value: str) -> tuple[str, str]:
     match = re.search(r"\[([^]]+)\]\((https?://[^)]+)\)", value)
-    return (match.group(1), product_url(match.group(1), match.group(2))) if match else (value, "#services")
+    return (match.group(1), product_url(match.group(1), match.group(2))) if match else (value, "/#products")
+
+
+def cta_panel(title: str, label: str, url: str) -> str:
+    external = ' target="_blank" rel="noopener"' if url.startswith(("https://", "http://")) else ""
+    return (
+        f'<aside class="articleCta"><strong>{html.escape(title)}</strong>'
+        f'<a href="{html.escape(url, quote=True)}"{external}>{html.escape(label)}</a></aside>'
+    )
+
+
+def article_with_ctas(blocks: list[str], label: str, url: str) -> str:
+    intro = 1 if blocks and blocks[0].startswith("<p>") else 0
+    headings = [index for index, block in enumerate(blocks) if index >= intro and block.startswith("<h2>")]
+    halfway = len(blocks) / 2
+    middle = min(headings, key=lambda index: abs(index - halfway)) if headings else max(intro, len(blocks) // 2)
+    return "".join([
+        *blocks[:intro],
+        cta_panel("関連サービス", label or "関連する製品・サービスを見る", url),
+        *blocks[intro:middle],
+        cta_panel("ロボテの製品・サービス", "製品・サービス一覧を見る", "/#products"),
+        *blocks[middle:],
+        cta_panel("導入相談・資料請求", "ロボテへのお問い合わせ窓口を見る", "/#contact"),
+    ])
 
 
 def layout(title: str, description: str, canonical: str, body: str, breadcrumb: str, schema: dict, include_header: bool = True) -> str:
@@ -149,7 +172,7 @@ def layout(title: str, description: str, canonical: str, body: str, breadcrumb: 
 <body><header class="articleHeader"><a href="/" aria-label="robottte トップ"><img src="{LOGO_URL}" alt="robottte"></a><a href="/articles/">お役立ち記事</a></header>
 <main class="articleShell"><nav class="breadcrumbs" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/articles/">お役立ち記事</a><span>›</span><span>{html.escape(breadcrumb)}</span></nav>
 <article class="article">{header}<div class="articleBody">{body}</div></article></main>
-<footer class="articleFooter"><a href="/">株式会社robottte</a><a href="/#services">製品・サービス</a><a href="/#contact">お問い合わせ</a></footer></body></html>'''
+<footer class="articleFooter"><a href="/">株式会社robottte</a><a href="/#products">製品・サービス</a><a href="/#contact">お問い合わせ</a></footer></body></html>'''
 
 
 def main() -> None:
@@ -187,7 +210,7 @@ def main() -> None:
                 "author": {"@type": "Organization", "name": "株式会社robottte"},
                 "publisher": {"@type": "Organization", "name": "株式会社robottte", "logo": {"@type": "ImageObject", "url": LOGO_URL}},
             }
-            body = content if cta_url in content else f'{content}<p class="articleCta"><strong>関連サービス</strong><a href="{html.escape(cta_url, quote=True)}" target="_blank" rel="noopener">{html.escape(cta_label)} ↗</a></p>'
+            body = article_with_ctas(content, cta_label, cta_url)
             page = layout(meta.get("SEOタイトル", title), description, canonical, body, title, schema)
             destination = DIST / article_id
             destination.mkdir()
