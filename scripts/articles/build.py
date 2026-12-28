@@ -155,6 +155,10 @@ def article_with_ctas(blocks: list[str], label: str, url: str) -> str:
     ])
 
 
+# Articles have their own HTML, so they need the same GA4 tag as index.html.
+ANALYTICS = """<script>if(location.hostname==='www.robottte.com'){const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id=G-5PFKLSY62Y';document.head.append(tag);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-5PFKLSY62Y');const services={'hrpartner.robottte.com':'hr-partner','hrchat.robottte.com':'hr-chat','hr-monster.io':'hr-monster','www.talentkeeper.jp':'talent-keeper','talentkeeper.jp':'talent-keeper'};document.addEventListener('click',event=>{const link=event.target.closest?.('.articleBody a[href]');if(!link)return;const service=services[link.hostname];if(service)gtag('event','product_site_click',{service,link_location:'article'});else if(link.closest('.articleCta'))gtag('event','cta_click',{cta_location:'article',link_target:link.hash.slice(1)})})}</script>"""
+
+
 def layout(title: str, description: str, canonical: str, body: str, breadcrumb: str, schema: dict, include_header: bool = True) -> str:
     schema_json = json.dumps(schema, ensure_ascii=False)
     header = f'<header><p class="articleLabel">robottte お役立ち記事</p><h1>{html.escape(title)}</h1><p class="articleLead">{html.escape(description)}</p></header>' if include_header else ''
@@ -168,7 +172,7 @@ def layout(title: str, description: str, canonical: str, body: str, breadcrumb: 
 <meta property="og:description" content="{html.escape(description, quote=True)}"><meta property="og:url" content="{canonical}">
 <meta property="og:site_name" content="株式会社robottte"><meta property="og:image" content="{LOGO_URL}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/articles/article.css">
-<script type="application/ld+json">{schema_json}</script></head>
+<script type="application/ld+json">{schema_json}</script>{ANALYTICS}</head>
 <body><header class="articleHeader"><a href="/" aria-label="robottte トップ"><img src="{LOGO_URL}" alt="robottte"></a><a href="/articles/">お役立ち記事</a></header>
 <main class="articleShell"><nav class="breadcrumbs" aria-label="パンくず"><a href="/">トップ</a><span>›</span><a href="/articles/">お役立ち記事</a><span>›</span><span>{html.escape(breadcrumb)}</span></nav>
 <article class="article">{header}<div class="articleBody">{body}</div></article></main>
